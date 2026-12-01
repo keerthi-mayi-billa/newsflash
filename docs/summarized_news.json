@@ -1,87 +1,87 @@
 {
-  "generated_at": "2026-11-30T08:54:56",
+  "generated_at": "2026-12-01T16:28:20",
   "model": "facebook/bart-large-cnn (HuggingFace API)",
   "total": 28,
   "articles": [
     {
       "category": "Top Stories",
-      "title": "26 killed after dumper truck overturns onto bus after collision in MP's Satna",
-      "url": "https://timesofindia.indiatimes.com/city/bhopal/several-feared-dead-as-dumper-overturns-onto-bus-after-collision-in-madhya-pradesh/articleshow/136286414.cms",
-      "published": "Mon, 30 Nov 2026 13:08:53 +0530",
-      "image_url": "https://static.toiimg.com/photo/msid-136286430,imgsize-1616110.cms",
-      "summary": "In a tragic incident in Madhya Pradesh's Satna district, a devastating collision between a bus and a dumper truck resulted in the loss of at least 26 lives, with numerous others injured. Rescue efforts are in progress near Kachnar turn on National Highway-39, as authorities deploy heavy machinery to free trapped passengers.",
-      "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.08
-    },
-    {
-      "category": "Top Stories",
-      "title": "Sensex jumps over 1,300 points, Nifty50 tops 25,950; key reasons behind rally",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/stock-market-today-bse-sensex-jumps-over-1300-points-nifty50-tops-25950-key-reasons-behind-rally/articleshow/136287578.cms",
-      "published": "Mon, 30 Nov 2026 13:56:52 +0530",
-      "image_url": "https://static.toiimg.com/photo/msid-136288075,imgsize-162995.cms",
-      "summary": "Determine the monthly installment amount for a loan Estimate the returns on investments made through SIPs Find out maturity amount and interest earned on PPF Check maturity amount and interest earned on an FD Estimate the pension amount and corpus accumulated under NPS A Mutual Fund Calculator helps estimate the future value of investments.",
-      "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.13
-    },
-    {
-      "category": "Top Stories",
-      "title": "Not a done deal yet? Fresh twist over NCP (SP)'s support for delimitation Bill",
-      "url": "https://timesofindia.indiatimes.com/india/not-a-done-deal-yet-fresh-twist-over-ncp-sps-support-for-delimitation-bill/articleshow/136285935.cms",
-      "published": "Mon, 30 Nov 2026 12:51:44 +0530",
-      "image_url": "https://static.toiimg.com/photo/msid-136286074,imgsize-1325103.cms",
+      "title": "'Kirti said yes I am traitor, I voted with BJP': Mahua on how she confronted TMC MP",
+      "url": "https://timesofindia.indiatimes.com/india/kirti-said-yes-i-am-a-traitor-yes-i-voted-with-bjp-mahua-moitra-narrates-how-she-confronted-tmc-mp/articleshow/136336669.cms",
+      "published": "Tue, 01 Dec 2026 20:35:01 +0530",
+      "image_url": "https://static.toiimg.com/photo/msid-136337547,imgsize-1618680.cms",
       "summary": "",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
       "time_sec": 0.0
     },
     {
       "category": "Top Stories",
-      "title": "Elon Musk on rumours of AI cracking RSA-2048 encryption: I\u2019ve heard this",
-      "url": "https://timesofindia.indiatimes.com/technology/tech-news/elon-musk-responds-to-reports-of-encryption-algorithm-that-secure-bank-accounts-wallets-and-password-vaults-has-been-cracked-says-i-have-heard-this-from-/articleshow/136284442.cms",
-      "published": "Mon, 30 Nov 2026 11:52:38 +0530",
-      "image_url": "https://static.toiimg.com/photo/msid-136284544,imgsize-72367.cms",
-      "summary": "Elon Musk has acknowledged ongoing rumors regarding the potential for AI to crack RSA-2048 encryption. The implications of such a development could have significant impacts on various encrypted communications and data security methods.",
+      "title": "'Not good for democracy': Cong slams govt for 'breaking parties' over delimitation Bill",
+      "url": "https://timesofindia.indiatimes.com/india/not-good-for-democracy-congress-attacks-modi-govt-for-breaking-political-parties-amid-delimitation-bill-vote/articleshow/136338543.cms",
+      "published": "Tue, 01 Dec 2026 21:31:43 +0530",
+      "image_url": "https://static.toiimg.com/photo/msid-136339487,imgsize-109442.cms",
+      "summary": "Congress leader Mallikarjun Kharge has condemned the Modi government's controversial Constitution amendment bill, accusing them of employing shady tactics to amass votes and sidelining certain Opposition MPs. He warned that this bill threatens democracy and raised concerns about the proposed expansion of the Lok Sabha.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.07
+      "time_sec": 15.14
+    },
+    {
+      "category": "Top Stories",
+      "title": "Delimitation debate turns into Congress roast in Lok Sabha as allies, BJP pile on",
+      "url": "https://timesofindia.indiatimes.com/india/delimitation-debate-turns-into-congress-takedown-in-lok-sabha-as-allies-bjp-pile-on/articleshow/136334609.cms",
+      "published": "Tue, 01 Dec 2026 19:34:00 +0530",
+      "image_url": "https://static.toiimg.com/photo/msid-136334838,imgsize-90164.cms",
+      "summary": "In the recent Lok Sabha discussions, the opposition coalition faced considerable questioning regarding their stances on delimitation and women's reservation. Congress positioned itself against the government's alleged manipulation of women's reservation to sway boundary adjustments before elections.",
+      "model": "facebook/bart-large-cnn (HuggingFace API)",
+      "time_sec": 15.19
+    },
+    {
+      "category": "Top Stories",
+      "title": "Eisenkot moves to form Israel govt; key coalition deals reached",
+      "url": "https://timesofindia.indiatimes.com/world/middle-east/eisenkot-moves-to-form-israel-govt-key-coalition-deals-reached-netanyahus-fate-sealed/articleshow/136334252.cms",
+      "published": "Tue, 01 Dec 2026 19:28:23 +0530",
+      "image_url": "https://static.toiimg.com/photo/msid-136334875,imgsize-94250.cms",
+      "summary": "",
+      "model": "facebook/bart-large-cnn (HuggingFace API)",
+      "time_sec": 0.0
     },
     {
       "category": "India",
-      "title": "Trump signs law changing Social Security terms for benefits at 62, 67 and 70",
-      "url": "https://timesofindia.indiatimes.com/world/us/trump-has-signed-a-law-changing-how-social-security-describes-retirement-benefits-at-ages-62-67-and-70-as-claiming-at-the-earliest-eligible-age-can-permanently-reduce-monthly-payments-by-30/articleshow/136286055.cms",
-      "published": "2026-11-30T13:45:00+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136286690,imgsize-50160.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136286055.cms\" />Trump has signed the Claiming Age Clarity Act, which replaces three Social Security terms with simpler descriptions for claiming retirement benefits at 62, 67 and 70. The law does not change retirement age or benefit amounts but aims to help Americans understand how claiming early can permanently reduce monthly payments by 30%, while waiting until 70 can increase them..",
+      "title": "Palantir CTO Shyam Sankar\u2019s old video on India\u2019s reservation system resurfaces: \u2018Father couldn\u2019t get medical seat, he left India\u2019",
+      "url": "https://timesofindia.indiatimes.com/world/us/palantir-cto-shyam-sankars-old-video-on-indias-reservation-system-resurfaces-father-couldnt-get-medical-seat-he-left-india/articleshow/136338678.cms",
+      "published": "2026-12-01T21:15:30+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136338886,imgsize-33074.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136338678.cms\" />",
+      "model": "facebook/bart-large-cnn (HuggingFace API)",
+      "time_sec": 0.0
+    },
+    {
+      "category": "India",
+      "title": "New York court excludes family trusts from marital estate but upholds $1.67 million legal fees for wife",
+      "url": "https://timesofindia.indiatimes.com/world/us/a-new-york-couple-transferred-wealth-into-trusts-for-future-generations-during-their-divorce-judges-excluded-the-trust-assets-from-the-marital-estate-but-upheld-1-67-million-in-legal-fees-awarded-to-the-wife/articleshow/136333937.cms",
+      "published": "2026-12-01T21:02:52+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136334257,imgsize-136078.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136333937.cms\" />In a notable divorce case from New York, an appellate court clarified the status of trust assets and legal fees. The ruling established that irrevocable trust assets are excluded from the marital estate.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
       "time_sec": 15.1
     },
     {
       "category": "India",
-      "title": "105-year-old woman dances at birthday party after royal card arrives",
-      "url": "https://timesofindia.indiatimes.com/world/uk/a-105-year-old-british-woman-danced-through-her-birthday-celebrations-and-received-a-card-from-the-king-she-says-a-little-sherry-helps-keep-her-young-at-heart/articleshow/136286882.cms",
-      "published": "2026-11-30T13:29:18+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136287080,imgsize-211580.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136286882.cms\" />Yvonne Baxendale marked a remarkable milestone, celebrating her 105th birthday at Byrnhill Grove Care Home in Ventnor. Surrounded by beloved friends and dedicated staff, the event featured lively dancing, heartwarming singing, and a delectable homemade cake.",
-      "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.08
-    },
-    {
-      "category": "India",
-      "title": "A Pennsylvania county launched an investigation after complaints of tax-payment checks failure",
-      "url": "https://timesofindia.indiatimes.com/world/us/a-pennsylvania-county-launched-an-investigation-after-residents-complained-their-tax-payment-checks-were-not-clearing-an-audit-has-now-found-750000-in-misappropriated-funds-at-its-assessment-and-tax-claim-office/articleshow/136269701.cms",
-      "published": "2026-11-30T13:03:55+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136269802,imgsize-186476.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136269701.cms\" />Residents of Beaver County are grappling with unresolved delinquent tax payments, raising alarms about financial management. An independent audit has uncovered a staggering $750,000 in misappropriated funds from the county's Assessment and Tax Claim Office.",
-      "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.09
-    },
-    {
-      "category": "India",
-      "title": "Oscar winner sues landlord over alleged problems in $17,000-a-month LA home",
-      "url": "https://timesofindia.indiatimes.com/world/us/oscar-winning-actress-davine-joy-randolph-rented-a-los-angeles-home-for-17000-a-month-she-is-now-suing-the-landlord-over-alleged-pests-plumbing-and-safety-problems/articleshow/136220962.cms",
-      "published": "2026-11-30T13:03:34+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136221158,imgsize-939001.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136220962.cms\" />",
+      "title": "Boston sues fire truck makers over prices as costs more than double to $1 million",
+      "url": "https://timesofindia.indiatimes.com/world/us/boston-paid-around-500000-for-a-fire-truck-in-2018-and-now-faces-costs-exceeding-1-million-per-vehicle-the-city-has-sued-manufacturers-and-a-private-equity-firm-over-alleged-anticompetitive-practices/articleshow/136338142.cms",
+      "published": "2026-12-01T20:59:08+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136338334,imgsize-40052.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136338142.cms\" />",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
       "time_sec": 0.0
+    },
+    {
+      "category": "India",
+      "title": "Mother gave daughters \u00a3340,000 divorce settlement to protect benefits, got locked out of \u00a3800,000 home",
+      "url": "https://timesofindia.indiatimes.com/world/uk/mother-transferred-340000-divorce-settlement-to-daughters-to-protect-benefits-they-changed-locks-on-her-800000-home-now-she-takes-them-to-court-to-reclaim-it/articleshow/136337768.cms",
+      "published": "2026-12-01T20:56:09+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136337936,imgsize-50079.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136337768.cms\" />A mother who transferred her \u00a3340,000 divorce settlement to her daughters to protect her benefits was allegedly locked out of her \u00a3800,000 home after they changed the locks. Now, Camilla Bains is back in court fighting to reclaim the property.",
+      "model": "facebook/bart-large-cnn (HuggingFace API)",
+      "time_sec": 15.13
     },
     {
       "category": "Technology",
@@ -121,47 +121,47 @@
       "image_url": "https://static.toiimg.com/photo/msid-108562767,imgsize-729272.cms",
       "summary": "The TOI Tech Desk is a dedicated team of journalists committed to delivering the latest and most relevant news from the world of technology to readers of The Times of India. TOI Tech Desk\u00e2\u0080\u0099s news coverage spans a wide spectrum across gadget launches, gadget reviews, trends, in-depth analysis, exclusive reports and breaking stories that impact technology and the digital universe.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.08
+      "time_sec": 15.15
     },
     {
       "category": "Business",
-      "title": "Rs 25.95 lakh cash found at home; wife\u2019s savings help businessman win tax relief",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/income-tax-search-finds-rs-25-95-lakh-cash-at-businessmans-home-who-gets-tax-notice-for-unexplained-income-wife-says-around-rs-10-lakh-came-from-her-savings-helping-him-win-relief-at-itat-bangalore/articleshow/136286785.cms",
-      "published": "2026-11-30T13:57:20+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136286911,imgsize-580399.cms",
+      "title": "India's current account deficit narrows to 2% of GDP in Q2 FY27 despite higher outflows",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/indias-current-account-deficit-narrows-to-2-of-gdp-in-q2-fy27-despite-higher-outflows/articleshow/136338118.cms",
+      "published": "2026-12-01T20:56:16+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136338278,imgsize-59310.cms",
       "summary": "Determine the monthly installment amount for a loan Estimate the returns on investments made through SIPs Find out maturity amount and interest earned on PPF Check maturity amount and interest earned on an FD Estimate the pension amount and corpus accumulated under NPS A Mutual Fund Calculator helps estimate the future value of investments.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.05
+      "time_sec": 15.11
     },
     {
       "category": "Business",
-      "title": "US team in Delhi for trade talks amid proposed 25% tariffs on Indian goods",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/india-us-trade-deal-washington-team-in-delhi-for-talks-amid-proposed-25-tariffs-on-indian-goods/articleshow/136284836.cms",
-      "published": "2026-11-30T12:47:18+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136285991,imgsize-75024.cms",
+      "title": "GDP beats estimates, Sensex erases war losses, rupee hits 8-month high: Is India past the worst?",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/gdp-beats-estimates-sensex-erases-war-losses-rupee-hits-8-month-high-is-india-past-the-worst/articleshow/136333474.cms",
+      "published": "2026-12-01T19:32:54+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136334900,imgsize-660979.cms",
       "summary": "Determine the monthly installment amount for a loan Estimate the returns on investments made through SIPs Find out maturity amount and interest earned on PPF Check maturity amount and interest earned on an FD Estimate the pension amount and corpus accumulated under NPS A Mutual Fund Calculator helps estimate the future value of investments.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.09
+      "time_sec": 15.07
     },
     {
       "category": "Business",
-      "title": "What's the gold and silver price outlook for November 30, 2026 week?",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/gold-price-prediction-today-what-is-the-gold-rate-outlook-for-november-30-2026-week-should-you-buy-or-sell-mcx-gold-us-iran-war-middle-east-us-fed-rate-hike/articleshow/136282931.cms",
-      "published": "2026-11-30T11:16:13+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136283466,imgsize-668157.cms",
+      "title": "Sons denied access to late father\u2019s bank locker; they approach court and win LoAs",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/one-son-seeks-loas-for-late-fathers-bank-locker-brother-objects-citing-alleged-oral-partition-and-rs-17378-paid-in-charges-rent-and-penalties-finally-both-become-petitioners-and-win-joint-loas-for-locker-with-rs-36-16-lakh-contents/articleshow/136321612.cms",
+      "published": "2026-12-01T16:53:30+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136323124,imgsize-664125.cms",
       "summary": "Determine the monthly installment amount for a loan Estimate the returns on investments made through SIPs Find out maturity amount and interest earned on PPF Check maturity amount and interest earned on an FD Estimate the pension amount and corpus accumulated under NPS A Mutual Fund Calculator helps estimate the future value of investments.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.05
+      "time_sec": 15.19
     },
     {
       "category": "Business",
-      "title": "Top stocks to buy: Stock recommendations for November 30, 2026 week - check list",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/top-stock-recommendations-for-november-30-2026-week-arvind-ltd-bajaj-finance-stocks-to-buy-today/articleshow/136280849.cms",
-      "published": "2026-11-30T09:28:09+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136280966,imgsize-674339.cms",
+      "title": "RBI plans e-cheques for deferred payments, retaining features of paper cheques",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/rbi-plans-digital-e-cheques-that-work-electronically-from-the-start-allowing-beneficiaries-to-claim-funds-within-a-specified-time-window-and-retaining-the-essential-features-of-conventional-cheques/articleshow/136319795.cms",
+      "published": "2026-12-01T16:53:26+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136320176,imgsize-548384.cms",
       "summary": "Determine the monthly installment amount for a loan Estimate the returns on investments made through SIPs Find out maturity amount and interest earned on PPF Check maturity amount and interest earned on an FD Estimate the pension amount and corpus accumulated under NPS A Mutual Fund Calculator helps estimate the future value of investments.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.05
+      "time_sec": 15.13
     },
     {
       "category": "Sports",
@@ -171,7 +171,7 @@
       "image_url": "https://static.toiimg.com/photo/msid-55231018,imgsize-115793.cms",
       "summary": "2nd Test: India beat Bangladesh by seven wickets to sweep series 2nd Test, Day 4: India push for victory with T20-style batting 2nd Test, Day 1: B'desh 107/3 vs India on rain-shortened opening day Ashwin shines as India hammer Bangladesh in Chennai Test 1st Test, Day 3: India hold upper hand despite spirited Bangladesh chase 1st Test, Day 2: India in box seat after Bumrah takes four-for vs B'desh 1st Test, Day 1: Ashwin, Jadeja dig India out of trouble vs B'desh France waves farewell to Paralympics with spectacular ceremony Navdeep's gold, Simran's bronze take India's medal tally to 29 Paris Paralympics: India's flag bearers for closing ceremony.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.07
+      "time_sec": 15.12
     },
     {
       "category": "Sports",
@@ -181,7 +181,7 @@
       "image_url": "https://static.toiimg.com/photo/msid-55141314,imgsize-418241.cms",
       "summary": "2nd Test: India beat Bangladesh by seven wickets to sweep series 2nd Test, Day 4: India push for victory with T20-style batting 2nd Test, Day 1: B'desh 107/3 vs India on rain-shortened opening day Ashwin shines as India hammer Bangladesh in Chennai Test 1st Test, Day 3: India hold upper hand despite spirited Bangladesh chase 1st Test, Day 2: India in box seat after Bumrah takes four-for vs B'desh 1st Test, Day 1: Ashwin, Jadeja dig India out of trouble vs B'desh France waves farewell to Paralympics with spectacular ceremony Navdeep's gold, Simran's bronze take India's medal tally to 29 Paris Paralympics: India's flag bearers for closing ceremony.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.07
+      "time_sec": 15.14
     },
     {
       "category": "Sports",
@@ -191,7 +191,7 @@
       "image_url": "https://static.toiimg.com/photo/msid-55137561,imgsize-493316.cms",
       "summary": "2nd Test: India beat Bangladesh by seven wickets to sweep series 2nd Test, Day 4: India push for victory with T20-style batting 2nd Test, Day 1: B'desh 107/3 vs India on rain-shortened opening day Ashwin shines as India hammer Bangladesh in Chennai Test 1st Test, Day 3: India hold upper hand despite spirited Bangladesh chase 1st Test, Day 2: India in box seat after Bumrah takes four-for vs B'desh 1st Test, Day 1: Ashwin, Jadeja dig India out of trouble vs B'desh France waves farewell to Paralympics with spectacular ceremony Navdeep's gold, Simran's bronze take India's medal tally to 29 Paris Paralympics: India's flag bearers for closing ceremony.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.03
+      "time_sec": 15.06
     },
     {
       "category": "Sports",
@@ -201,87 +201,87 @@
       "image_url": "https://static.toiimg.com/photo/msid-55137685,imgsize-46999.cms",
       "summary": "2nd Test: India beat Bangladesh by seven wickets to sweep series 2nd Test, Day 4: India push for victory with T20-style batting 2nd Test, Day 1: B'desh 107/3 vs India on rain-shortened opening day Ashwin shines as India hammer Bangladesh in Chennai Test 1st Test, Day 3: India hold upper hand despite spirited Bangladesh chase 1st Test, Day 2: India in box seat after Bumrah takes four-for vs B'desh 1st Test, Day 1: Ashwin, Jadeja dig India out of trouble vs B'desh France waves farewell to Paralympics with spectacular ceremony Navdeep's gold, Simran's bronze take India's medal tally to 29 Paris Paralympics: India's flag bearers for closing ceremony.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.05
+      "time_sec": 15.11
     },
     {
       "category": "Education",
-      "title": "When Elon Musk amplified rumours that AI cracked encryption, this Indian-origin MIT professor stepped up to calm the internet: Why cryptography experts want students to pay attention",
-      "url": "https://timesofindia.indiatimes.com/education/news/when-elon-musk-amplified-rumours-that-ai-cracked-encryption-this-indian-origin-mit-professor-stepped-up-to-calm-the-internet-why-cryptography-experts-want-students-to-pay-attention/articleshow/136286980.cms",
-      "published": "2026-11-30T13:32:21+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136287121,imgsize-93248.cms",
-      "summary": "<a href=\"https://timesofindia.indiatimes.com/education/news/when-elon-musk-amplified-rumours-that-ai-cracked-encryption-this-indian-origin-mit-professor-stepped-up-to-calm-the-internet-why-cryptography-experts-want-students-to-pay-attention/articleshow/136286980.cms\"><img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136286980.cms\" /></a>Elon Musk's response to rumours about AI potentially breaking RSA-2048 encryption has sparked fresh debate over the future of digital security. Indian-origin MIT cryptographer Vinod Vaikuntanathan has outlined four recommendations, including using AI to test existing encryption systems, develop stronger cryptographic methods and prepare alternative security measures.",
+      "title": "UPPCS 2026: Aspirants protest outside UPPSC headquarters, demand deferment of December 6 prelims amid court orders",
+      "url": "https://timesofindia.indiatimes.com/education/news/uppcs-2026-aspirants-protest-outside-uppsc-headquarters-demand-deferment-of-december-6-prelims-amid-court-orders/articleshow/136338934.cms",
+      "published": "2026-12-01T21:28:57+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136338934,imgsize-129550.cms",
+      "summary": "<a href=\"https://timesofindia.indiatimes.com/education/news/uppcs-2026-aspirants-protest-outside-uppsc-headquarters-demand-deferment-of-december-6-prelims-amid-court-orders/articleshow/136338934.cms\"><img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136338934.cms\" /></a>Aspirants staged a protest outside the UPPSC headquarters in Prayagraj, seeking postponement of the UPPCS 2026 preliminary examination scheduled for December 6. The demonstration follows three Allahabad High Court orders setting aside recruitment examination results over reservation-related issues.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.06
+      "time_sec": 15.1
     },
     {
       "category": "Education",
-      "title": "Can skipping lunch breaks and leaving office early get you fired? Viral email sparks debate over workplace rules",
-      "url": "https://timesofindia.indiatimes.com/education/news/can-skipping-lunch-breaks-and-leaving-office-early-get-you-fired-viral-email-sparks-debate-over-workplace-rules/articleshow/136286222.cms",
-      "published": "2026-11-30T13:17:41+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136286815,imgsize-91262.cms",
-      "summary": "<a href=\"https://timesofindia.indiatimes.com/education/news/can-skipping-lunch-breaks-and-leaving-office-early-get-you-fired-viral-email-sparks-debate-over-workplace-rules/articleshow/136286222.cms\"><img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136286222.cms\" /></a>An employee's reported termination for skipping the designated lunch break and leaving the office an hour early has sparked a debate over workplace discipline and employee rights. The incident, which surfaced through an alleged termination email, has divided social media users over whether completing assigned tasks should offer employees greater flexibility or whether fixed office hours must take precedence..",
+      "title": "KPSC Audit Officer hall ticket 2026 released at kpsc.karnataka.gov.in: Direct link to download admit card here",
+      "url": "https://timesofindia.indiatimes.com/education/news/kpsc-audit-officer-hall-ticket-2026-released-at-kpsc-karnataka-gov-in-direct-link-to-download-admit-card-here/articleshow/136338153.cms",
+      "published": "2026-12-01T21:00:02+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136338359,imgsize-120670.cms",
+      "summary": "<a href=\"https://timesofindia.indiatimes.com/education/news/kpsc-audit-officer-hall-ticket-2026-released-at-kpsc-karnataka-gov-in-direct-link-to-download-admit-card-here/articleshow/136338153.cms\"><img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136338153.cms\" /></a>The Karnataka Public Service Commission (KPSC) has released the KSAAD Audit Officer Hall Ticket 2026 on its official website. Candidates appearing for Assistant Controller and Audit Officer recruitment examinations can download their admission tickets using their login credentials.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.06
+      "time_sec": 15.07
     },
     {
       "category": "Education",
-      "title": "From Forbes' 30 Under 30 to its Hall of Shame: The rising stars who ended up facing criminal charges",
-      "url": "https://timesofindia.indiatimes.com/education/news/from-forbes-30-under-30-to-its-hall-of-shame-the-rising-stars-who-ended-up-facing-criminal-charges/articleshow/136282284.cms",
-      "published": "2026-11-30T13:01:26+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136286375,imgsize-1573559.cms",
-      "summary": "<a href=\"https://timesofindia.indiatimes.com/education/news/from-forbes-30-under-30-to-its-hall-of-shame-the-rising-stars-who-ended-up-facing-criminal-charges/articleshow/136282284.cms\"><img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136282284.cms\" /></a>Forbes has published a Hall of Shame of 30 Under 30 alumni charged with crimes, from crypto schemes to identity theft. The Dirty 30 include Do Kwon, Sam Bankman-Fried, Charlie Javice and James O'Keefe.",
+      "title": "GNC Result 2026 released for GNM, ANM and Post Basic Diploma courses; reassessment results also out: Check direct link to download here",
+      "url": "https://timesofindia.indiatimes.com/education/news/gnc-result-2026-released-for-gnm-anm-and-post-basic-diploma-courses-reassessment-results-also-out-check-direct-link-to-download-here/articleshow/136332612.cms",
+      "published": "2026-12-01T18:39:07+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136332724,imgsize-25056.cms",
+      "summary": "<a href=\"https://timesofindia.indiatimes.com/education/news/gnc-result-2026-released-for-gnm-anm-and-post-basic-diploma-courses-reassessment-results-also-out-check-direct-link-to-download-here/articleshow/136332612.cms\"><img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136332612.cms\" /></a>The Gujarat Nursing Council has announced the 2026 results for GNM, ANM and Post Basic Diploma examinations. Candidates can access their scorecards through the official result portal using the required credentials.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.09
+      "time_sec": 15.14
     },
     {
       "category": "Education",
-      "title": "SSC MTS and Havaldar result 2026 soon? Final vacancies increase to 8,859, check Delhi and Mumbai figures",
-      "url": "https://timesofindia.indiatimes.com/education/news/ssc-mts-and-havaldar-result-2026-soon-final-vacancies-increase-to-8859-check-delhi-and-mumbai-figures/articleshow/136284659.cms",
-      "published": "2026-11-30T12:01:45+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136284699,imgsize-131810.cms",
-      "summary": "<a href=\"https://timesofindia.indiatimes.com/education/news/ssc-mts-and-havaldar-result-2026-soon-final-vacancies-increase-to-8859-check-delhi-and-mumbai-figures/articleshow/136284659.cms\"><img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136284659.cms\" /></a>SSC MTS Result 2026: SSC has published the final vacancy list for the MTS and Havaldar Examination 2025, confirming 8,859 posts against the earlier tentative count of 7,948. The vacancies include 6,863 MTS posts for the 18-25 age group, 978 for the 18-27 group and 1,018 Havaldar posts.",
+      "title": "RIMC December 2026 admit card released at exams.nta.nic.in; entrance exam on December 6: Check hall tickets here",
+      "url": "https://timesofindia.indiatimes.com/education/news/rimc-december-2026-admit-card-released-at-exams-nta-nic-in-entrance-exam-on-december-6-check-hall-tickets-here/articleshow/136324852.cms",
+      "published": "2026-12-01T17:16:12+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136329270,imgsize-137414.cms",
+      "summary": "<a href=\"https://timesofindia.indiatimes.com/education/news/rimc-december-2026-admit-card-released-at-exams-nta-nic-in-entrance-exam-on-december-6-check-hall-tickets-here/articleshow/136324852.cms\"><img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136324852.cms\" /></a>The National Testing Agency has released the RIMC December 2026 admit card for candidates appearing in the entrance examination scheduled for December 6. Applicants can download their hall tickets from the official NTA website using their Application Form Number and Password.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.06
+      "time_sec": 15.12
     },
     {
       "category": "Entertainment",
-      "title": "Shilpa gives Viaan Rs 5,000 monthly; sets limits on social media",
-      "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/shilpa-shetty-reveals-son-viaan-gets-rs-5000-month-cant-make-him-stay-in-a-2-star-hotel/articleshow/136287538.cms",
-      "published": "2026-11-30T13:45:41+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136287577,imgsize-308757.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136287538.cms\" />Shilpa Shetty says her 14-year-old son Viaan now gets Rs 5,000 a month in pocket money, mostly spent on cooking ingredients. Speaking at an event and to Mojo Story, she spoke about phone pressure, screen-time rules, teaching middle-class values despite a privileged life, and warning him that disrespecting women is \"unforgivable.\".",
+      "title": "'Eetha': Vithabai Narayangaonkar's family sends legal notice to makers of Shraddha's film",
+      "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/eetha-vithabai-narayangaonkars-family-sends-legal-notice-to-makers-of-shraddha-kapoors-film-demands-screening-and-writes-to-cbfc/articleshow/136339444.cms",
+      "published": "2026-12-01T21:37:04+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136339662,imgsize-721907.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136339444.cms\" />Just days before its December 4 release, Shraddha Kapoor's 'Eetha' faces backlash. The family of beloved folk artist Vithabai Narayangaonkar is unhappy with the film's interpretation of her life, fearing it may distort her legacy.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.03
+      "time_sec": 15.11
     },
     {
       "category": "Entertainment",
-      "title": "Lavari Show: Police file FIR against Bhuvan Bam",
-      "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/fir-against-youtuber-bhuvan-bam-over-alleged-obscene-act-at-vadodara-university-event-actress-swara-bhasker-reacts-stop-pandering-to-the-egoes-of-famous-men/articleshow/136285856.cms",
-      "published": "2026-11-30T12:42:45+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136285873,imgsize-134661.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136285856.cms\" />An FIR has been registered against YouTuber Bhuvan Bam under Section 296 of the BNS over alleged obscene remarks and a water-bottle act at a November 25 comedy show at Parul University, Vadodara. The video went viral.",
+      "title": "Amanda files uncontested divorce from Thomas after nine years of marriage",
+      "url": "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/amanda-seyfried-files-for-divorce-from-thomas-sadoski-after-nine-years-of-marriage-case-categorised-as-uncontested-matrimonial-action-months-after-separation-announcement/articleshow/136339522.cms",
+      "published": "2026-12-01T21:37:33+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136339638,imgsize-154686.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136339522.cms\" />Hollywood actress Amanda Seyfried has filed for divorce from actor Thomas Sadoski, nine years after their secret wedding. The filing comes months after the couple announced their separation, saying the decision was right for their family.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.17
+      "time_sec": 15.07
     },
     {
       "category": "Entertainment",
-      "title": "Mahesh Babu\u2019s son Gautam gives \u2018Aadarsha Kutumbam\u2019 2 stars, criticises execution",
-      "url": "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/shame-it-ended-up-underwhelming-mahesh-babus-son-gautam-reviews-venkatesh-daggubati-trivikram-srinivass-aadarsha-kutumbam-gives-2-stars/articleshow/136287252.cms",
-      "published": "2026-11-30T13:40:33+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136287439,imgsize-152431.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136287252.cms\" />Gautam Ghattamaneni recently reviewed 'Aadarsha Kutumbam House No: 47', giving it a mere two stars. He acknowledged the film's comedic moments and intriguing premise but criticized its overall execution.",
+      "title": "Samantha marks her first wedding anniversary with Raj; shares pic of their newborn baby Dev",
+      "url": "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/samantha-ruth-prabhu-marks-her-first-wedding-anniversary-with-raj-nidimoru-by-sharing-new-photo-of-baby-dev-a-year-of-us-and-so-much-more-to-be-grateful-for/articleshow/136337673.cms",
+      "published": "2026-12-01T20:42:00+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136337771,imgsize-439623.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136337673.cms\" />Samantha Ruth Prabhu celebrated her first wedding anniversary with Raj Nidimoru by sharing a heartfelt black-and-white image. Earlier this month, they joyously welcomed their son, Dev, just before their milestone celebration.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.08
+      "time_sec": 15.13
     },
     {
       "category": "Entertainment",
-      "title": "Nivetha Thomas opens up about marriage, choosing the right partner",
-      "url": "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/srimathi-actress-nivetha-thomas-opens-up-about-marriage-choosing-the-right-partner-film-does-not-target-men-but-questions-an-existing-system/articleshow/136286275.cms",
-      "published": "2026-11-30T12:58:15+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136286292,imgsize-199435.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136286275.cms\" />Nivetha Thomas spoke about the significance of choosing the right life partner at the 'Srimathi' event. She clarified that the film questions the existing marriage system rather than targeting men.",
+      "title": "'Ramayana' box office day 27 (LIVE): Ranbir's film beats Pushpa 2, Baahubali 2",
+      "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/ramayana-box-office-day-27-live-ranbir-kapoors-film-beats-pushpa-2-and-prabhas-baahubali-2-with-india-net-number-of-rs-1038-crore-dhurandhars-worldwide-collection/articleshow/136323915.cms",
+      "published": "2026-12-01T15:16:52+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136324149,imgsize-234327.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136323915.cms\" />Achieving phenomenal box-office success, Ramayana: Part 1 has surpassed Dhurandhar: The Revenge in total earnings across the globe. After 26 days, it amassed Rs 1,854.85 crore internationally, solidifying its appeal.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.04
+      "time_sec": 15.07
     }
   ]
 }
