@@ -1,87 +1,87 @@
 {
-  "generated_at": "2026-12-02T21:55:21",
+  "generated_at": "2026-12-04T01:25:11",
   "model": "facebook/bart-large-cnn (HuggingFace API)",
   "total": 28,
   "articles": [
     {
       "category": "Top Stories",
-      "title": "The delimitation card: How it could make or break NDA, INDIA bloc",
-      "url": "https://timesofindia.indiatimes.com/india/the-delimitation-card-how-new-boundary-lines-could-make-or-break-nda-and-india-bloc-explained-in-4-charts/articleshow/136366185.cms",
-      "published": "Wed, 02 Dec 2026 15:17:28 +0530",
-      "image_url": "https://static.toiimg.com/photo/msid-136368425,imgsize-1217973.cms",
-      "summary": "",
-      "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 0.0
-    },
-    {
-      "category": "Top Stories",
-      "title": "An MP who cross-voted had gone to Tamil Nadu to persuade Stalin to change mind",
-      "url": "https://timesofindia.indiatimes.com/india/an-mp-who-cross-voted-had-gone-to-tamil-nadu-to-persuade-mk-stalin-to-change-mind/articleshow/136391344.cms",
-      "published": "Thu, 03 Dec 2026 03:06:46 +0530",
-      "image_url": "https://static.toiimg.com/photo/msid-136391615,imgsize-1314733.cms",
-      "summary": "",
-      "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 0.0
-    },
-    {
-      "category": "Top Stories",
-      "title": "Can't MPs air views without being branded traitors: PM Modi to oppn",
-      "url": "https://timesofindia.indiatimes.com/india/make-amends-vote-for-bills-in-rajya-sabha-pm-modi-to-opposition/articleshow/136391235.cms",
-      "published": "Thu, 03 Dec 2026 02:53:32 +0530",
-      "image_url": "https://static.toiimg.com/photo/msid-136391281,imgsize-876220.cms",
-      "summary": "",
-      "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 0.0
-    },
-    {
-      "category": "Top Stories",
-      "title": "Youth Congress targets Kanimozhi, Supriya Sule, Owaisi, Kirti Azad residences",
-      "url": "https://timesofindia.indiatimes.com/india/youth-congress-targets-kanimozhi-supriya-sule-owaisi-kirti-azad-residences/articleshow/136390015.cms",
-      "published": "Thu, 03 Dec 2026 01:26:46 +0530",
-      "image_url": "https://static.toiimg.com/photo/msid-136390065,imgsize-1532190.cms",
-      "summary": "",
-      "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 0.0
-    },
-    {
-      "category": "India",
-      "title": "Canadian woman wins half of family home after relatives claimed she was only a tenant",
-      "url": "https://timesofindia.indiatimes.com/world/canada/a-canadian-woman-helped-finance-a-family-home-built-on-a-c227000-plot-in-2006-only-to-be-told-in-2017-that-she-was-merely-a-tenant-a-judge-has-now-recognised-her-right-to-half-of-the-property/articleshow/136389892.cms",
-      "published": "2026-12-03T01:19:18+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136389973,imgsize-1657921.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136389892.cms\" />In a landmark decision, a Canadian woman, Sukhwinderjeet Sangha, has been legally recognized as the 50% owner of a family home following a contentious dispute. Despite her relatives arguing that she was merely renting, the court, led by Justice M.",
-      "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.11
-    },
-    {
-      "category": "India",
-      "title": "Canadian woman wins property and over C$121,000 in child support after husband skips trial",
-      "url": "https://timesofindia.indiatimes.com/world/canada/a-canadian-womans-divorce-trial-went-ahead-without-her-husband-appearing-a-judge-recognised-her-half-share-of-a-property-and-ordered-more-than-c121000-in-past-and-future-child-support-from-his-trust-funds/articleshow/136389606.cms",
-      "published": "2026-12-03T01:10:48+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136389838,imgsize-834199.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136389606.cms\" />In a recent ruling, a British Columbia court addressed a contentious divorce case, ultimately deciding on property division and child support amounts. Despite the husband\u2019s absence at the trial, the judge delineated the wife\u2019s financial obligations and mandated significant child support payments for their two children.",
+      "title": "Congress sore loser like neighbour's cricket team: PM Modi",
+      "url": "https://timesofindia.indiatimes.com/india/now-we-can-tell-women-weve-done-it-pm-modi/articleshow/136433888.cms",
+      "published": "Fri, 04 Dec 2026 01:35:26 +0530",
+      "image_url": "https://static.toiimg.com/photo/msid-136433892,imgsize-1584279.cms",
+      "summary": "PM Narendra Modi hailed the passage of the women's reservation and delimitation bills as a historic step towards women's empowerment, while launching a sharp attack on Congress, SP and AAP. Comparing Congress to Pakistan's cricket team, he accused the opposition of opposing reforms for political gains and credited the BJP with delivering 33% reservation for women..",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
       "time_sec": 15.1
     },
     {
-      "category": "India",
-      "title": "Texas homeowner ordered to remove floating dock and part of unauthorised boat ramp",
-      "url": "https://timesofindia.indiatimes.com/world/us/a-texas-lakeside-homeowner-built-a-concrete-boat-ramp-despite-being-denied-permission-then-installed-a-floating-dock-an-appeals-court-has-upheld-an-order-to-remove-the-dock-and-part-of-the-ramp/articleshow/136389490.cms",
-      "published": "2026-12-03T00:58:26+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136389566,imgsize-1839364.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136389490.cms\" />A Texas homeowner was ordered to remove a concrete boat ramp and a floating dock built without authorization. The Texas Tenth Court of Appeals upheld this decision after Baumgardner's permit applications were denied by the Brazos River Authority.",
+      "category": "Top Stories",
+      "title": "On X, FBI highlights India link in Nikhil Gupta case",
+      "url": "https://timesofindia.indiatimes.com/india/on-x-fbi-highlights-india-link-in-nikhil-gupta-case/articleshow/136436604.cms",
+      "published": "Fri, 04 Dec 2026 04:22:32 +0530",
+      "image_url": "https://static.toiimg.com/photo/msid-136436608,imgsize-2086331.cms",
+      "summary": "",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.07
+      "time_sec": 0.0
+    },
+    {
+      "category": "Top Stories",
+      "title": "Farooq Abdullah calls Engineer Rashid BJP\u2019s 'spy 'in Tihar, Owaisi a non-Muslim",
+      "url": "https://timesofindia.indiatimes.com/india/farooq-abdullah-calls-engineer-rashid-bjps-spy-in-tihar-owaisi-a-non-muslim/articleshow/136433310.cms",
+      "published": "Fri, 04 Dec 2026 00:50:15 +0530",
+      "image_url": "https://static.toiimg.com/photo/msid-136436859,imgsize-1514306.cms",
+      "summary": "National Conference chief Farooq Abdullah called Baramulla MP Engineer Rashid a \u201cBJP spy in Tihar jail\u201d after records showed he switched his vote from \u2018No\u2019 to \u2018Yes\u2019 on the delimitation Bill. He also accused AIMIM chief Asaduddin Owaisi of betraying Muslims for abstaining.",
+      "model": "facebook/bart-large-cnn (HuggingFace API)",
+      "time_sec": 15.09
+    },
+    {
+      "category": "Top Stories",
+      "title": "'Bigger than the spy scandal': Nvidia CEO's wider China links under scrutiny",
+      "url": "https://timesofindia.indiatimes.com/world/us/spy-is-the-smallest-part-nvidia-ceos-china-links-go-beyond-alleged-affair-says-us-lawmaker/articleshow/136437058.cms",
+      "published": "Fri, 04 Dec 2026 06:19:59 +0530",
+      "image_url": "https://static.toiimg.com/photo/msid-136437064,imgsize-38508.cms",
+      "summary": "",
+      "model": "facebook/bart-large-cnn (HuggingFace API)",
+      "time_sec": 0.0
     },
     {
       "category": "India",
-      "title": "California tribe puts 1,200 acres of ancestral land to use, growing fruit and raising cattle",
-      "url": "https://timesofindia.indiatimes.com/world/us/three-conservation-groups-gave-a-native-american-tribe-more-than-1200-acres-of-its-ancestral-land-in-california-in-2023-three-years-later-members-are-growing-fruit-and-raising-cattle-on-the-property/articleshow/136384934.cms",
-      "published": "2026-12-03T00:52:11+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136389458,imgsize-1598272.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136384934.cms\" />The Tubatulabal Tribe has successfully reclaimed 1,240 acres of their ancestral land in California's Kern River Valley. Thanks to the collaboration between conservation groups and state agencies, the tribe now actively engages in farming, cattle ranching, and preserving their cultural heritage on this historically rich land, which also harbors a variety of wildlife and native plant species.",
+      "title": "Run BTS Appearance: IShowSpeed names BTS as dream collaborators; fans urge joint show, no project confirmed",
+      "url": "https://timesofindia.indiatimes.com/world/us-streamers/maybe-after-their-tour-ishowspeeds-bts-collaboration-wish-sends-fans-into-a-frenzy-with-hilarious-run-bts-requests/articleshow/136436877.cms",
+      "published": "2026-12-04T05:36:00+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136436881,imgsize-1232309.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136436877.cms\" />IShowSpeed has named BTS as his dream music collaboration, sending ARMY into a frenzy. Fans flooded social media with requests for a joint project, particularly an appearance on Run BTS.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
       "time_sec": 15.11
+    },
+    {
+      "category": "India",
+      "title": "Grandson sells rare gold LEGO brick inherited from grandfather for \u20ac15,000 at auction",
+      "url": "https://timesofindia.indiatimes.com/world/europe/in-1980-a-lego-employee-received-a-14-karat-gold-brick-to-celebrate-25-years-with-the-company-46-years-later-his-grandson-inherited-one-of-the-worlds-rarest-lego-collectibles-and-sold-it-at-auction-for-15000-before-fees/articleshow/136433293.cms",
+      "published": "2026-12-04T00:57:18+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136433491,imgsize-292836.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136433293.cms\" />In an extraordinary auction, a stunning 14-karat gold LEGO brick fetched an impressive \u20ac15,000. Awarded to a loyal LEGO worker for his 25 years of dedication, this rare piece was later inherited by his grandson, who opted to put it up for sale.",
+      "model": "facebook/bart-large-cnn (HuggingFace API)",
+      "time_sec": 15.09
+    },
+    {
+      "category": "India",
+      "title": "Canadian woman loses court fight after discovering her cottage stood on public land",
+      "url": "https://timesofindia.indiatimes.com/world/canada/a-canadian-woman-paid-c320000-for-a-50-acre-property-in-2022-only-to-discover-its-four-bedroom-cottage-stood-on-neighbouring-public-land-a-court-upheld-the-provinces-refusal-to-sell-her-that-land/articleshow/136430607.cms",
+      "published": "2026-12-04T00:42:38+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136433272,imgsize-2077023.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136430607.cms\" />In December 2022, Ingrid Posendorf acquired a 50-acre estate in northern Ontario, believing a cottage was part of the deal. However, when she attempted to sell the property in April 2023, she discovered the cottage was situated on Crown land.",
+      "model": "facebook/bart-large-cnn (HuggingFace API)",
+      "time_sec": 15.08
+    },
+    {
+      "category": "India",
+      "title": "Chicago reaches $17.5 million settlement with Grubhub, offering relief to restaurants and customers",
+      "url": "https://timesofindia.indiatimes.com/world/us/chicago-has-reached-a-17-5-million-settlement-with-grubhub-five-years-after-suing-the-food-delivery-company-over-its-business-practices-eligible-restaurants-and-customers-will-receive-financial-relief/articleshow/136427364.cms",
+      "published": "2026-12-04T06:00:00+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136427444,imgsize-155552.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136427364.cms\" />In a significant move, Chicago has settled a case with Grubhub for $17.5 million, addressing accusations of damaging local restaurants during the pandemic. The funds include $4 million in consumer credits and $9.5 million designated for restaurants.",
+      "model": "facebook/bart-large-cnn (HuggingFace API)",
+      "time_sec": 15.08
     },
     {
       "category": "Technology",
@@ -121,44 +121,44 @@
       "image_url": "https://static.toiimg.com/photo/msid-108562767,imgsize-729272.cms",
       "summary": "The TOI Tech Desk is a dedicated team of journalists committed to delivering the latest and most relevant news from the world of technology to readers of The Times of India. TOI Tech Desk\u00e2\u0080\u0099s news coverage spans a wide spectrum across gadget launches, gadget reviews, trends, in-depth analysis, exclusive reports and breaking stories that impact technology and the digital universe.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.07
+      "time_sec": 15.1
     },
     {
       "category": "Business",
-      "title": "RBI proposes doubling cut-off for wilful defaults",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/rbi-proposes-doubling-cut-off-for-wilful-defaults/articleshow/136391124.cms",
-      "published": "2026-12-03T02:42:06+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136391132,imgsize-1083507.cms",
+      "title": "19 state power utilities gear up for public floats",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/19-state-power-utilities-gear-up-for-public-floats/articleshow/136434118.cms",
+      "published": "2026-12-04T02:33:07+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136434126,imgsize-1248028.cms",
+      "summary": "Determine the monthly installment amount for a loan Estimate the returns on investments made through SIPs Find out maturity amount and interest earned on PPF Check maturity amount and interest earned on an FD Estimate the pension amount and corpus accumulated under NPS A Mutual Fund Calculator helps estimate the future value of investments.",
+      "model": "facebook/bart-large-cnn (HuggingFace API)",
+      "time_sec": 15.13
+    },
+    {
+      "category": "Business",
+      "title": "Trusts row: Mehli challenges Noel's religious eligibility again",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/trusts-row-mehli-challenges-noels-religious-eligibility-again/articleshow/136434088.cms",
+      "published": "2026-12-04T02:28:54+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136434104,imgsize-1138948.cms",
+      "summary": "Determine the monthly installment amount for a loan Estimate the returns on investments made through SIPs Find out maturity amount and interest earned on PPF Check maturity amount and interest earned on an FD Estimate the pension amount and corpus accumulated under NPS A Mutual Fund Calculator helps estimate the future value of investments.",
+      "model": "facebook/bart-large-cnn (HuggingFace API)",
+      "time_sec": 15.09
+    },
+    {
+      "category": "Business",
+      "title": "Foreign exchange compliance burden on MSMEs eased by central bank",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/foreign-exchange-compliance-burden-on-msmes-eased-by-central-bank/articleshow/136434069.cms",
+      "published": "2026-12-04T02:23:47+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136434075,imgsize-994166.cms",
       "summary": "Determine the monthly installment amount for a loan Estimate the returns on investments made through SIPs Find out maturity amount and interest earned on PPF Check maturity amount and interest earned on an FD Estimate the pension amount and corpus accumulated under NPS A Mutual Fund Calculator helps estimate the future value of investments.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
       "time_sec": 15.1
     },
     {
       "category": "Business",
-      "title": "Jio Platforms, Accenture to pump $480 million into venture",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/jio-platforms-accenture-to-pump-480-million-into-venture/articleshow/136391092.cms",
-      "published": "2026-12-03T02:39:48+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136391110,imgsize-475459.cms",
-      "summary": "Determine the monthly installment amount for a loan Estimate the returns on investments made through SIPs Find out maturity amount and interest earned on PPF Check maturity amount and interest earned on an FD Estimate the pension amount and corpus accumulated under NPS A Mutual Fund Calculator helps estimate the future value of investments.",
-      "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.1
-    },
-    {
-      "category": "Business",
-      "title": "Cost cuts, R&amp;D can boost manufacturing: Ficci chief",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/cost-cuts-rd-can-boost-manufacturing-ficci-chief/articleshow/136391000.cms",
-      "published": "2026-12-03T02:32:41+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136391024,imgsize-748319.cms",
-      "summary": "Determine the monthly installment amount for a loan Estimate the returns on investments made through SIPs Find out maturity amount and interest earned on PPF Check maturity amount and interest earned on an FD Estimate the pension amount and corpus accumulated under NPS A Mutual Fund Calculator helps estimate the future value of investments.",
-      "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.1
-    },
-    {
-      "category": "Business",
-      "title": "When Warren Buffett exited India $75 million in red",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/when-warren-buffett-exited-india-75-million-in-red/articleshow/136390956.cms",
-      "published": "2026-12-03T02:28:37+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136390981,imgsize-1202779.cms",
+      "title": "As gold prices cool, lenders step up auctions of jewellery",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/as-gold-prices-cool-lenders-step-up-auctions-of-jewellery/articleshow/136434048.cms",
+      "published": "2026-12-04T02:17:08+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136434060,imgsize-1501511.cms",
       "summary": "Determine the monthly installment amount for a loan Estimate the returns on investments made through SIPs Find out maturity amount and interest earned on PPF Check maturity amount and interest earned on an FD Estimate the pension amount and corpus accumulated under NPS A Mutual Fund Calculator helps estimate the future value of investments.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
       "time_sec": 15.1
@@ -171,7 +171,7 @@
       "image_url": "https://static.toiimg.com/photo/msid-55231018,imgsize-115793.cms",
       "summary": "2nd Test: India beat Bangladesh by seven wickets to sweep series 2nd Test, Day 4: India push for victory with T20-style batting 2nd Test, Day 1: B'desh 107/3 vs India on rain-shortened opening day Ashwin shines as India hammer Bangladesh in Chennai Test 1st Test, Day 3: India hold upper hand despite spirited Bangladesh chase 1st Test, Day 2: India in box seat after Bumrah takes four-for vs B'desh 1st Test, Day 1: Ashwin, Jadeja dig India out of trouble vs B'desh France waves farewell to Paralympics with spectacular ceremony Navdeep's gold, Simran's bronze take India's medal tally to 29 Paris Paralympics: India's flag bearers for closing ceremony.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.13
+      "time_sec": 15.08
     },
     {
       "category": "Sports",
@@ -181,7 +181,7 @@
       "image_url": "https://static.toiimg.com/photo/msid-55141314,imgsize-418241.cms",
       "summary": "2nd Test: India beat Bangladesh by seven wickets to sweep series 2nd Test, Day 4: India push for victory with T20-style batting 2nd Test, Day 1: B'desh 107/3 vs India on rain-shortened opening day Ashwin shines as India hammer Bangladesh in Chennai Test 1st Test, Day 3: India hold upper hand despite spirited Bangladesh chase 1st Test, Day 2: India in box seat after Bumrah takes four-for vs B'desh 1st Test, Day 1: Ashwin, Jadeja dig India out of trouble vs B'desh France waves farewell to Paralympics with spectacular ceremony Navdeep's gold, Simran's bronze take India's medal tally to 29 Paris Paralympics: India's flag bearers for closing ceremony.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.06
+      "time_sec": 15.12
     },
     {
       "category": "Sports",
@@ -191,7 +191,7 @@
       "image_url": "https://static.toiimg.com/photo/msid-55137561,imgsize-493316.cms",
       "summary": "2nd Test: India beat Bangladesh by seven wickets to sweep series 2nd Test, Day 4: India push for victory with T20-style batting 2nd Test, Day 1: B'desh 107/3 vs India on rain-shortened opening day Ashwin shines as India hammer Bangladesh in Chennai Test 1st Test, Day 3: India hold upper hand despite spirited Bangladesh chase 1st Test, Day 2: India in box seat after Bumrah takes four-for vs B'desh 1st Test, Day 1: Ashwin, Jadeja dig India out of trouble vs B'desh France waves farewell to Paralympics with spectacular ceremony Navdeep's gold, Simran's bronze take India's medal tally to 29 Paris Paralympics: India's flag bearers for closing ceremony.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.12
+      "time_sec": 15.09
     },
     {
       "category": "Sports",
@@ -201,87 +201,87 @@
       "image_url": "https://static.toiimg.com/photo/msid-55137685,imgsize-46999.cms",
       "summary": "2nd Test: India beat Bangladesh by seven wickets to sweep series 2nd Test, Day 4: India push for victory with T20-style batting 2nd Test, Day 1: B'desh 107/3 vs India on rain-shortened opening day Ashwin shines as India hammer Bangladesh in Chennai Test 1st Test, Day 3: India hold upper hand despite spirited Bangladesh chase 1st Test, Day 2: India in box seat after Bumrah takes four-for vs B'desh 1st Test, Day 1: Ashwin, Jadeja dig India out of trouble vs B'desh France waves farewell to Paralympics with spectacular ceremony Navdeep's gold, Simran's bronze take India's medal tally to 29 Paris Paralympics: India's flag bearers for closing ceremony.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.12
+      "time_sec": 15.11
     },
     {
       "category": "Education",
-      "title": "US December 2026 Visa Bulletin: What Indian professionals waiting for US green cards should know",
-      "url": "https://timesofindia.indiatimes.com/education/news/us-december-2026-visa-bulletin-what-indian-professionals-waiting-for-us-green-cards-should-know/articleshow/136370378.cms",
-      "published": "2026-12-03T00:23:00+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136370748,imgsize-162308.cms",
-      "summary": "<a href=\"https://timesofindia.indiatimes.com/education/news/us-december-2026-visa-bulletin-what-indian-professionals-waiting-for-us-green-cards-should-know/articleshow/136370378.cms\"><img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136370378.cms\" /></a>The US Department of State's December 2026 Visa Bulletin has retained existing employment-based green card filing cut-off dates for Indian applicants, offering no relief to professionals awaiting permanent residency. The EB-1 filing date remains July 1, 2024, while EB-2 and EB-3 cut-offs stay at January 15, 2015.",
+      "title": "GSEB Gujarat board SSC, HSC board exam time table 2027 out; check complete class 10, 12 schedule",
+      "url": "https://timesofindia.indiatimes.com/education/news/gseb-gujarat-board-ssc-hsc-board-exam-time-table-2027-out-check-complete-class-10-12-schedule/articleshow/136436864.cms",
+      "published": "2026-12-04T05:18:06+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136436878,imgsize-215350.cms",
+      "summary": "<a href=\"https://timesofindia.indiatimes.com/education/news/gseb-gujarat-board-ssc-hsc-board-exam-time-table-2027-out-check-complete-class-10-12-schedule/articleshow/136436864.cms\"><img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136436864.cms\" /></a>Gujarat Secondary and Higher Secondary Education Board has released the examination dates for SSC and HSC in 2027. Class 10 board exams will start on March 2 and end on March 17 in 2027.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.17
+      "time_sec": 15.08
     },
     {
       "category": "Education",
-      "title": "UPCISB Mains result 2026 declared for 2,085 posts; post-wise merit lists and interview shortlist PDFs released: Direct link to download here",
-      "url": "https://timesofindia.indiatimes.com/education/news/upcisb-mains-result-2026-declared-for-2085-posts-post-wise-merit-lists-and-interview-shortlist-pdfs-released-direct-link-to-download-here/articleshow/136384324.cms",
-      "published": "2026-12-02T22:20:49+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136384554,imgsize-176862.cms",
-      "summary": "<a href=\"https://timesofindia.indiatimes.com/education/news/upcisb-mains-result-2026-declared-for-2085-posts-post-wise-merit-lists-and-interview-shortlist-pdfs-released-direct-link-to-download-here/articleshow/136384324.cms\"><img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136384324.cms\" /></a>The Uttar Pradesh Co-operative Institutional Service Board (UPCISB) has declared the Mains Result 2026 for 2,085 vacancies under the Combined Co-operative Banking, Non-Banking and Technical Services Examination. Candidates can download post-wise result PDFs from the official website and check their roll numbers to confirm whether they have qualified for the interview round..",
-      "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.1
-    },
-    {
-      "category": "Education",
-      "title": "Punjab Lecturer result 2026 out: ERD releases subject-wise merit list for 1,013 posts, download PDF, check complete details here",
-      "url": "https://timesofindia.indiatimes.com/education/news/punjab-lecturer-result-2026-out-erd-releases-subject-wise-merit-list-for-1013-posts-download-pdf-check-complete-details-here/articleshow/136383848.cms",
-      "published": "2026-12-02T22:07:39+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136384094,imgsize-91674.cms",
-      "summary": "<a href=\"https://timesofindia.indiatimes.com/education/news/punjab-lecturer-result-2026-out-erd-releases-subject-wise-merit-list-for-1013-posts-download-pdf-check-complete-details-here/articleshow/136383848.cms\"><img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136383848.cms\" /></a>The Education Recruitment Directorate (ERD), Punjab, has released the Punjab Lecturer Result 2026 and subject-wise merit list for 1,013 Lecturer (Group B) vacancies. Candidates can download the fresh and backlog cadre merit list PDFs from erd.punjab.gov.in and check their roll numbers.",
-      "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.09
-    },
-    {
-      "category": "Education",
-      "title": "Punjab Lecturer result 2026 out: ERD releases subject-wise merit list PDF for 1,013 posts, check details here",
-      "url": "https://timesofindia.indiatimes.com/education/news/punjab-lecturer-result-2026-out-erd-releases-subject-wise-merit-list-pdf-for-1013-posts-check-details-here/articleshow/136383100.cms",
-      "published": "2026-12-02T21:44:05+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136383276,imgsize-85380.cms",
-      "summary": "<a href=\"https://timesofindia.indiatimes.com/education/news/punjab-lecturer-result-2026-out-erd-releases-subject-wise-merit-list-pdf-for-1013-posts-check-details-here/articleshow/136383100.cms\"><img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136383100.cms\" /></a>The Education Recruitment Directorate (ERD), Punjab, has published the subject-wise merit list for the Lecturer Recruitment 2026 on December 2. The recruitment covers 1,013 Group B vacancies, including 829 fresh and 184 backlog posts.",
-      "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.09
-    },
-    {
-      "category": "Entertainment",
-      "title": "'We did not file a case for money': Vithabai Narayangaonkar's daughter on 'Eetha' row",
-      "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/vithabai-narayangaonkars-daughter-mangala-bansode-breaks-silence-on-eetha-row-we-did-not-file-a-case-for-money-urges-laxman-utekar-to-call-family-for-screening/articleshow/136385901.cms",
-      "published": "2026-12-02T23:11:56+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136386186,imgsize-816659.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136385901.cms\" />Mangala Bansode has affirmed that her family welcomes the upcoming biopic centered on their mother, Vithabai Narayangaonkar. She stressed the significance of attending a screening to grasp the film's representation of their mother.",
+      "title": "UK universities face \u00a31.4 billion income shortfall after international student confirmations decline 15.3%; what Indian applicants should check before paying tuition deposits",
+      "url": "https://timesofindia.indiatimes.com/education/news/uk-universities-face-1-4-billion-income-shortfall-after-international-student-confirmations-decline-15-3-what-indian-applicants-should-check-before-paying-tuition-deposits/articleshow/136413795.cms",
+      "published": "2026-12-03T21:04:00+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136411760,imgsize-197022.cms",
+      "summary": "<a href=\"https://timesofindia.indiatimes.com/education/news/uk-universities-face-1-4-billion-income-shortfall-after-international-student-confirmations-decline-15-3-what-indian-applicants-should-check-before-paying-tuition-deposits/articleshow/136413795.cms\"><img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136413795.cms\" /></a>Universities across England are facing a projected \u00a31.4 billion income shortfall for 2026-27 amid declining international student recruitment. The Office for Students has placed 73 higher education institutions under heightened financial monitoring, including 15 facing acute financial concerns.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
       "time_sec": 15.11
     },
     {
-      "category": "Entertainment",
-      "title": "Shabana Azmi reveals she fractured her foot, shares hospital bed pic with Aparna Sen",
-      "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/shabana-azmi-reveals-she-fractured-her-foot-shares-hospital-bed-pic-with-aparna-sen-farah-khan-mira-nair-dia-mirza-and-others-react/articleshow/136383783.cms",
-      "published": "2026-12-02T22:05:27+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136383945,imgsize-450970.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136383783.cms\" />While lying in a hospital bed, Shabana Azmi provided a heartfelt update regarding her health condition, expressing her dismay at missing the launch of Aparna Sen's photography book, 'My Gaze'. Industry colleagues have reached out to her with warm messages and wishes for a speedy recovery, highlighting the deep bond between the two actresses, who have worked together on numerous acclaimed projects..",
+      "category": "Education",
+      "title": "US Senate votes 46\u201352 against taking up bid to overturn fixed-stay student visa rule: Why Indian F-1 students remain protected by a court order for now",
+      "url": "https://timesofindia.indiatimes.com/education/news/us-senate-votes-4652-against-taking-up-bid-to-overturn-fixed-stay-student-visa-rule-why-indian-f-1-students-remain-protected-by-a-court-order-for-now/articleshow/136413725.cms",
+      "published": "2026-12-03T19:03:00+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136407140,imgsize-251006.cms",
+      "summary": "<a href=\"https://timesofindia.indiatimes.com/education/news/us-senate-votes-4652-against-taking-up-bid-to-overturn-fixed-stay-student-visa-rule-why-indian-f-1-students-remain-protected-by-a-court-order-for-now/articleshow/136413725.cms\"><img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136413725.cms\" /></a>The US Senate has voted 46\u201352 against advancing a resolution to overturn the proposed fixed-stay visa rule for international students and exchange visitors. However, Indian F-1 students remain protected for now because a federal court vacated the Department of Homeland Security's rule on November 16.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.14
+      "time_sec": 15.11
+    },
+    {
+      "category": "Education",
+      "title": "CCL Apprentice recruitment 2026: Applications open for 1,181 trade, technician and graduate posts",
+      "url": "https://timesofindia.indiatimes.com/education/news/ccl-apprentice-recruitment-2026-applications-open-for-1181-trade-technician-and-graduate-posts/articleshow/136410543.cms",
+      "published": "2026-12-03T17:35:00+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136410976,imgsize-104278.cms",
+      "summary": "<a href=\"https://timesofindia.indiatimes.com/education/news/ccl-apprentice-recruitment-2026-applications-open-for-1181-trade-technician-and-graduate-posts/articleshow/136410543.cms\"><img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136410543.cms\" /></a>CCL Apprentice recruitment 2026: Central Coalfields Limited has announced 1,181 apprenticeship vacancies for the 2026-27 financial year across Trade, Fresher, Technician and Graduate categories. Eligible candidates with Class 10, Class 12, ITI, diploma or graduate qualifications can apply through the NAPS or NATS portals.",
+      "model": "facebook/bart-large-cnn (HuggingFace API)",
+      "time_sec": 15.1
     },
     {
       "category": "Entertainment",
-      "title": "Bhuvan Bam issues apology after backlash over alleged objectionable jokes: 'Uske liye dil se maafi'",
-      "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/bhuvan-bam-issues-heartfelt-apology-after-backlash-over-alleged-objectionable-jokes-and-gestures-at-university-event-my-actions-have-hurt-some-people-aur-uske-liye-dil-se-maafi/articleshow/136383097.cms",
-      "published": "2026-12-02T21:44:58+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136383260,imgsize-484894.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136383097.cms\" />Bhuvan Bam has taken to social media to issue an apology after facing backlash for his conduct during a recent performance on 'The Lavari Show.' His jokes and gestures were deemed inappropriate, prompting multiple FIRs for obscenity. Bam expressed sincere regret and vowed to change his behavior in future shows, emphasizing his deep appreciation for the support he receives from his devoted fans..",
+      "title": "'Ramayana' day 29: Ranbir, Yash film crosses Rs 1,881 cr worldwide",
+      "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/ramayana-rise-of-a-legend-box-office-collection-day-29-ranbir-kapoor-yash-film-crosses-rs-1881-cr-worldwide-as-supreme-court-dismisses-certification-plea-india-net-reaches-rs-1054-cr/articleshow/136436968.cms",
+      "published": "2026-12-04T05:46:02+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136436972,imgsize-235310.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136436968.cms\" />Ramayana: Rise of a Legend experienced a decline in daily box office earnings on December 3. The film's cumulative India net collection now stands at Rs 1,054.35 cr, with gross earnings of Rs 1,258.95 cr.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.13
+      "time_sec": 15.07
     },
     {
       "category": "Entertainment",
-      "title": "Michael Caine was unable to walk for a year, needed round-the-clock care",
-      "url": "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/michael-caine-couldnt-walk-for-a-year-before-his-death-at-93-received-round-the-clock-nursing-care-close-friend-recalls-finding-the-actor-frail-and-seated-in-an-armchair-during-final-visit/articleshow/136382079.cms",
-      "published": "2026-12-02T21:18:02+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136382363,imgsize-76519.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136382079.cms\" />Michael Caine spent his final years battling mobility problems after undergoing spinal surgery in 2022. The legendary actor relied on round-the-clock care at his London home, where wife Shakira, daughter Natasha and grandchildren remained close.",
+      "title": "'Mayan' BO day 1 vs 'Hail Mary'",
+      "url": "https://timesofindia.indiatimes.com/entertainment/malayalam/movies/news/mayan-beyond-the-shadows-box-office-collection-day-1-vs-hail-mary-jayasuryas-thriller-opens-with-rs-3-55-cr-gross-kunchacko-boban-film-earns-rs-53-lakh-on-day-8/articleshow/136437167.cms",
+      "published": "2026-12-04T06:38:47+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136437179,imgsize-369000.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136437167.cms\" />Jayasurya's latest movie, 'Mayan - Beyond The Shadows,' made a remarkable debut on December 3, 2026, amassing Rs 3.05 cr net from 968 screenings nationwide. Kerala dominated the earnings by contributing a staggering 91.5% of the total revenue.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.12
+      "time_sec": 15.08
+    },
+    {
+      "category": "Entertainment",
+      "title": "'Aakasamlo Oka Tara' BO day 14: Compare with 'Sita Ramam'",
+      "url": "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/aakasamlo-oka-tara-box-office-collection-day-14-dulquer-salmaans-film-earns-rs-1-40-cr-how-does-it-compare-with-sita-ramam/articleshow/136437025.cms",
+      "published": "2026-12-04T06:10:19+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136437030,imgsize-315436.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136437025.cms\" />Aakasamlo Oka Tara experienced a decline in its second-week collections, earning Rs 1.40 crore on December 3. Its cumulative domestic net collection reached Rs 44.78 crore, while its worldwide gross totaled Rs 71.42 crore.",
+      "model": "facebook/bart-large-cnn (HuggingFace API)",
+      "time_sec": 15.16
+    },
+    {
+      "category": "Entertainment",
+      "title": "'Gunmaaster G9' day 7 vs 'Yeh Prem Mol Liya': Emraan film closes week one at Rs 20.75 cr",
+      "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/gunmaaster-g9-box-office-collection-day-7-vs-yeh-prem-mol-liya-emraan-hashmi-film-closes-week-one-at-rs-20-75-cr-worldwide-gross-reaches-rs-25-95-cr-ayushmann-khurrana-sharvari-starrer-leads-with-rs-37-43-cr/articleshow/136436997.cms",
+      "published": "2026-12-04T05:57:12+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136437006,imgsize-273784.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136436997.cms\" />Gunmaaster G9 and Yeh Prem Mol Liya concluded their first week in theatres on December 3. Gunmaaster G9 recorded lower earnings than Yeh Prem Mol Liya, although the decline was smaller.",
+      "model": "facebook/bart-large-cnn (HuggingFace API)",
+      "time_sec": 15.08
     }
   ]
 }
