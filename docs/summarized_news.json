@@ -1,87 +1,87 @@
 {
-  "generated_at": "2026-12-07T08:49:31",
+  "generated_at": "2026-12-08T11:12:08",
   "model": "facebook/bart-large-cnn (HuggingFace API)",
   "total": 28,
   "articles": [
     {
       "category": "Top Stories",
-      "title": "'You worry too much about my family': Tejashwi responds to cross-voting 'deal' charge",
-      "url": "https://timesofindia.indiatimes.com/india/elephants-teeth-tejashwi-targets-delimitation-bill-in-bihar-assembly-as-rjd-faces-cross-voting-heat/articleshow/136518309.cms",
-      "published": "Mon, 07 Dec 2026 12:40:40 +0530",
-      "image_url": "https://static.toiimg.com/photo/msid-136518374,imgsize-809065.cms",
+      "title": "Do not kill missing tiger T37, capture it alive: Madras HC tells Tamil Nadu govt",
+      "url": "https://timesofindia.indiatimes.com/city/chennai/do-not-kill-missing-tiger-t37-capture-it-alive-madras-hc-tells-tamil-nadu/articleshow/136556607.cms",
+      "published": "Tue, 08 Dec 2026 15:48:59 +0530",
+      "image_url": "https://static.toiimg.com/photo/msid-136556741,imgsize-180989.cms",
+      "summary": "Madras high court has issued a directive to the Tamil Nadu forest department regarding missing tiger T37. The tiger escaped from a rescue and rehabilitation center in Vandalur on December 5.",
+      "model": "facebook/bart-large-cnn (HuggingFace API)",
+      "time_sec": 15.12
+    },
+    {
+      "category": "Top Stories",
+      "title": "'Racist': Congress leader Khera accuses PM Modi of tanning skin before TN visits",
+      "url": "https://timesofindia.indiatimes.com/india/racist-deeply-insulting-congress-leader-pawan-khera-accuses-pm-modi-of-tanning-skin-before-tamil-nadu-visits/articleshow/136556759.cms",
+      "published": "Tue, 08 Dec 2026 15:54:14 +0530",
+      "image_url": "https://static.toiimg.com/photo/msid-136556915,imgsize-1367307.cms",
       "summary": "",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
       "time_sec": 0.0
     },
     {
       "category": "Top Stories",
-      "title": "Assam, Bihar become first states to ratify delimitation bill",
-      "url": "https://timesofindia.indiatimes.com/india/assam-bihar-become-first-states-to-ratify-delimitation-bill/articleshow/136517930.cms",
-      "published": "Mon, 07 Dec 2026 13:47:41 +0530",
-      "image_url": "https://static.toiimg.com/photo/msid-136520004,imgsize-228542.cms",
-      "summary": "",
-      "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 0.0
-    },
-    {
-      "category": "Top Stories",
-      "title": "2002 gangrape case: SC allows Bilkis Bano to join proceedings on bail pleas of 2 convicts",
-      "url": "https://timesofindia.indiatimes.com/india/sc-makes-bilkis-bano-party-in-appeals-filed-by-gujarat-riots-gangrape-convicts/articleshow/136517383.cms",
-      "published": "Mon, 07 Dec 2026 11:59:44 +0530",
-      "image_url": "https://static.toiimg.com/photo/msid-136517389,imgsize-26994.cms",
-      "summary": "",
-      "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 0.0
-    },
-    {
-      "category": "Top Stories",
-      "title": "'Cricket is not just about playing for India': Sreesanth's advice to dropped Samson",
-      "url": "https://timesofindia.indiatimes.com/sports/cricket/news/cricket-is-not-just-about-playing-for-india-sreesanths-advice-to-dropped-sanju-samson/articleshow/136520217.cms",
-      "published": "Mon, 07 Dec 2026 13:58:12 +0530",
-      "image_url": "https://static.toiimg.com/photo/msid-136520276,imgsize-83372.cms",
-      "summary": "S Sreesanth has encouraged Sanju Samson to maintain his passion for cricket after being omitted from the national team. He highlighted the importance of consistent performances in domestic matches to regain selectors' trust after Samson's inconsistent returns.",
-      "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.14
-    },
-    {
-      "category": "India",
-      "title": "Earlier Will Restored: Court overturns fraudulent will; \u00a3115,000 costs ordered",
-      "url": "https://timesofindia.indiatimes.com/world/uk/a-family-row-that-worsened-over-wedding-seating-ended-in-a-400000-inheritance-battle-a-london-judge-restored-a-2015-will-splitting-the-estate-four-ways-and-ordered-the-younger-son-and-his-wife-to-pay-115000-upfront/articleshow/136182529.cms",
-      "published": "2026-12-07T13:02:00+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136182617,imgsize-665820.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136182529.cms\" />A long-standing family feud led to a court ruling that reinstated Gowerdhan Dass's original will, originally valued at \u00a3400,000. The court determined that his youngest son and daughter-in-law had improperly influenced Dass to cut out other heirs.",
-      "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.14
-    },
-    {
-      "category": "India",
-      "title": "From white farmer genocide claims to Hamas: Why Trump wants South Africa out of G20",
-      "url": "https://timesofindia.indiatimes.com/world/us/from-white-farmer-genocide-claims-to-hamas-why-trump-wants-south-africa-out-of-g20/articleshow/136518565.cms",
-      "published": "2026-12-07T12:58:06+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136518826,imgsize-116606.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136518565.cms\" />",
-      "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 0.0
-    },
-    {
-      "category": "India",
-      "title": "Quote of the day by Denzel Washington: \"It's not about what you have or even what you've accomplished\u2026 It's about\u2026\"",
-      "url": "https://timesofindia.indiatimes.com/world/us/quote-of-the-day-by-denzel-washington-its-not-about-what-you-have-or-even-what-youve-accomplished-its-about-a-simple-lesson-on-success-mentorship-and-giving-back/articleshow/136518319.cms",
-      "published": "2026-12-07T12:46:41+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136518517,imgsize-64871.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136518319.cms\" />",
-      "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 0.0
-    },
-    {
-      "category": "India",
-      "title": "Canadian court rules creek pollution claims cannot rely on traditional property rights",
-      "url": "https://timesofindia.indiatimes.com/world/canada/a-canadian-couple-sued-their-town-over-alleged-contamination-of-a-creek-running-through-their-property-five-appeal-judges-have-now-ruled-that-the-traditional-property-right-they-relied-on-no-longer-survives/articleshow/136498521.cms",
-      "published": "2026-12-07T12:12:18+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136498545,imgsize-924741.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136498521.cms\" />A recent ruling by the British Columbia Court of Appeal has significant implications for landowners. The court determined that traditional common-law rights to clean water from streams no longer exist.",
+      "title": "Spanish commentators' racist remarks during Gukesh vs Sindarov game spark row",
+      "url": "https://timesofindia.indiatimes.com/sports/chess/curry-masala-to-people-from-delhi-are-cheating-spanish-commentators-racist-remarks-during-gukesh-game-spark-row/articleshow/136555688.cms",
+      "published": "Tue, 08 Dec 2026 15:22:01 +0530",
+      "image_url": "https://static.toiimg.com/photo/msid-136555975,imgsize-52103.cms",
+      "summary": "As Gukesh pushed his passed pawn closer to promotion in the endgame, the commentators switched from Spanish to an exaggerated Indian accent. They made remarks including \"curry masala for dinner\", \"quick curry\" and \"people from Delhi are cheating\".",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
       "time_sec": 15.13
+    },
+    {
+      "category": "Top Stories",
+      "title": "Mansion near Jeff Bezos\u2019 three homes on Miami's \u2018Billionaire Bunker\u2019 goes on sale",
+      "url": "https://timesofindia.indiatimes.com/technology/tech-news/jeff-bezos-owns-three-homes-on-miamis-billionaire-bunker-now-a-45-million-mansion-goes-on-sale-near-amazon-founders-golden-beach-estate/articleshow/136555328.cms",
+      "published": "Tue, 08 Dec 2026 15:01:24 +0530",
+      "image_url": "https://static.toiimg.com/photo/msid-136555374,imgsize-171899.cms",
+      "summary": "A stunning mansion is now up for grabs in Golden Beach, with a staggering price tag of $45 million. This impressive residence boasts seven spacious bedrooms and an expansive 8,000 square feet of luxurious living area.",
+      "model": "facebook/bart-large-cnn (HuggingFace API)",
+      "time_sec": 15.09
+    },
+    {
+      "category": "India",
+      "title": "Walmart employee records revive 63-year-old Indiana woman's lawsuit over cucumber-related fall at store",
+      "url": "https://timesofindia.indiatimes.com/world/us/a-63-year-old-indiana-woman-picked-up-a-cucumber-at-walmart-and-suffered-broken-bones-when-she-fell-the-retailer-won-an-initial-court-ruling-but-its-own-employee-records-helped-revive-her-lawsuit-four-years-later/articleshow/136556345.cms",
+      "published": "2026-12-08T16:16:18+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136556444,imgsize-1795769.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136556345.cms\" />A 63-year-old woman suffered serious injuries after falling while shopping at a Walmart in LaPorte, Indiana. She claimed her foot became trapped under a produce display.",
+      "model": "facebook/bart-large-cnn (HuggingFace API)",
+      "time_sec": 15.11
+    },
+    {
+      "category": "India",
+      "title": "Dog Reunited After 22 Days: Community search finds Tucker unharmed; coyote and pups spotted nearby",
+      "url": "https://timesofindia.indiatimes.com/world/us/a-nine-year-old-dog-disappeared-during-a-hike-in-new-yorks-adirondack-mountains-a-drone-operator-spotted-him-travelling-with-a-coyote-and-her-pups-before-he-was-reunited-with-his-owner-22-days-later/articleshow/136547684.cms",
+      "published": "2026-12-08T16:16:01+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136547700,imgsize-1064754.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136547684.cms\" />Tucker, a spirited Border Collie-Labrador mix, embarked on a thrilling adventure when he went missing during a hike in the Adirondack Mountains. After tireless efforts from locals and rangers, he was found alongside a female coyote.",
+      "model": "facebook/bart-large-cnn (HuggingFace API)",
+      "time_sec": 15.11
+    },
+    {
+      "category": "India",
+      "title": "Scientists find unusually old wolf in Canada, opening new questions about ageing",
+      "url": "https://timesofindia.indiatimes.com/science/wildlife/scientists-studying-wolves-in-coastal-canada-encountered-an-unusually-old-male-with-white-tufts-of-fur-an-examination-of-his-teeth-revealed-he-was-at-least-11-years-old-raising-new-questions-about-how-wolves-age/articleshow/136554959.cms",
+      "published": "2026-12-08T16:15:33+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136555462,imgsize-274026.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136554959.cms\" />Scientists studying wolves in coastal British Columbia, Canada, discovered that a male wolf named Guy Fieri lived for at least 11 years. An examination of his teeth revealed his age, which is unusually high for a wild wolf.",
+      "model": "facebook/bart-large-cnn (HuggingFace API)",
+      "time_sec": 15.11
+    },
+    {
+      "category": "India",
+      "title": "Gallantry Awards: Three survivors receive UK honours Child A believed youngest George Cross recipient",
+      "url": "https://timesofindia.indiatimes.com/world/uk/british-girl-injured-protecting-children-at-taylor-swift-themed-dance-class-during-knife-attack-receives-uks-top-bravery-award/articleshow/136557223.cms",
+      "published": "2026-12-08T16:09:05+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136557373,imgsize-1924754.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136557223.cms\" />",
+      "model": "facebook/bart-large-cnn (HuggingFace API)",
+      "time_sec": 0.0
     },
     {
       "category": "Technology",
@@ -121,44 +121,44 @@
       "image_url": "https://static.toiimg.com/photo/msid-108562767,imgsize-729272.cms",
       "summary": "The TOI Tech Desk is a dedicated team of journalists committed to delivering the latest and most relevant news from the world of technology to readers of The Times of India. TOI Tech Desk\u00e2\u0080\u0099s news coverage spans a wide spectrum across gadget launches, gadget reviews, trends, in-depth analysis, exclusive reports and breaking stories that impact technology and the digital universe.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
+      "time_sec": 15.09
+    },
+    {
+      "category": "Business",
+      "title": "Scotch whisky imports: GTRI welcomes provisional duty relief under India-UK trade pact",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/scotch-whisky-imports-gtri-welcomes-provisional-duty-relief-under-india-uk-trade-pact-seeks-final-order/articleshow/136556762.cms",
+      "published": "2026-12-08T16:10:55+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136557404,imgsize-76811.cms",
+      "summary": "Determine the monthly installment amount for a loan Estimate the returns on investments made through SIPs Find out maturity amount and interest earned on PPF Check maturity amount and interest earned on an FD Estimate the pension amount and corpus accumulated under NPS A Mutual Fund Calculator helps estimate the future value of investments.",
+      "model": "facebook/bart-large-cnn (HuggingFace API)",
+      "time_sec": 15.1
+    },
+    {
+      "category": "Business",
+      "title": "Indians back to buying fresh gold as prices crash; old jewellery exchanges half",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/indian-gold-buyers-are-back-as-prices-crash-from-rs-1-8-lakh-to-rs-1-25-lakh-per-10-gm-fewer-wedding-shoppers-are-exchanging-jewellery-and-exchanges-have-halved-from-nearly-25-tonnes-to-12-5-tonnes-in-november-as-families-return-to-buying-fresh-ornaments-and-heavier-bridal-pieces/articleshow/136551109.cms",
+      "published": "2026-12-08T14:10:46+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136551666,imgsize-750401.cms",
+      "summary": "Determine the monthly installment amount for a loan Estimate the returns on investments made through SIPs Find out maturity amount and interest earned on PPF Check maturity amount and interest earned on an FD Estimate the pension amount and corpus accumulated under NPS A Mutual Fund Calculator helps estimate the future value of investments.",
+      "model": "facebook/bart-large-cnn (HuggingFace API)",
+      "time_sec": 15.1
+    },
+    {
+      "category": "Business",
+      "title": "India weighs tax breaks for foreign investors in corporate bonds",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/india-weighs-tax-breaks-for-foreign-investors-in-corporate-bonds/articleshow/136555887.cms",
+      "published": "2026-12-08T15:37:17+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136556409,imgsize-66236.cms",
+      "summary": "Determine the monthly installment amount for a loan Estimate the returns on investments made through SIPs Find out maturity amount and interest earned on PPF Check maturity amount and interest earned on an FD Estimate the pension amount and corpus accumulated under NPS A Mutual Fund Calculator helps estimate the future value of investments.",
+      "model": "facebook/bart-large-cnn (HuggingFace API)",
       "time_sec": 15.11
     },
     {
       "category": "Business",
-      "title": "RBI's rate hikes could trigger slowdown despite strong GDP growth, Bernstein warns",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/rbis-rate-hikes-could-trigger-slowdown-despite-strong-gdp-growth-bernstein-warns/articleshow/136519873.cms",
-      "published": "2026-12-07T13:55:26+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136520129,imgsize-112696.cms",
-      "summary": "Determine the monthly installment amount for a loan Estimate the returns on investments made through SIPs Find out maturity amount and interest earned on PPF Check maturity amount and interest earned on an FD Estimate the pension amount and corpus accumulated under NPS A Mutual Fund Calculator helps estimate the future value of investments.",
-      "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.12
-    },
-    {
-      "category": "Business",
-      "title": "What's the outlook for Nifty for December 7-December 11 week? Check top stocks",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/stocks-to-buy-whats-the-outlook-for-nifty-for-december-07-december-11-week-check-list-of-top-stock-recommendations-axis-bank-and-bank-of-baroda/articleshow/136519574.cms",
-      "published": "2026-12-07T13:31:43+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136519674,imgsize-665624.cms",
-      "summary": "Determine the monthly installment amount for a loan Estimate the returns on investments made through SIPs Find out maturity amount and interest earned on PPF Check maturity amount and interest earned on an FD Estimate the pension amount and corpus accumulated under NPS A Mutual Fund Calculator helps estimate the future value of investments.",
-      "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.12
-    },
-    {
-      "category": "Business",
-      "title": "Vande Bharat food charges: Why IRCTC wants passengers to pay even if they don't eat",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/vande-bharat-food-charges-explained-why-irctc-wants-passengers-to-pay-whether-they-eat-or-not/articleshow/136518498.cms",
-      "published": "2026-12-07T13:15:08+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136518931,imgsize-330176.cms",
-      "summary": "Determine the monthly installment amount for a loan Estimate the returns on investments made through SIPs Find out maturity amount and interest earned on PPF Check maturity amount and interest earned on an FD Estimate the pension amount and corpus accumulated under NPS A Mutual Fund Calculator helps estimate the future value of investments.",
-      "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.06
-    },
-    {
-      "category": "Business",
-      "title": "Rs 45 lakh cash found in cousin\u2019s car, property dealer faces big tax addition; what ITAT ruled",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/rs-45-lakh-cash-found-in-cousins-car-property-dealer-says-he-had-already-declared-it-as-part-of-rs-1-08-crore-income-in-itr-taxman-assesses-total-income-at-over-rs-3-crore-but-itat-gives-part-relief-while-rejects-his-claim-that-the-seized-cash-and-rs-10-lakh-earnest-money-were-already-taxed/articleshow/136517339.cms",
-      "published": "2026-12-07T13:01:30+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136517971,imgsize-600975.cms",
+      "title": "Gold price prediction today: Should you buy gold on dips? Check December 8, 2026 outlook",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/gold-price-prediction-today-where-are-gold-rates-headed-on-december-08-2026-and-in-the-near-term-mcx-gold-silver-prices/articleshow/136550378.cms",
+      "published": "2026-12-08T11:54:36+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136550411,imgsize-668157.cms",
       "summary": "Determine the monthly installment amount for a loan Estimate the returns on investments made through SIPs Find out maturity amount and interest earned on PPF Check maturity amount and interest earned on an FD Estimate the pension amount and corpus accumulated under NPS A Mutual Fund Calculator helps estimate the future value of investments.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
       "time_sec": 15.11
@@ -171,7 +171,7 @@
       "image_url": "https://static.toiimg.com/photo/msid-55231018,imgsize-115793.cms",
       "summary": "2nd Test: India beat Bangladesh by seven wickets to sweep series 2nd Test, Day 4: India push for victory with T20-style batting 2nd Test, Day 1: B'desh 107/3 vs India on rain-shortened opening day Ashwin shines as India hammer Bangladesh in Chennai Test 1st Test, Day 3: India hold upper hand despite spirited Bangladesh chase 1st Test, Day 2: India in box seat after Bumrah takes four-for vs B'desh 1st Test, Day 1: Ashwin, Jadeja dig India out of trouble vs B'desh France waves farewell to Paralympics with spectacular ceremony Navdeep's gold, Simran's bronze take India's medal tally to 29 Paris Paralympics: India's flag bearers for closing ceremony.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.13
+      "time_sec": 15.12
     },
     {
       "category": "Sports",
@@ -181,7 +181,7 @@
       "image_url": "https://static.toiimg.com/photo/msid-55141314,imgsize-418241.cms",
       "summary": "2nd Test: India beat Bangladesh by seven wickets to sweep series 2nd Test, Day 4: India push for victory with T20-style batting 2nd Test, Day 1: B'desh 107/3 vs India on rain-shortened opening day Ashwin shines as India hammer Bangladesh in Chennai Test 1st Test, Day 3: India hold upper hand despite spirited Bangladesh chase 1st Test, Day 2: India in box seat after Bumrah takes four-for vs B'desh 1st Test, Day 1: Ashwin, Jadeja dig India out of trouble vs B'desh France waves farewell to Paralympics with spectacular ceremony Navdeep's gold, Simran's bronze take India's medal tally to 29 Paris Paralympics: India's flag bearers for closing ceremony.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.12
+      "time_sec": 15.1
     },
     {
       "category": "Sports",
@@ -191,7 +191,7 @@
       "image_url": "https://static.toiimg.com/photo/msid-55137561,imgsize-493316.cms",
       "summary": "2nd Test: India beat Bangladesh by seven wickets to sweep series 2nd Test, Day 4: India push for victory with T20-style batting 2nd Test, Day 1: B'desh 107/3 vs India on rain-shortened opening day Ashwin shines as India hammer Bangladesh in Chennai Test 1st Test, Day 3: India hold upper hand despite spirited Bangladesh chase 1st Test, Day 2: India in box seat after Bumrah takes four-for vs B'desh 1st Test, Day 1: Ashwin, Jadeja dig India out of trouble vs B'desh France waves farewell to Paralympics with spectacular ceremony Navdeep's gold, Simran's bronze take India's medal tally to 29 Paris Paralympics: India's flag bearers for closing ceremony.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.07
+      "time_sec": 15.09
     },
     {
       "category": "Sports",
@@ -205,83 +205,83 @@
     },
     {
       "category": "Education",
-      "title": "CTET 2026: CBSE issues exam-day guidelines; check reporting time, documents required and barred items",
-      "url": "https://timesofindia.indiatimes.com/education/news/ctet-2026-cbse-issues-exam-day-guidelines-check-reporting-time-documents-required-and-barred-items/articleshow/136518552.cms",
-      "published": "2026-12-07T13:17:55+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136519327,imgsize-33964.cms",
-      "summary": "<a href=\"https://timesofindia.indiatimes.com/education/news/ctet-2026-cbse-issues-exam-day-guidelines-check-reporting-time-documents-required-and-barred-items/articleshow/136518552.cms\"><img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136518552.cms\" /></a>Central Board of Secondary Education has issued guidelines for candidates appearing for the CTET 2026. Candidates must report to their examination centers on December 12 and 13 during specified times.",
-      "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.09
-    },
-    {
-      "category": "Education",
-      "title": "GATE 2027 branch-wise exam dates: When will IIT Madras release the detailed schedule?",
-      "url": "https://timesofindia.indiatimes.com/education/news/gate-2027-branch-wise-exam-dates-when-will-iit-madras-release-the-detailed-schedule/articleshow/136518194.cms",
-      "published": "2026-12-07T12:44:24+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136518486,imgsize-119722.cms",
-      "summary": "<a href=\"https://timesofindia.indiatimes.com/education/news/gate-2027-branch-wise-exam-dates-when-will-iit-madras-release-the-detailed-schedule/articleshow/136518194.cms\"><img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136518194.cms\" /></a>IIT Madras is expected to release the GATE 2027 branch-wise examination schedule soon. The examination will be conducted on February 6, 7, 13, 14, 20 and 21 in two shifts.",
-      "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.07
-    },
-    {
-      "category": "Education",
-      "title": "NEET SS 2026 admit card released at natboard.edu.in: Direct link to download hall ticket here",
-      "url": "https://timesofindia.indiatimes.com/education/news/neet-ss-2026-admit-card-released-at-natboard-edu-in-direct-link-to-download-hall-ticket-here/articleshow/136516944.cms",
-      "published": "2026-12-07T11:44:59+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136517076,imgsize-148306.cms",
-      "summary": "<a href=\"https://timesofindia.indiatimes.com/education/news/neet-ss-2026-admit-card-released-at-natboard-edu-in-direct-link-to-download-hall-ticket-here/articleshow/136516944.cms\"><img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136516944.cms\" /></a>The National Board of Examinations in Medical Sciences has released the NEET SS 2026 admit card. Candidates can download their hall tickets from the official websites using their login credentials.",
-      "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.1
-    },
-    {
-      "category": "Education",
-      "title": "CLAT 2027 answer key to be released on December 9 at  consortiumofnlus.ac.in; check objection details",
-      "url": "https://timesofindia.indiatimes.com/education/news/clat-2027-answer-key-to-be-released-on-december-9-at-consortiumofnlus-ac-in-check-objection-details/articleshow/136515972.cms",
-      "published": "2026-12-07T11:10:32+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136516167,imgsize-755515.cms",
-      "summary": "<a href=\"https://timesofindia.indiatimes.com/education/news/clat-2027-answer-key-to-be-released-on-december-9-at-consortiumofnlus-ac-in-check-objection-details/articleshow/136515972.cms\"><img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136515972.cms\" /></a>The Consortium of National Law Universities (NLUs) will release the CLAT 2027 provisional answer key for UG and PG programmes on December 9 at 10 am. Candidates can download the answer key from consortiumofnlus.ac.in.",
-      "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.1
-    },
-    {
-      "category": "Entertainment",
-      "title": "Drummer Kevin Godley passes away at 81",
-      "url": "https://timesofindia.indiatimes.com/entertainment/english/music/news/10cc-songwriter-and-drummer-kevin-godley-passes-away-at-81-years-old/articleshow/136518820.cms",
-      "published": "2026-12-07T12:58:37+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136518881,imgsize-280878.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136518820.cms\" />The music world is mourning the loss of Kevin Godley, an esteemed drummer and songwriter who died at the age of 81. Known for co-founding the iconic band 10cc in 1972, Godley left a lasting mark on the industry.",
-      "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.09
-    },
-    {
-      "category": "Entertainment",
-      "title": "'Maatrubhumi': SC refuses to entertain plea against 'Madirapan'",
-      "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/salman-khans-maatrubhumi-faces-setback-supreme-court-refuses-to-entertain-plea-against-madirapan-song-ban-why-did-you-show-the-army-in-such-a-bad-shape/articleshow/136518727.cms",
-      "published": "2026-12-07T12:57:01+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136518783,imgsize-279066.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136518727.cms\" />The Supreme Court has opted not to entertain a petition challenging the restraining order placed on the song 'Madirapan', previously issued by the Punjab and Haryana High Court. Concerns were raised about the song's portrayal of soldiers, initially prompting an associate professor to file the petition.",
-      "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.06
-    },
-    {
-      "category": "Entertainment",
-      "title": "Meghan McCain issues apology for \u2018rude\u2019 comments about Savannah Guthrie\u2019s grief over her missing mother",
-      "url": "https://timesofindia.indiatimes.com/tv/news/english/meghan-mccain-issues-an-apology-after-commenting-on-savannah-guthries-grief-over-her-missing-mother-i-was-much-too-casual-and-more-cruel-in-my-commentary/articleshow/136518570.cms",
-      "published": "2026-12-07T13:00:00+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136518774,imgsize-407186.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136518570.cms\" />Controversy arose when Meghan McCain spoke out about Savannah Guthrie's reaction amid her mother's mysterious disappearance. McCain expressed her discontent over Guthrie's public behavior during this difficult time.",
-      "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.08
-    },
-    {
-      "category": "Entertainment",
-      "title": "Karan's Neuma menu prices: FDA suspends licence after reported pest findings",
-      "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/what-does-karan-johars-neuma-serve-rs-1950-seabass-and-rs-925-toast-among-priciest-items-on-menu-deets-inside/articleshow/136518689.cms",
-      "published": "2026-12-07T12:53:35+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136518716,imgsize-321276.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136518689.cms\" />Karan Johar-linked Mumbai restaurant Neuma had its food licence suspended by Maharashtra's FDA after inspectors reportedly found rats, cockroaches and worms near food-handling areas. Its Colaba menu features a Rs 1950 seabass and Rs 1750 lamb chop.",
+      "title": "CBSE OHAM 2026: Board introduces single-window system for affiliation issues; first meeting on December 22",
+      "url": "https://timesofindia.indiatimes.com/education/news/cbse-oham-2026-board-introduces-single-window-system-for-affiliation-issues-first-meeting-on-december-22/articleshow/136554429.cms",
+      "published": "2026-12-08T15:26:46+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136554429,imgsize-131248.cms",
+      "summary": "<a href=\"https://timesofindia.indiatimes.com/education/news/cbse-oham-2026-board-introduces-single-window-system-for-affiliation-issues-first-meeting-on-december-22/articleshow/136554429.cms\"><img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136554429.cms\" /></a>The CBSE has introduced the Open House Affiliation Meeting (OHAM) system to help affiliated schools address administrative, technical and affiliation-related concerns through direct interaction with Board officials. The first meeting will be held on December 22, 2026.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
       "time_sec": 15.13
+    },
+    {
+      "category": "Education",
+      "title": "Bihar STET Answer Key 2026 released; download response sheet and raise objections by December 12",
+      "url": "https://timesofindia.indiatimes.com/education/news/bihar-stet-answer-key-2026-released-download-response-sheet-and-raise-objections-by-december-12/articleshow/136555697.cms",
+      "published": "2026-12-08T15:15:47+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136555768,imgsize-47641.cms",
+      "summary": "<a href=\"https://timesofindia.indiatimes.com/education/news/bihar-stet-answer-key-2026-released-download-response-sheet-and-raise-objections-by-december-12/articleshow/136555697.cms\"><img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136555697.cms\" /></a>Bihar STET Answer Key 2026: BSEB has released the Bihar STET 2026 provisional answer key and response sheets on December 8. Candidates can download the documents from bsebstet.org or stetregistration.cbrt.co.in using their login credentials.",
+      "model": "facebook/bart-large-cnn (HuggingFace API)",
+      "time_sec": 15.1
+    },
+    {
+      "category": "Education",
+      "title": "MeitY BHASHINI Internship 2026: Applications open for 30 positions, stipend of Rs 20,000 per month; check eligibility and how to apply",
+      "url": "https://timesofindia.indiatimes.com/education/news/meity-bhashini-internship-2026-applications-open-for-30-positions-stipend-of-rs-20000-per-month-check-eligibility-and-how-to-apply/articleshow/136553359.cms",
+      "published": "2026-12-08T14:06:45+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136553932,imgsize-75184.cms",
+      "summary": "<a href=\"https://timesofindia.indiatimes.com/education/news/meity-bhashini-internship-2026-applications-open-for-30-positions-stipend-of-rs-20000-per-month-check-eligibility-and-how-to-apply/articleshow/136553359.cms\"><img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136553359.cms\" /></a>The Ministry of Electronics and Information Technology (MeitY) has invited applications for 30 internships under its Digital India BHASHINI Division. Offering a monthly stipend of Rs 20,000, the programme is open to eligible technical and non-technical students.",
+      "model": "facebook/bart-large-cnn (HuggingFace API)",
+      "time_sec": 15.12
+    },
+    {
+      "category": "Education",
+      "title": "Students develop innovative hydraulic drain that automatically adjusts to rising floodwater, aiming to prevent urban flooding and debris blockage, and win People's Prize at international engineering design challenge in Birmingham",
+      "url": "https://timesofindia.indiatimes.com/education/news/engineering-students-develop-smart-drain-that-automatically-rises-with-floodwater-to-prevent-urban-flooding-and-win-international-design-challenge/articleshow/136551948.cms",
+      "published": "2026-12-08T13:13:34+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136552322,imgsize-174248.cms",
+      "summary": "<a href=\"https://timesofindia.indiatimes.com/education/news/engineering-students-develop-smart-drain-that-automatically-rises-with-floodwater-to-prevent-urban-flooding-and-win-international-design-challenge/articleshow/136551948.cms\"><img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136551948.cms\" /></a>Engineering students at Heriot-Watt University Dubai have developed HydroGuard, a smart drainage prototype that automatically raises its inlet grille as rainwater levels increase, helping improve water flow and reduce urban flooding. The innovation won the People's Prize at the Engineering for People Design Challenge grand finals in Birmingham.",
+      "model": "facebook/bart-large-cnn (HuggingFace API)",
+      "time_sec": 15.14
+    },
+    {
+      "category": "Entertainment",
+      "title": "'Maatrubhumi' box office collection Day 5 (Live)",
+      "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/maatrubhumi-box-office-collection-day-5-live-salman-khans-film-struggles-to-attract-audiences-earns-rs-23-96-crore-in-5-days-shraddha-kapoors-eetha-leads-ahead/articleshow/136553348.cms",
+      "published": "2026-12-08T13:50:26+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136553446,imgsize-250395.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136553348.cms\" />'Maatrubhumi', featuring Salman Khan, is experiencing a downturn in box office receipts, managing to earn just Rs 6 lakh on day five, leading to an overall collection of Rs 23.96 crore within the first five days. The film faces ongoing legal troubles which hinder its performance.",
+      "model": "facebook/bart-large-cnn (HuggingFace API)",
+      "time_sec": 15.12
+    },
+    {
+      "category": "Entertainment",
+      "title": "Eetha Box Office Collection Day 5 (Live)",
+      "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/eetha-box-office-collection-day-5-live-the-shraddha-kapoor-starrer-crosses-rs-35-crore-maintains-lead-over-salman-khans-maatrubhumi/articleshow/136553930.cms",
+      "published": "2026-12-08T14:08:33+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136554068,imgsize-314404.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136553930.cms\" />In just five days, Shraddha Kapoor's film 'Eetha' has amassed a total of Rs 35.57 crore at the box office. The film opened strong with Rs 6.15 crore and experienced notable growth during the weekend.",
+      "model": "facebook/bart-large-cnn (HuggingFace API)",
+      "time_sec": 15.12
+    },
+    {
+      "category": "Entertainment",
+      "title": "Abhishek says he signed 'King' for Suhana, recalls apologising to SRK after action sequences",
+      "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/abhishek-bachchan-says-he-signed-king-primarily-for-suhana-khan-recalls-apologising-to-shah-rukh-khan-after-punching-him-during-action-scenes-seen-her-as-a-baby-on-the-sets-of-k3g/articleshow/136556908.cms",
+      "published": "2026-12-08T16:08:41+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136557355,imgsize-241992.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136556908.cms\" />Abhishek Bachchan expressed his excitement about being part of Shah Rukh Khan\u2019s upcoming film 'King'. He shared that his connection with Suhana Khan influenced his decision to participate in the project.",
+      "model": "facebook/bart-large-cnn (HuggingFace API)",
+      "time_sec": 15.13
+    },
+    {
+      "category": "Entertainment",
+      "title": "Sobhita calls her \u2018Vettuvam\u2019 character Rathi a \u2018Badass\u2019",
+      "url": "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/sobhita-dhulipala-calls-rathi-in-vettuvam-a-badass-says-pa-ranjith-encouraged-her-to-embrace-the-characters-fierce-side/articleshow/136557078.cms",
+      "published": "2026-12-08T16:05:23+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136557255,imgsize-71403.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136557078.cms\" />Sobhita Dhulipala takes on the role of Rathi in the anticipated Tamil sports drama Vettuvam. Undergoing rigorous traditional martial arts training, including Adi Murai and Mallakhamba, she has honed her strength and agility.",
+      "model": "facebook/bart-large-cnn (HuggingFace API)",
+      "time_sec": 15.12
     }
   ]
 }
