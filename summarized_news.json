@@ -1,85 +1,85 @@
 {
-  "generated_at": "2026-12-10T14:47:33",
+  "generated_at": "2026-12-11T15:37:13",
   "model": "facebook/bart-large-cnn (HuggingFace API)",
   "total": 28,
   "articles": [
     {
       "category": "Top Stories",
-      "title": "'End of Jewish state': Netanyahu's dire warning as Eisenkot moves to form govt",
-      "url": "https://timesofindia.indiatimes.com/world/middle-east/end-of-jewish-state-netanyahus-dire-warning-for-israel-as-eisenkot-faces-key-floor-test/articleshow/136624084.cms",
-      "published": "Thu, 10 Dec 2026 18:13:07 +0530",
-      "image_url": "https://static.toiimg.com/photo/msid-136624264,imgsize-68998.cms",
-      "summary": "Israeli Prime Minister Benjamin Netanyahu has accused Gadi Eisenkot of conspiring with Arab parties as the confidence vote looms. While Eisenkot has garnered some backing, he still falls short of a majority.",
+      "title": "A 'slip' and a sorry: Cong scores an own goal at Rahul's first UP poll rally",
+      "url": "https://timesofindia.indiatimes.com/india/jinnah-ji-ko-naman-then-firefighting-congress-scores-an-own-goal-at-rahul-gandhis-first-up-poll-rally-in-mathura/articleshow/136656715.cms",
+      "published": "Fri, 11 Dec 2026 19:04:41 +0530",
+      "image_url": "https://static.toiimg.com/photo/msid-136657264,imgsize-1531514.cms",
+      "summary": "Rahul Gandhi's Mathura rally was meant to set the tone for Congress's 2027 Uttar Pradesh assembly election campaign. However, a reference to Muhammad Ali Jinnah by the party's UP in-charge Rajendra Pal Gautam triggered a political row, drawing attacks from rivals and forcing Congress into damage control..",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.14
+      "time_sec": 15.13
     },
     {
       "category": "Top Stories",
-      "title": "'Might makes right': Nobel laureate accuses US, Russia &amp; China of trying to crush ICC",
-      "url": "https://timesofindia.indiatimes.com/world/rest-of-world/might-makes-right-sanctions-disgraceful-nobel-laureate-accuses-us-russia-china-of-trying-to-crush-icc/articleshow/136625932.cms",
-      "published": "Thu, 10 Dec 2026 19:13:07 +0530",
-      "image_url": "https://static.toiimg.com/photo/msid-136626105,imgsize-137542.cms",
-      "summary": "Navi Pillay condemned the actions of the United States, Russia, and China against the International Criminal Court. She highlighted US sanctions that threaten the court\u2019s operations and aim to intimidate its officials.",
-      "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.14
-    },
-    {
-      "category": "Top Stories",
-      "title": "After world No. 1, Lakshya Sen stuns No. 3 Antonsen to storm into BWF Finals semis",
-      "url": "https://timesofindia.indiatimes.com/sports/badminton/after-upsetting-world-no-1-vitidsarn-lakshya-sen-stuns-world-no-3-antonsen-to-storm-into-bwf-world-tour-finals-semis/articleshow/136626120.cms",
-      "published": "Thu, 10 Dec 2026 19:19:12 +0530",
-      "image_url": "https://static.toiimg.com/photo/msid-136626344,imgsize-318497.cms",
-      "summary": "Lakshya Sen achieved a significant win against world No. 3 Anders Antonsen at the BWF World Tour Finals.",
+      "title": "GDP &amp; standard of living: Understanding how a country's economic progress is measured",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/gdp-and-standard-of-living-understanding-how-a-countrys-economic-progress-is-measured/articleshow/136658298.cms",
+      "published": "Fri, 11 Dec 2026 19:50:33 +0530",
+      "image_url": "https://static.toiimg.com/photo/msid-136658599,imgsize-37880.cms",
+      "summary": "Determine the monthly installment amount for a loan Estimate the returns on investments made through SIPs Find out maturity amount and interest earned on PPF Check maturity amount and interest earned on an FD Estimate the pension amount and corpus accumulated under NPS A Mutual Fund Calculator helps estimate the future value of investments.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
       "time_sec": 15.12
     },
     {
       "category": "Top Stories",
-      "title": "How Sergey Brin made it hard for Demis Hassabis to run Google DeepMind from London",
-      "url": "https://timesofindia.indiatimes.com/technology/tech-news/demis-hassabis-stepped-down-as-google-deepmind-ceo-in-august-sebastian-mallaby-author-of-his-biography-says-google-co-founder-sergey-brin-was-one-reason-he-was-with-the-young-coding-engineers-down-with-the-people/articleshow/136624625.cms",
-      "published": "Thu, 10 Dec 2026 18:27:10 +0530",
-      "image_url": "https://static.toiimg.com/photo/msid-136624737,imgsize-996951.cms",
-      "summary": "Demis Hassabis stepped down as Google DeepMind CEO in August, and Sergey Brin was one reason, says Sebastian Mallaby, author of the Hassabis biography The Infinity Machine. Speaking on the MTS podcast, Mallaby said the Google co-founder's hands-on work with young Gemini coding engineers, and his super-voting shares, made him hard to manage from London.",
-      "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.11
-    },
-    {
-      "category": "India",
-      "title": "'As a mother of three...' Nicky Hilton says sorry for her 'insensitive' anecdote of $54 lobster salad that her maid wanted",
-      "url": "https://timesofindia.indiatimes.com/world/uk/as-a-mother-of-three-nicky-hilton-says-sorry-for-her-insensitive-anecdote-of-54-lobster-salad-that-her-maid-wanted/articleshow/136627648.cms",
-      "published": "2026-12-10T20:07:16+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136627744,imgsize-40112.cms",
+      "title": "Why a chef's brutal killing in US has put Chinese celebrities on spot",
+      "url": "https://timesofindia.indiatimes.com/world/us/we-expect-influential-people-to-speak-up-why-a-chefs-killing-in-us-has-put-chinese-celebrities-on-spot/articleshow/136656463.cms",
+      "published": "Fri, 11 Dec 2026 20:33:47 +0530",
+      "image_url": "https://static.toiimg.com/photo/msid-136659984,imgsize-1387882.cms",
       "summary": "",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
       "time_sec": 0.0
     },
     {
-      "category": "India",
-      "title": "Hillary Clinton takes dig at Trump\u2019s deportation record, says Clinton &amp; Obama did more",
-      "url": "https://timesofindia.indiatimes.com/world/us/hillary-clinton-takes-dig-at-trumps-deportation-record-says-clinton-obama-did-more/articleshow/136626976.cms",
-      "published": "2026-12-10T19:46:18+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136627088,imgsize-939160.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136626976.cms\" />",
+      "category": "Top Stories",
+      "title": "\u2018Wanted to be best all-rounder\u2019: How Hardik's advice is helping Nitish Reddy evolve",
+      "url": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/i-wanted-to-be-the-best-all-rounder-how-hardik-pandyas-advice-is-helping-nitish-kumar-reddy-evolve/articleshow/136659959.cms",
+      "published": "Fri, 11 Dec 2026 20:40:21 +0530",
+      "image_url": "https://static.toiimg.com/photo/msid-136660196,imgsize-383707.cms",
+      "summary": "Nitish Kumar Reddy has credited Hardik Pandya's advice on injury management and fitness for helping him evolve as a seam-bowling all-rounder. The 23-year-old is also working with bowling coach Morne Morkel on technical adjustments to sustain speeds above 140 kmph as he targets greater consistency ahead of the 2027 ODI World Cup..",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 0.0
+      "time_sec": 15.11
     },
     {
       "category": "India",
-      "title": "Putin invites Zelenskyy to Moscow for talks, guarantees safety",
-      "url": "https://timesofindia.indiatimes.com/world/europe/if-you-want-to-come-putin-invites-zelenskyy-to-moscow-for-talks-guarantees-safety/articleshow/136626189.cms",
-      "published": "2026-12-10T19:17:53+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136626282,imgsize-64782.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136626189.cms\" />Russian President Vladimir Putin has invited Ukrainian President Volodymyr Zelenskyy to Moscow for a potential meeting. Putin assured Zelenskyy of his security should he decide to accept the invitation.",
+      "title": "'Time for action': Israel PM Eisenkot signals shift on Iran, to meet Trump soon",
+      "url": "https://timesofindia.indiatimes.com/world/middle-east/no-power-vacuum-in-israel-pm-eisenkot-warns-adversaries-netanyahu-calls-for-saturday-protest/articleshow/136659839.cms",
+      "published": "2026-12-11T20:39:21+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136660128,imgsize-60658.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136659839.cms\" />Israel's new Prime Minister Gadi Eisenkot has signalled a tougher approach towards Iran and other regional threats, declaring that \"the era of words is over; the time for action has come\" after a phone conversation with US President Donald Trump. Meanwhile, ousted Prime Minister Benjamin Netanyahu has called for mass protests against the new government in Tel Aviv on Saturday.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
       "time_sec": 15.08
     },
     {
       "category": "India",
-      "title": "Are you US citizens, US nationals or aliens lawfully authorized to work? Four groups sue Trump administration over new IRS citizenship question on tax forms, say it could intimidate immigrants",
-      "url": "https://timesofindia.indiatimes.com/world/us/are-you-us-citizens-us-nationals-or-aliens-lawfully-authorized-to-work-four-groups-sue-trump-administration-over-new-irs-citizenship-question-on-tax-forms-say-it-could-intimidate-immigrants/articleshow/136625362.cms",
-      "published": "2026-12-10T18:59:22+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136625556,imgsize-130716.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136625362.cms\" />",
+      "title": "Joe Biden\u2019s impromptu Amtrak interview cut short as Secret Service, aide intervene",
+      "url": "https://timesofindia.indiatimes.com/world/us/joe-bidens-impromptu-amtrak-interview-cut-short-as-secret-service-aide-intervene/articleshow/136659520.cms",
+      "published": "2026-12-11T20:30:16+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136659643,imgsize-60866.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136659520.cms\" />",
+      "model": "facebook/bart-large-cnn (HuggingFace API)",
+      "time_sec": 0.0
+    },
+    {
+      "category": "India",
+      "title": "Billionaire Denise Coates revealed as buyer behind $311 million Florida beachfront land deal",
+      "url": "https://timesofindia.indiatimes.com/real-estate/a-mystery-buyer-spent-225-million-on-a-florida-estate-in-2025-and-another-86-million-on-a-neighbouring-property-in-2026-the-buyer-behind-the-311-million-land-deal-has-now-been-identified-as-billionaire-denise-coates/articleshow/136659432.cms",
+      "published": "2026-12-11T20:23:07+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136659558,imgsize-1276022.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136659432.cms\" />",
+      "model": "facebook/bart-large-cnn (HuggingFace API)",
+      "time_sec": 0.0
+    },
+    {
+      "category": "India",
+      "title": "Rodin's The Thinker, found in a Geneva flat after nearly a century, sells for $7.8 million",
+      "url": "https://timesofindia.indiatimes.com/world/rest-of-world/a-bronze-cast-of-rodins-famous-the-thinker-sculpture-remained-with-the-family-of-reuters-founder-for-nearly-a-century-found-in-a-modest-geneva-apartment-it-has-now-sold-to-a-us-collector-for-7-8-million/articleshow/136657776.cms",
+      "published": "2026-12-11T19:23:53+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136657907,imgsize-1097415.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136657776.cms\" />",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
       "time_sec": 0.0
     },
@@ -121,47 +121,47 @@
       "image_url": "https://static.toiimg.com/photo/msid-108562767,imgsize-729272.cms",
       "summary": "The TOI Tech Desk is a dedicated team of journalists committed to delivering the latest and most relevant news from the world of technology to readers of The Times of India. TOI Tech Desk\u00e2\u0080\u0099s news coverage spans a wide spectrum across gadget launches, gadget reviews, trends, in-depth analysis, exclusive reports and breaking stories that impact technology and the digital universe.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.12
+      "time_sec": 15.1
     },
     {
       "category": "Business",
-      "title": "Trump visa policy fallout: What do techies returning from US mean for job prospects of Indian IT talent?",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/trump-visa-policy-fallout-what-do-techies-returning-from-us-mean-for-job-prospects-of-indian-it-talent/articleshow/136624898.cms",
-      "published": "2026-12-10T18:38:52+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136625012,imgsize-910976.cms",
-      "summary": "Determine the monthly installment amount for a loan Estimate the returns on investments made through SIPs Find out maturity amount and interest earned on PPF Check maturity amount and interest earned on an FD Estimate the pension amount and corpus accumulated under NPS A Mutual Fund Calculator helps estimate the future value of investments.",
-      "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.18
-    },
-    {
-      "category": "Business",
-      "title": "Nvidia chip smuggling row: Chinese exec says firm operating normally despite US charges",
-      "url": "https://timesofindia.indiatimes.com/business/international-business/nvidia-chip-smuggling-row-chinese-executive-says-firm-operating-normally-despite-us-charges/articleshow/136622098.cms",
-      "published": "2026-12-10T17:37:07+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136622989,imgsize-39684.cms",
-      "summary": "Determine the monthly installment amount for a loan Estimate the returns on investments made through SIPs Find out maturity amount and interest earned on PPF Check maturity amount and interest earned on an FD Estimate the pension amount and corpus accumulated under NPS A Mutual Fund Calculator helps estimate the future value of investments.",
-      "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.12
-    },
-    {
-      "category": "Business",
-      "title": "NSE hits Rs 6 lakh crore milestone as shares rally to record high despite market-wide losses",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/nse-hits-rs-6-lakh-crore-milestone-as-shares-rally-to-record-high-despite-market-wide-losses/articleshow/136618217.cms",
-      "published": "2026-12-10T15:27:10+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136618297,imgsize-167124.cms",
+      "title": "India to diversify crude oil imports in 2027 as demand set to rise: S&amp;P Global",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/india-to-diversify-crude-oil-imports-in-2027-as-demand-set-to-rise-sp-global/articleshow/136653033.cms",
+      "published": "2026-12-11T16:51:09+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136653171,imgsize-56690.cms",
       "summary": "Determine the monthly installment amount for a loan Estimate the returns on investments made through SIPs Find out maturity amount and interest earned on PPF Check maturity amount and interest earned on an FD Estimate the pension amount and corpus accumulated under NPS A Mutual Fund Calculator helps estimate the future value of investments.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
       "time_sec": 15.07
     },
     {
       "category": "Business",
-      "title": "Nestle cyberattack: Hackers access employee &amp; consumer data, says FMCG giant",
-      "url": "https://timesofindia.indiatimes.com/business/international-business/nestle-cyberattack-hackers-access-employee-consumer-data-says-fmcg-giant/articleshow/136617542.cms",
-      "published": "2026-12-10T15:27:27+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136618322,imgsize-84906.cms",
+      "title": "Tata Sons listing: Sitharaman responds to Rahul Gandhi's 'you're next' warning",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/tata-sons-listing-sitharaman-responds-to-rahul-gandhis-youre-next-warning/articleshow/136649151.cms",
+      "published": "2026-12-11T14:48:04+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136649630,imgsize-81130.cms",
       "summary": "Determine the monthly installment amount for a loan Estimate the returns on investments made through SIPs Find out maturity amount and interest earned on PPF Check maturity amount and interest earned on an FD Estimate the pension amount and corpus accumulated under NPS A Mutual Fund Calculator helps estimate the future value of investments.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.1
+      "time_sec": 15.11
+    },
+    {
+      "category": "Business",
+      "title": "SpiceJet had no CFO for six months: Sebi probes airline over disclosure violations",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/spicejet-had-no-cfo-for-six-months-sebi-probes-airline-over-disclosure-violations-as-troubles-mount/articleshow/136646414.cms",
+      "published": "2026-12-11T12:49:30+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136646636,imgsize-63056.cms",
+      "summary": "Determine the monthly installment amount for a loan Estimate the returns on investments made through SIPs Find out maturity amount and interest earned on PPF Check maturity amount and interest earned on an FD Estimate the pension amount and corpus accumulated under NPS A Mutual Fund Calculator helps estimate the future value of investments.",
+      "model": "facebook/bart-large-cnn (HuggingFace API)",
+      "time_sec": 15.08
+    },
+    {
+      "category": "Business",
+      "title": "Gold falls after Fed hike, but buyers return for coins &amp; bars; WGC warns of 15% drop",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/gold-crash-extends-as-prices-fall-after-us-fed-hike-but-investors-see-a-buying-opportunity-jewellers-rush-to-restock-gold-bars-and-coins-as-demand-rebounds-even-as-the-world-gold-council-warns-prices-could-drop-another-10-15/articleshow/136644588.cms",
+      "published": "2026-12-11T12:15:00+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136645040,imgsize-736216.cms",
+      "summary": "Determine the monthly installment amount for a loan Estimate the returns on investments made through SIPs Find out maturity amount and interest earned on PPF Check maturity amount and interest earned on an FD Estimate the pension amount and corpus accumulated under NPS A Mutual Fund Calculator helps estimate the future value of investments.",
+      "model": "facebook/bart-large-cnn (HuggingFace API)",
+      "time_sec": 15.15
     },
     {
       "category": "Sports",
@@ -171,7 +171,7 @@
       "image_url": "https://static.toiimg.com/photo/msid-55231018,imgsize-115793.cms",
       "summary": "2nd Test: India beat Bangladesh by seven wickets to sweep series 2nd Test, Day 4: India push for victory with T20-style batting 2nd Test, Day 1: B'desh 107/3 vs India on rain-shortened opening day Ashwin shines as India hammer Bangladesh in Chennai Test 1st Test, Day 3: India hold upper hand despite spirited Bangladesh chase 1st Test, Day 2: India in box seat after Bumrah takes four-for vs B'desh 1st Test, Day 1: Ashwin, Jadeja dig India out of trouble vs B'desh France waves farewell to Paralympics with spectacular ceremony Navdeep's gold, Simran's bronze take India's medal tally to 29 Paris Paralympics: India's flag bearers for closing ceremony.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.14
+      "time_sec": 15.1
     },
     {
       "category": "Sports",
@@ -181,7 +181,7 @@
       "image_url": "https://static.toiimg.com/photo/msid-55141314,imgsize-418241.cms",
       "summary": "2nd Test: India beat Bangladesh by seven wickets to sweep series 2nd Test, Day 4: India push for victory with T20-style batting 2nd Test, Day 1: B'desh 107/3 vs India on rain-shortened opening day Ashwin shines as India hammer Bangladesh in Chennai Test 1st Test, Day 3: India hold upper hand despite spirited Bangladesh chase 1st Test, Day 2: India in box seat after Bumrah takes four-for vs B'desh 1st Test, Day 1: Ashwin, Jadeja dig India out of trouble vs B'desh France waves farewell to Paralympics with spectacular ceremony Navdeep's gold, Simran's bronze take India's medal tally to 29 Paris Paralympics: India's flag bearers for closing ceremony.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.12
+      "time_sec": 15.15
     },
     {
       "category": "Sports",
@@ -191,7 +191,7 @@
       "image_url": "https://static.toiimg.com/photo/msid-55137561,imgsize-493316.cms",
       "summary": "2nd Test: India beat Bangladesh by seven wickets to sweep series 2nd Test, Day 4: India push for victory with T20-style batting 2nd Test, Day 1: B'desh 107/3 vs India on rain-shortened opening day Ashwin shines as India hammer Bangladesh in Chennai Test 1st Test, Day 3: India hold upper hand despite spirited Bangladesh chase 1st Test, Day 2: India in box seat after Bumrah takes four-for vs B'desh 1st Test, Day 1: Ashwin, Jadeja dig India out of trouble vs B'desh France waves farewell to Paralympics with spectacular ceremony Navdeep's gold, Simran's bronze take India's medal tally to 29 Paris Paralympics: India's flag bearers for closing ceremony.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.13
+      "time_sec": 15.09
     },
     {
       "category": "Sports",
@@ -201,87 +201,87 @@
       "image_url": "https://static.toiimg.com/photo/msid-55137685,imgsize-46999.cms",
       "summary": "2nd Test: India beat Bangladesh by seven wickets to sweep series 2nd Test, Day 4: India push for victory with T20-style batting 2nd Test, Day 1: B'desh 107/3 vs India on rain-shortened opening day Ashwin shines as India hammer Bangladesh in Chennai Test 1st Test, Day 3: India hold upper hand despite spirited Bangladesh chase 1st Test, Day 2: India in box seat after Bumrah takes four-for vs B'desh 1st Test, Day 1: Ashwin, Jadeja dig India out of trouble vs B'desh France waves farewell to Paralympics with spectacular ceremony Navdeep's gold, Simran's bronze take India's medal tally to 29 Paris Paralympics: India's flag bearers for closing ceremony.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.07
+      "time_sec": 15.09
     },
     {
       "category": "Education",
-      "title": "Two Indian-American teens win top honours in US essay contest: Meet Naga Prerani and Adhitri, using their writing to address India's social challenges",
-      "url": "https://timesofindia.indiatimes.com/education/news/two-indian-american-teens-win-top-honours-in-us-essay-contest-meet-naga-prerani-and-adhitri-using-their-writing-to-address-indias-social-challenges/articleshow/136620034.cms",
-      "published": "2026-12-10T18:28:39+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136620461,imgsize-157973.cms",
-      "summary": "<a href=\"https://timesofindia.indiatimes.com/education/news/two-indian-american-teens-win-top-honours-in-us-essay-contest-meet-naga-prerani-and-adhitri-using-their-writing-to-address-indias-social-challenges/articleshow/136620034.cms\"><img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136620034.cms\" /></a>Indian-American students Naga Prerani Kasula and Adhitri Sethuraghavan have turned personal experiences into essays highlighting two pressing challenges in India: gender discrimination and student mental health. Prerani's essay examines son preference and its consequences, while Adhitri explores academic pressure and inadequate mental health support among students.",
+      "title": "NSUI protests against Delhi University land allotment for Maurice Nagar Police Station, demands hostels for students",
+      "url": "https://timesofindia.indiatimes.com/education/news/nsui-protests-against-delhi-university-land-allotment-for-maurice-nagar-police-station-demands-hostels-for-students/articleshow/136658685.cms",
+      "published": "2026-12-11T20:13:30+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136658685,imgsize-226740.cms",
+      "summary": "<a href=\"https://timesofindia.indiatimes.com/education/news/nsui-protests-against-delhi-university-land-allotment-for-maurice-nagar-police-station-demands-hostels-for-students/articleshow/136658685.cms\"><img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136658685.cms\" /></a>From a financially modest upbringing in South Africa to becoming a Harvard-educated jurist and Nobel Peace Prize laureate, Navi Pillay's life reflects the transformative power of education. With teachers and neighbours supporting her university dreams, she overcame economic barriers, challenged apartheid through law and went on to occupy some of the world's most influential judicial and human rights positions..",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.11
+      "time_sec": 15.06
     },
     {
       "category": "Education",
-      "title": "Meet the Indian-American teens winning a US essay competition: How Aditi Soham and Vedanth Ananth are supporting education and fighting hunger in India",
-      "url": "https://timesofindia.indiatimes.com/education/news/meet-the-indian-american-teens-winning-a-us-essay-competition-how-aditi-soham-and-vedanth-ananth-are-supporting-education-and-fighting-hunger-in-india/articleshow/136619332.cms",
-      "published": "2026-12-10T17:03:34+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136619514,imgsize-154452.cms",
-      "summary": "<a href=\"https://timesofindia.indiatimes.com/education/news/meet-the-indian-american-teens-winning-a-us-essay-competition-how-aditi-soham-and-vedanth-ananth-are-supporting-education-and-fighting-hunger-in-india/articleshow/136619332.cms\"><img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136619332.cms\" /></a>Aditi Soham and Vedanth Ananth, two Indian-American teenagers, are using their writing to highlight pressing social challenges in India. Aditi won the 2026 India Philanthropy Alliance Youth Essay Competition for her essay on inclusive education, while Vedanth was the high school runner-up for his essay on child hunger.",
+      "title": "From a Durban neighbourhood to Harvard and the Nobel stage: How Navi Pillay's education shaped her journey to becoming a global voice for justice",
+      "url": "https://timesofindia.indiatimes.com/education/news/from-a-durban-neighbourhood-to-harvard-and-the-nobel-stage-how-navi-pillays-education-shaped-her-journey-to-becoming-a-global-voice-for-justice/articleshow/136659039.cms",
+      "published": "2026-12-11T20:10:38+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136659245,imgsize-691483.cms",
+      "summary": "<a href=\"https://timesofindia.indiatimes.com/education/news/from-a-durban-neighbourhood-to-harvard-and-the-nobel-stage-how-navi-pillays-education-shaped-her-journey-to-becoming-a-global-voice-for-justice/articleshow/136659039.cms\"><img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136659039.cms\" /></a>Nobel Peace Prize laureate Navi Pillay's journey from a modest household in Durban to Harvard Law School and international judicial institutions is a testament to education, perseverance and community support. With teachers and neighbours helping finance her university studies, she overcame financial barriers to build an influential career challenging apartheid and advancing human rights across the world..",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.14
+      "time_sec": 15.08
     },
     {
       "category": "Education",
-      "title": "UP Police Constable recruitment 2026: Notification released for 2,954 posts; registration begins tomorrow at uppbpb.gov.in",
-      "url": "https://timesofindia.indiatimes.com/education/news/up-police-constable-recruitment-2026-notification-released-for-2954-posts-registration-begins-tomorrow-at-uppbpb-gov-in/articleshow/136620929.cms",
-      "published": "2026-12-10T16:46:36+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136621172,imgsize-74866.cms",
-      "summary": "<a href=\"https://timesofindia.indiatimes.com/education/news/up-police-constable-recruitment-2026-notification-released-for-2954-posts-registration-begins-tomorrow-at-uppbpb-gov-in/articleshow/136620929.cms\"><img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136620929.cms\" /></a>The Uttar Pradesh Police Recruitment and Promotion Board will begin applications for 2,954 vacancies tomorrow. Candidates can apply for Constable Civil Police and Special Security Force positions by January 10, 2027.",
+      "title": "Meet 16-year-old Hamayit Rana from Chandigarh, one of 15 global finalists in the 2026 Breakthrough Junior Challenge, for her film on reprogramming brain immune cells to fight Alzheimer's disease",
+      "url": "https://timesofindia.indiatimes.com/education/news/meet-16-year-old-hamayit-rana-from-chandigarh-one-of-15-global-finalists-in-the-2026-breakthrough-junior-challenge-for-her-film-on-reprogramming-brain-immune-cells-to-fight-alzheimers-disease/articleshow/136645054.cms",
+      "published": "2026-12-11T19:54:00+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136645235,imgsize-225976.cms",
+      "summary": "<a href=\"https://timesofindia.indiatimes.com/education/news/meet-16-year-old-hamayit-rana-from-chandigarh-one-of-15-global-finalists-in-the-2026-breakthrough-junior-challenge-for-her-film-on-reprogramming-brain-immune-cells-to-fight-alzheimers-disease/articleshow/136645054.cms\"><img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136645054.cms\" /></a>Sixteen-year-old Hamayit Rana from Chandigarh has been named one of 15 global finalists in the 2026 Breakthrough Junior Challenge and a Popular Vote Regional Champion. A student at Strawberry Fields High School, she created a science film titled Reprogramming the Brain's Defenders to Fight Alzheimer's, explaining how modifying microglia, the brain's immune cells, could offer potential therapeutic approaches to Alzheimer's disease.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.13
+      "time_sec": 15.08
     },
     {
       "category": "Education",
-      "title": "CBSE mandates 75% attendance for Class 10, 12 board exams 2027; issues strict guidelines for schools",
-      "url": "https://timesofindia.indiatimes.com/education/news/cbse-mandates-75-attendance-for-class-10-12-board-exams-2027-issues-strict-guidelines-for-schools/articleshow/136620463.cms",
-      "published": "2026-12-10T16:37:26+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136620840,imgsize-120546.cms",
-      "summary": "<a href=\"https://timesofindia.indiatimes.com/education/news/cbse-mandates-75-attendance-for-class-10-12-board-exams-2027-issues-strict-guidelines-for-schools/articleshow/136620463.cms\"><img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136620463.cms\" /></a>The Central Board of Secondary Education has issued new attendance requirements for students appearing in board examinations. Students must maintain a minimum attendance of 75% to be eligible for Class 10 and Class 12 exams.",
+      "title": "NEET UG 2027 to be conducted without glitches, says Pralhad Joshi; online exam decision likely in 7-10 days",
+      "url": "https://timesofindia.indiatimes.com/education/news/neet-ug-2027-to-be-conducted-without-glitches-says-pralhad-joshi-online-exam-decision-likely-in-7-10-days/articleshow/136656874.cms",
+      "published": "2026-12-11T19:27:04+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136656874,imgsize-126008.cms",
+      "summary": "<a href=\"https://timesofindia.indiatimes.com/education/news/neet-ug-2027-to-be-conducted-without-glitches-says-pralhad-joshi-online-exam-decision-likely-in-7-10-days/articleshow/136656874.cms\"><img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136656874.cms\" /></a>Union Education Minister Pralhad Joshi has assured NEET UG aspirants that the upcoming medical entrance examination will be free of irregularities, claiming that shortcomings in the NTA's systems have been addressed. He said a decision on shifting the test to computer-based mode would be taken within 7-10 days, while highlighting new security measures and logistical challenges involving nearly 22 lakh candidates..",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.13
+      "time_sec": 15.12
     },
     {
       "category": "Entertainment",
-      "title": "Sara Ali Khan recalls becoming Ibrahim's 'second mom' after Saif and Amrita's divorce",
-      "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/sara-ali-khan-recalls-becoming-ibrahim-ali-khans-second-mom-after-saif-ali-khan-and-amrita-singhs-divorce-on-kwk9-i-do-remember-assuming-this-role-and-very-quickly/articleshow/136624834.cms",
-      "published": "2026-12-10T18:47:02+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136625267,imgsize-854965.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136624834.cms\" />In a heartfelt episode of 'Koffee With Karan,' Sara Ali Khan and her brother Ibrahim discussed the impact of their parents' divorce. Since the age of nine, Sara has been a supportive figure for Ibrahim and shared how their mother, Amrita Singh, navigated the challenges post-separation.",
+      "title": "\u2018Mysaa\u2019 gets new release date: Rashmika Mandanna\u2019s film to arrive on January 1, 2027",
+      "url": "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/mysaa-release-date-rashmika-mandannas-action-thriller-to-hit-theatres-on-january-1-2027-makers-reveal-father-daughter-story-angle/articleshow/136659987.cms",
+      "published": "2026-12-11T20:39:23+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136660137,imgsize-85707.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136659987.cms\" />Rashmika Mandanna\u2019s upcoming action thriller \u2018Mysaa\u2019 has locked January 1, 2027, as its new theatrical release date after being postponed from November 27. The makers have described the film as an emotional father-daughter story.",
+      "model": "facebook/bart-large-cnn (HuggingFace API)",
+      "time_sec": 15.1
+    },
+    {
+      "category": "Entertainment",
+      "title": "'Dear Zindagi' actress Yashaswini and Kussh Sachdev tie the knot in intimate ceremony - Video",
+      "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/dear-zindagi-actress-yashaswini-dayama-and-kussh-sachdev-tie-the-knot-in-intimate-ceremony-share-dreamy-wedding-video-they-asked-for-3-witnesses-we-brought-80/articleshow/136659580.cms",
+      "published": "2026-12-11T20:31:47+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136659876,imgsize-796777.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136659580.cms\" />Actress Yashaswini Dayama, known for 'Made In Heaven' and 'The Royals', has married her longtime partner, content creator Kussh Sachdev, in an intimate ceremony on December 10. Announcing the news on Instagram with a wedding video, the couple wrote, \"Our life together begins.",
+      "model": "facebook/bart-large-cnn (HuggingFace API)",
+      "time_sec": 15.09
+    },
+    {
+      "category": "Entertainment",
+      "title": "\u2018Dharman\u2019 makers unveil special poster ahead of Rajinikanth\u2019s 76th birthday",
+      "url": "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/dharman-makers-unveil-special-poster-of-rajinikanth-ahead-of-superstars-76th-birthday-say-thalaivars-birthday-let-the-world-shake/articleshow/136658246.cms",
+      "published": "2026-12-11T20:08:16+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136659048,imgsize-91780.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136658246.cms\" />The makers of Rajinikanth\u2019s upcoming film \u2018Dharman\u2019 have unveiled a special poster ahead of the superstar\u2019s 76th birthday on December 12. The poster features the actor in a traditional white shirt and veshti, accompanied by birthday wishes from the team.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
       "time_sec": 15.08
     },
     {
       "category": "Entertainment",
-      "title": "Aaryamann and Yogita plan intimate home wedding",
-      "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/archana-puran-singh-and-parmeet-sethis-son-aaryamann-sethi-to-marry-yogita-bihani-on-november-24-2027/articleshow/136624398.cms",
-      "published": "2026-12-10T18:18:20+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136624475,imgsize-251391.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136624398.cms\" />Aaryamann Sethi, elder son of Archana Puran Singh and Parmeet Sethi, will marry Yogita Bihani on November 24, 2027, at their Madh Island home. The intimate wedding will have the sangeet after the pheras.",
+      "title": "'Not too much testosterone here': Netizens SLAM Anupama Chopra for praising 'Love And War' trailer",
+      "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/not-too-much-testosterone-here-anupama-chopra-faces-backlash-for-praising-love-and-war-trailer-netizens-accuse-her-of-double-standards-over-dhurandhar-report/articleshow/136658741.cms",
+      "published": "2026-12-11T20:07:00+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136659149,imgsize-609746.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136658741.cms\" />Film critic Anupama Chopra is facing trolling after praising the trailer of Sanjay Leela Bhansali's 'Love And War', starring Ranbir Kapoor, Alia Bhatt and Vicky Kaushal. Netizens accused her of double standards, recalling how she had criticised 'Dhurandhar' for its excess.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.14
-    },
-    {
-      "category": "Entertainment",
-      "title": "Satvika Veeravalli hits back at body shaming after 'Aakasamlo Oka Tara' success",
-      "url": "https://timesofindia.indiatimes.com/entertainment/malayalam/movies/news/satvika-veeravalli-hits-back-at-body-shaming-and-rumours-about-industry-connections-after-aakasamlo-oka-tara-success-my-personal-choice-for-my-body-is-that-i-like-it-how-it-is/articleshow/136624087.cms",
-      "published": "2026-12-10T18:16:09+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136624366,imgsize-726506.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136624087.cms\" />Satvika Veeravalli has endured considerable criticism on social media after her impressive film debut. Dismissing accusations of nepotism, she points out her family's lack of industry ties.",
-      "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.13
-    },
-    {
-      "category": "Entertainment",
-      "title": "Gulshan marries Kallirroi for the second time after divorce in 2020",
-      "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/gulshan-devaiah-marries-kallirroi-tziafeta-for-the-second-time-after-divorce-in-2020-couple-says-we-are-grateful-for-this-second-chance/articleshow/136624012.cms",
-      "published": "2026-12-10T18:05:43+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136624125,imgsize-465580.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136624012.cms\" />Gulshan Devaiah and Kallirroi Tziafeta, who married in 2012 and divorced in 2020, reunited in 2024 and remarried on November 25, 2026. Sharing wedding pictures, they called it a second chance.",
-      "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.11
+      "time_sec": 15.09
     }
   ]
 }
