@@ -1,85 +1,85 @@
 {
-  "generated_at": "2026-12-13T13:48:25",
+  "generated_at": "2026-12-14T14:46:21",
   "model": "facebook/bart-large-cnn (HuggingFace API)",
   "total": 28,
   "articles": [
     {
       "category": "Top Stories",
-      "title": "BCCI acts after Gautam Gambhir's explosive press conference, issues strong advisory",
-      "url": "https://timesofindia.indiatimes.com/sports/cricket/news/bcci-acts-after-gautam-gambhirs-explosive-press-conference-issues-strong-advisory/articleshow/136699713.cms",
-      "published": "Sun, 13 Dec 2026 16:53:07 +0530",
-      "image_url": "https://static.toiimg.com/photo/msid-47529300.cms",
-      "summary": "Following Gautam Gambhir\u2019s press conference in Christchurch, the BCCI sent a media advisory to India\u2019s team officials. Secretary Devajit Saikia addressed it to the coach, captain, managers, players and support staff, reminding them that press conference comments should focus on cricket and related matters..",
+      "title": "India, US likely to sign trade deal tonight during PM Modi-Trump bilateral: Report",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/india-us-likely-to-sign-trade-deal-tonight-during-pm-modi-trump-bilateral-report/articleshow/136731160.cms",
+      "published": "Mon, 14 Dec 2026 19:36:33 +0530",
+      "image_url": "https://static.toiimg.com/photo/msid-136731554,imgsize-102230.cms",
+      "summary": "Determine the monthly installment amount for a loan Estimate the returns on investments made through SIPs Find out maturity amount and interest earned on PPF Check maturity amount and interest earned on an FD Estimate the pension amount and corpus accumulated under NPS A Mutual Fund Calculator helps estimate the future value of investments.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
       "time_sec": 15.1
     },
     {
       "category": "Top Stories",
-      "title": "Video: UP minister breaks down over Nishad quota demand; Akhilesh takes a dig",
-      "url": "https://timesofindia.indiatimes.com/india/video-up-minister-breaks-down-over-nishad-quota-demand-akhilesh-takes-a-dig/articleshow/136700731.cms",
-      "published": "Sun, 13 Dec 2026 17:44:50 +0530",
-      "image_url": "https://static.toiimg.com/photo/msid-136700759,imgsize-7107989.cms",
-      "summary": "",
-      "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 0.0
-    },
-    {
-      "category": "Top Stories",
-      "title": "'H-1B chaos has to stop': Shri Thanedar calls for US immigration reform ahead of G20",
-      "url": "https://timesofindia.indiatimes.com/world/us/h-1b-chaos-has-to-stop-indian-american-lawmaker-shri-thanedar-calls-for-immigration-reform-in-us-ahead-of-g20/articleshow/136699550.cms",
-      "published": "Sun, 13 Dec 2026 16:56:59 +0530",
-      "image_url": "https://static.toiimg.com/photo/msid-136700097,imgsize-859680.cms",
-      "summary": "",
-      "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 0.0
-    },
-    {
-      "category": "Top Stories",
-      "title": "Microsoft AI CEO blames AI race on 'stupid, male, competitive paranoia'",
-      "url": "https://timesofindia.indiatimes.com/technology/tech-news/microsoft-ai-ceo-mustafa-suleyman-blames-ai-race-on-stupid-male-competitive-paranoia-says-real-reason-is-because-they-/articleshow/136701208.cms",
-      "published": "Sun, 13 Dec 2026 18:07:35 +0530",
-      "image_url": "https://static.toiimg.com/photo/msid-136701221,imgsize-605817.cms",
-      "summary": "Mustafa Suleyman said distrust, not wealth, was driving technology companies' race to develop artificial intelligence. He said leaders feared rivals' advances, prompting companies to move faster despite pledges and debate.",
-      "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.11
-    },
-    {
-      "category": "India",
-      "title": "California family secures $7.5 million settlement after 72-year-old woman dies following arrest",
-      "url": "https://timesofindia.indiatimes.com/world/us/a-72-year-old-california-woman-was-arrested-in-a-vandalism-case-involving-a-broken-coffee-mug-and-died-a-week-later-in-hospital-her-family-has-reached-a-7-5-million-settlement-with-the-city-of-brentwood/articleshow/136701791.cms",
-      "published": "2026-12-13T18:55:00+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136701911,imgsize-83900.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136701791.cms\" />Brentwood agreed to a $7.5 million settlement with Yolanda Ramirez\u2019s family after her death following a 2025 arrest. Ramirez was taken into custody during a dispute over a broken coffee mug and later suffered an emergency.",
+      "title": "BJP harps on gains, oppn counts its pains: 5 ways delimitation could impact 2027 UP polls",
+      "url": "https://timesofindia.indiatimes.com/india/bjp-harps-on-gains-oppn-counts-its-pains-5-ways-delimitation-could-impact-2027-up-polls/articleshow/136729181.cms",
+      "published": "Mon, 14 Dec 2026 19:33:00 +0530",
+      "image_url": "https://static.toiimg.com/photo/msid-136730560,imgsize-1113674.cms",
+      "summary": "If Uttar Pradesh\u00e2\u0080\u0099s seats in the Lok Sabha increase from 80 to 120, 40 seats will be reserved for women. On the one hand, initiatives are being taken to increase women\u00e2\u0080\u0099s political participation.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
       "time_sec": 15.14
     },
     {
-      "category": "India",
-      "title": "UK homeowner loses council tax victory as judge restores property charges and revives sale bid",
-      "url": "https://timesofindia.indiatimes.com/world/uk/a-british-homeowner-won-a-ruling-in-may-cancelling-legal-charges-on-his-property-over-unpaid-council-tax-seven-months-later-a-judge-has-reinstated-the-charges-and-revived-the-councils-bid-to-sell-his-home/articleshow/136702034.cms",
-      "published": "2026-12-13T18:51:48+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136702134,imgsize-1568736.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136702034.cms\" />Medway Council has regained charging orders over Mark Wilson\u2019s Chatham home after an appeal court accepted council records and magistrates\u2019 certificates as proof of five unpaid council-tax liability orders. The charges had previously been cancelled over evidential and procedural concerns.",
+      "category": "Top Stories",
+      "title": "Sooryavanshi's record-breaking captaincy debut goes in vain; TN edge Bihar by 4 runs",
+      "url": "https://timesofindia.indiatimes.com/sports/cricket/news/vaibhav-sooryavanshis-record-breaking-captaincy-debut-goes-in-vain-as-sai-sudharsans-double-ton-sinks-bihar-in-vht-thriller/articleshow/136731052.cms",
+      "published": "Mon, 14 Dec 2026 19:36:35 +0530",
+      "image_url": "https://static.toiimg.com/photo/msid-136731183,imgsize-388962.cms",
+      "summary": "Vaibhav Sooryavanshi marked his List A captaincy debut with a breathtaking 102 from 42 balls, but Bihar lost a four-run thriller to Tamil Nadu. Chasing 423, Bihar finished at 418/8, with Piyush Singh scoring 123.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.07
+      "time_sec": 15.12
     },
     {
-      "category": "India",
-      "title": "Ontario lender ordered to return mortgage payments after taking ownership of property to settle debt",
-      "url": "https://timesofindia.indiatimes.com/world/canada/a-canadian-mortgage-lender-took-ownership-of-a-property-but-kept-collecting-money-from-the-borrowers-an-ontario-judge-ruled-that-taking-the-property-had-satisfied-the-debt-and-ordered-the-lender-to-return-the-money/articleshow/136688685.cms",
-      "published": "2026-12-13T18:43:15+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136702013,imgsize-1467757.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136688685.cms\" />An Ontario court ruled that C&amp;C Nestco\u2019s transfer of mortgaged property extinguished the borrowers\u2019 debt. The lender nevertheless kept collecting payments after taking ownership, prompting the borrowers to challenge its recovery efforts.",
+      "category": "Top Stories",
+      "title": "\u2018Our country needs airlines\u2019: Govt wants SpiceJet to revive, will offer support",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/our-country-needs-airlines-government-wants-spicejet-to-revive-will-offer-support-says-aviation-minister/articleshow/136729140.cms",
+      "published": "Mon, 14 Dec 2026 19:47:33 +0530",
+      "image_url": "https://static.toiimg.com/photo/msid-136731479,imgsize-140144.cms",
+      "summary": "Determine the monthly installment amount for a loan Estimate the returns on investments made through SIPs Find out maturity amount and interest earned on PPF Check maturity amount and interest earned on an FD Estimate the pension amount and corpus accumulated under NPS A Mutual Fund Calculator helps estimate the future value of investments.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
       "time_sec": 15.1
     },
     {
       "category": "India",
-      "title": "US mother shoots 2-year-old daughter as brother hands her loaded gun; both charged",
-      "url": "https://timesofindia.indiatimes.com/world/us/us-mother-shoots-2-year-old-daughter-in-head-as-brother-hands-her-loaded-gun-both-charged/articleshow/136701527.cms",
-      "published": "2026-12-13T18:32:52+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136701805,imgsize-577662.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136701527.cms\" />",
+      "title": "Texas woman loses bid to overturn divorce settlement after 47 years of marriage",
+      "url": "https://timesofindia.indiatimes.com/world/us/a-texas-woman-filed-for-divorce-in-2025-after-nearly-47-years-of-marriage-then-tried-to-withdraw-from-a-settlement-she-had-signed-with-her-husband-appeals-judges-have-upheld-the-agreement-and-final-divorce-decree/articleshow/136731496.cms",
+      "published": "2026-12-14T19:53:45+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136731701,imgsize-1442130.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136731496.cms\" />A Texas appeals court affirmed Katie Moss\u2019s divorce settlement, rejecting her challenge to the mediated agreement. The Twelfth Court of Appeals upheld Smith County\u2019s decree after the settlement.",
+      "model": "facebook/bart-large-cnn (HuggingFace API)",
+      "time_sec": 15.15
+    },
+    {
+      "category": "India",
+      "title": "Angry python smashes through glass cage in Utah, moments after being locked inside; keeper panics in viral video",
+      "url": "https://timesofindia.indiatimes.com/world/us/angry-python-smashes-through-glass-cage-in-utah-moments-after-being-locked-inside-keeper-panics-in-viral-video/articleshow/136731645.cms",
+      "published": "2026-12-14T19:55:42+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136731764,imgsize-69540.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136731645.cms\" />",
+      "model": "facebook/bart-large-cnn (HuggingFace API)",
+      "time_sec": 0.0
+    },
+    {
+      "category": "India",
+      "title": "Bali Myna Chick Fledges: Chester Zoo marks first in a decade; wild numbers reach 600, but threats remain",
+      "url": "https://timesofindia.indiatimes.com/science/wildlife/a-rare-songbird-once-had-fewer-than-50-individuals-left-in-the-wild-conservation-efforts-have-helped-lift-numbers-to-around-600-and-a-chick-has-now-fledged-at-a-british-zoo-for-the-first-time-in-a-decade/articleshow/136700768.cms",
+      "published": "2026-12-14T19:53:00+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136700838,imgsize-84212.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136700768.cms\" />A Bali myna chick has fledged at Chester Zoo, marking the first successful chick there in a decade. Raised by its parents in a nest box, it was monitored by keepers from hatching.",
+      "model": "facebook/bart-large-cnn (HuggingFace API)",
+      "time_sec": 15.12
+    },
+    {
+      "category": "India",
+      "title": "Canadian doughnut business loses 10-year lease dispute; court awards damages",
+      "url": "https://timesofindia.indiatimes.com/world/canada/a-canadian-doughnut-business-abandoned-its-commercial-premises-amid-a-dispute-over-promised-improvements-and-pandemic-restrictions-court-finds-tenant-breached-10-year-lease-and-orders-compensation-for-landlord/articleshow/136727687.cms",
+      "published": "2026-12-14T19:51:00+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136727757,imgsize-1160308.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136727687.cms\" />",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
       "time_sec": 0.0
     },
@@ -121,47 +121,47 @@
       "image_url": "https://static.toiimg.com/photo/msid-108562767,imgsize-729272.cms",
       "summary": "The TOI Tech Desk is a dedicated team of journalists committed to delivering the latest and most relevant news from the world of technology to readers of The Times of India. TOI Tech Desk\u00e2\u0080\u0099s news coverage spans a wide spectrum across gadget launches, gadget reviews, trends, in-depth analysis, exclusive reports and breaking stories that impact technology and the digital universe.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.13
+      "time_sec": 15.1
     },
     {
       "category": "Business",
-      "title": "How trade deal with Canada marks a milestone for India\u2019s exports ambition",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/trade-deal-with-canada-how-will-india-benefit-from-free-trade-agreement-explained/articleshow/136701222.cms",
-      "published": "2026-12-13T18:53:33+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136702149,imgsize-596712.cms",
-      "summary": "Determine the monthly installment amount for a loan Estimate the returns on investments made through SIPs Find out maturity amount and interest earned on PPF Check maturity amount and interest earned on an FD Estimate the pension amount and corpus accumulated under NPS A Mutual Fund Calculator helps estimate the future value of investments.",
+      "title": "Myntra faces potential $535m penalty in India over alleged e-commerce rule violations",
+      "url": "https://timesofindia.indiatimes.com/india/myntra-faces-potential-535-million-penalty-in-india-over-alleged-e-commerce-rule-violations-report/articleshow/136726939.cms",
+      "published": "2026-12-14T18:14:42+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136727142,imgsize-36378.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136726939.cms\" />Myntra faced a penalty of up to $535 million in India over alleged rule violations. The Enforcement Directorate said Myntra used a staff-controlled company to sell goods directly to consumers.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.14
+      "time_sec": 15.11
     },
     {
       "category": "Business",
-      "title": "Rupee's rocky ride: RBI's currency measures over two years under governor Sanjay Malhotra",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/rupees-rocky-ride-rbis-currency-measures-over-two-years-under-governor-sanjay-malhotra/articleshow/136701175.cms",
-      "published": "2026-12-13T18:25:29+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136701594,imgsize-56826.cms",
-      "summary": "Determine the monthly installment amount for a loan Estimate the returns on investments made through SIPs Find out maturity amount and interest earned on PPF Check maturity amount and interest earned on an FD Estimate the pension amount and corpus accumulated under NPS A Mutual Fund Calculator helps estimate the future value of investments.",
-      "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.08
-    },
-    {
-      "category": "Business",
-      "title": "Stock market outlook: Inflation data, crude oil &amp; FII flows to guide markets this week",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/stock-market-outlook-inflation-data-crude-oil-and-fii-flows-to-guide-markets-this-week/articleshow/136700972.cms",
-      "published": "2026-12-13T18:06:14+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136701202,imgsize-188470.cms",
+      "title": "Man sells property, claims Rs 1.09 crore exemption but faces 200% penalty; what ITAT ruled",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/a-landlord-in-mathura-sells-land-and-claims-section-54f-tax-exemption-on-rs-1-09-crore-capital-gains-despite-owning-3-other-properties-income-tax-department-imposes-200-penalty-but-itat-agra-cancels-it-after-finding-no-deliberate-misreporting/articleshow/136719726.cms",
+      "published": "2026-12-14T17:35:02+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136721395,imgsize-660540.cms",
       "summary": "Determine the monthly installment amount for a loan Estimate the returns on investments made through SIPs Find out maturity amount and interest earned on PPF Check maturity amount and interest earned on an FD Estimate the pension amount and corpus accumulated under NPS A Mutual Fund Calculator helps estimate the future value of investments.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
       "time_sec": 15.1
     },
     {
       "category": "Business",
-      "title": "India-Canada FTA: Textiles, auto components likely to gain most from tariff cuts",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/india-canada-trade-deal-textiles-auto-components-likely-to-gain-most-from-tariff-cuts-says-gtri/articleshow/136699089.cms",
-      "published": "2026-12-13T16:16:29+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136699132,imgsize-587596.cms",
+      "title": "India exports rise 10.2% in November, trade deficit widens to $33.54 billion",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/india-exports-rise-10-2-in-november-trade-deficit-widens-to-33-54-billion/articleshow/136725121.cms",
+      "published": "2026-12-14T16:25:29+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136725392,imgsize-200070.cms",
       "summary": "Determine the monthly installment amount for a loan Estimate the returns on investments made through SIPs Find out maturity amount and interest earned on PPF Check maturity amount and interest earned on an FD Estimate the pension amount and corpus accumulated under NPS A Mutual Fund Calculator helps estimate the future value of investments.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.12
+      "time_sec": 15.09
+    },
+    {
+      "category": "Business",
+      "title": "India not keen on older refurbished Japanese bullet trains, eyes E10 series",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/india-not-keen-on-japans-older-refurbished-e-3-e-5-bullet-trains-as-it-makes-its-own-high-speed-train-wants-latest-e10-series-for-mumbai-ahmedabad-corridor-even-if-deliveries-come-only-by-2034/articleshow/136719638.cms",
+      "published": "2026-12-14T15:22:00+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136720442,imgsize-640279.cms",
+      "summary": "Determine the monthly installment amount for a loan Estimate the returns on investments made through SIPs Find out maturity amount and interest earned on PPF Check maturity amount and interest earned on an FD Estimate the pension amount and corpus accumulated under NPS A Mutual Fund Calculator helps estimate the future value of investments.",
+      "model": "facebook/bart-large-cnn (HuggingFace API)",
+      "time_sec": 15.1
     },
     {
       "category": "Sports",
@@ -171,7 +171,7 @@
       "image_url": "https://static.toiimg.com/photo/msid-55231018,imgsize-115793.cms",
       "summary": "2nd Test: India beat Bangladesh by seven wickets to sweep series 2nd Test, Day 4: India push for victory with T20-style batting 2nd Test, Day 1: B'desh 107/3 vs India on rain-shortened opening day Ashwin shines as India hammer Bangladesh in Chennai Test 1st Test, Day 3: India hold upper hand despite spirited Bangladesh chase 1st Test, Day 2: India in box seat after Bumrah takes four-for vs B'desh 1st Test, Day 1: Ashwin, Jadeja dig India out of trouble vs B'desh France waves farewell to Paralympics with spectacular ceremony Navdeep's gold, Simran's bronze take India's medal tally to 29 Paris Paralympics: India's flag bearers for closing ceremony.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.09
+      "time_sec": 15.11
     },
     {
       "category": "Sports",
@@ -181,7 +181,7 @@
       "image_url": "https://static.toiimg.com/photo/msid-55141314,imgsize-418241.cms",
       "summary": "2nd Test: India beat Bangladesh by seven wickets to sweep series 2nd Test, Day 4: India push for victory with T20-style batting 2nd Test, Day 1: B'desh 107/3 vs India on rain-shortened opening day Ashwin shines as India hammer Bangladesh in Chennai Test 1st Test, Day 3: India hold upper hand despite spirited Bangladesh chase 1st Test, Day 2: India in box seat after Bumrah takes four-for vs B'desh 1st Test, Day 1: Ashwin, Jadeja dig India out of trouble vs B'desh France waves farewell to Paralympics with spectacular ceremony Navdeep's gold, Simran's bronze take India's medal tally to 29 Paris Paralympics: India's flag bearers for closing ceremony.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.11
+      "time_sec": 15.1
     },
     {
       "category": "Sports",
@@ -191,7 +191,7 @@
       "image_url": "https://static.toiimg.com/photo/msid-55137561,imgsize-493316.cms",
       "summary": "2nd Test: India beat Bangladesh by seven wickets to sweep series 2nd Test, Day 4: India push for victory with T20-style batting 2nd Test, Day 1: B'desh 107/3 vs India on rain-shortened opening day Ashwin shines as India hammer Bangladesh in Chennai Test 1st Test, Day 3: India hold upper hand despite spirited Bangladesh chase 1st Test, Day 2: India in box seat after Bumrah takes four-for vs B'desh 1st Test, Day 1: Ashwin, Jadeja dig India out of trouble vs B'desh France waves farewell to Paralympics with spectacular ceremony Navdeep's gold, Simran's bronze take India's medal tally to 29 Paris Paralympics: India's flag bearers for closing ceremony.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.11
+      "time_sec": 15.1
     },
     {
       "category": "Sports",
@@ -205,83 +205,83 @@
     },
     {
       "category": "Education",
-      "title": "CGBSE Class 12 Board Exams 2027: Chhattisgarh Board likely to revise dates due to JEE Main Session 2 clash",
-      "url": "https://timesofindia.indiatimes.com/education/news/cgbse-class-12-board-exams-2027-chhattisgarh-board-likely-to-revise-dates-due-to-jee-main-session-2-clash/articleshow/136699996.cms",
-      "published": "2026-12-13T17:10:24+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136700103,imgsize-98770.cms",
-      "summary": "<a href=\"https://timesofindia.indiatimes.com/education/news/cgbse-class-12-board-exams-2027-chhattisgarh-board-likely-to-revise-dates-due-to-jee-main-session-2-clash/articleshow/136699996.cms\"><img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136699996.cms\" /></a>The Chhattisgarh Board of Secondary Education (CGBSE) is likely to revise its Class 12 board examination timetable for 2027 due to an overlap with JEE Main Session 2. Papers scheduled between April 3 and April 7, including Geography and Physics, may be rescheduled.",
+      "title": "SSC CHTE 2025 final result declared at ssc.gov.in; 532 candidates shortlisted: Direct link to download here",
+      "url": "https://timesofindia.indiatimes.com/education/news/ssc-chte-2025-final-result-declared-at-ssc-gov-in-532-candidates-shortlisted-direct-link-to-download-here/articleshow/136731097.cms",
+      "published": "2026-12-14T19:36:30+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136731187,imgsize-735849.cms",
+      "summary": "<a href=\"https://timesofindia.indiatimes.com/education/news/ssc-chte-2025-final-result-declared-at-ssc-gov-in-532-candidates-shortlisted-direct-link-to-download-here/articleshow/136731097.cms\"><img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136731097.cms\" /></a>SSC declared the CHTE 2025 final result on December 14, 2026, recommending 532 candidates for government posts. All 532 vacancies were filled across categories, including reserved-category candidates selected against unreserved posts based on merit.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.14
+      "time_sec": 15.1
     },
     {
       "category": "Education",
-      "title": "India, Canada announce 5 education and mobility agreements; joint research, dual degrees and visa facilitation on agenda",
-      "url": "https://timesofindia.indiatimes.com/education/news/india-canada-announce-5-education-and-mobility-agreements-joint-research-dual-degrees-and-visa-facilitation-on-agenda/articleshow/136699108.cms",
-      "published": "2026-12-13T16:32:13+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136699108,imgsize-3422730.cms",
-      "summary": "<a href=\"https://timesofindia.indiatimes.com/education/news/india-canada-announce-5-education-and-mobility-agreements-joint-research-dual-degrees-and-visa-facilitation-on-agenda/articleshow/136699108.cms\"><img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136699108.cms\" /></a>India and Canada have announced five initiatives to strengthen cooperation in education, vocational training, professional mobility and skill development during Prime Minister Narendra Modi\u2019s visit. The agreements include provisions for talent exchange, visa facilitation and academic partnerships, including dual-degree programmes and joint research, amid Canada's tighter international student intake and changing immigration policies..",
+      "title": "Will CLAT 2027 result be released today at consortiumofnlus.ac.in? Here's what we know so far",
+      "url": "https://timesofindia.indiatimes.com/education/news/will-clat-2027-result-be-released-today-at-consortiumofnlus-ac-in-heres-what-we-know-so-far/articleshow/136727498.cms",
+      "published": "2026-12-14T17:40:20+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136727773,imgsize-92468.cms",
+      "summary": "<a href=\"https://timesofindia.indiatimes.com/education/news/will-clat-2027-result-be-released-today-at-consortiumofnlus-ac-in-heres-what-we-know-so-far/articleshow/136727498.cms\"><img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136727498.cms\" /></a>CLAT 2027 results for UG and PG candidates are expected soon without a confirmed date. Candidates can access scorecards using mobile numbers and passwords to view marks and category ranks.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.09
+      "time_sec": 15.12
     },
     {
       "category": "Education",
-      "title": "Two Indian teachers shortlisted among world's top 50 for $1 million Global Teacher Prize 2027",
-      "url": "https://timesofindia.indiatimes.com/education/news/two-indian-teachers-shortlisted-among-worlds-top-50-for-1-million-global-teacher-prize-2027/articleshow/136699113.cms",
-      "published": "2026-12-13T16:25:39+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136699297,imgsize-73994.cms",
-      "summary": "<a href=\"https://timesofindia.indiatimes.com/education/news/two-indian-teachers-shortlisted-among-worlds-top-50-for-1-million-global-teacher-prize-2027/articleshow/136699113.cms\"><img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136699113.cms\" /></a>Indian Jan and Arora join 48 educators shortlisted for the 2027 Global Teacher Prize. Jan teaches in Baramulla, using storytelling, role-play and games to encourage children's school attendance.",
+      "title": "Who are the 10 greatest engineers of all time? From Nikola Tesla and Thomas Edison to Elon Musk, here is the ranking and the inventions that changed how people live",
+      "url": "https://timesofindia.indiatimes.com/education/news/who-are-the-10-greatest-engineers-of-all-time-from-nikola-tesla-and-thomas-edison-to-elon-musk-here-is-the-ranking-and-the-inventions-that-changed-how-people-live/articleshow/136724712.cms",
+      "published": "2026-12-14T17:33:00+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136725117,imgsize-129892.cms",
+      "summary": "<a href=\"https://timesofindia.indiatimes.com/education/news/who-are-the-10-greatest-engineers-of-all-time-from-nikola-tesla-and-thomas-edison-to-elon-musk-here-is-the-ranking-and-the-inventions-that-changed-how-people-live/articleshow/136724712.cms\"><img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136724712.cms\" /></a>A new ranking by engineering careers website NewEngineer features 10 of history's most influential engineers, highlighting inventions that transformed electricity, transport, communication and space exploration. The list includes legendary figures such as Nikola Tesla, Thomas Edison, Henry Ford, Archimedes and the Wright brothers, alongside contemporary entrepreneur Elon Musk.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.09
+      "time_sec": 15.11
     },
     {
       "category": "Education",
-      "title": "RBSE 2027 Board Exams: Rajasthan Board Class 10, 12 timetable expected in January; check exam dates, admit card details",
-      "url": "https://timesofindia.indiatimes.com/education/news/rbse-2027-board-exams-rajasthan-board-class-10-12-timetable-expected-in-january-check-exam-dates-admit-card-details/articleshow/136697269.cms",
-      "published": "2026-12-13T14:42:53+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136697791,imgsize-90672.cms",
-      "summary": "<a href=\"https://timesofindia.indiatimes.com/education/news/rbse-2027-board-exams-rajasthan-board-class-10-12-timetable-expected-in-january-check-exam-dates-admit-card-details/articleshow/136697269.cms\"><img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136697269.cms\" /></a>The Rajasthan Board of Secondary Education (RBSE) is expected to release the Class 10 and 12 board examination timetable for 2027 in January. Following a revision of the earlier examination schedule due to the Census, the exams are now likely to begin in March and continue until April.",
+      "title": "West Bengal Madrasah time table 2027 revised; High Madrasah, Alim, Fazil exams from March 2",
+      "url": "https://timesofindia.indiatimes.com/education/news/west-bengal-madrasah-time-table-2027-revised-high-madrasah-alim-fazil-exams-from-march-2/articleshow/136723850.cms",
+      "published": "2026-12-14T17:22:50+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136727214,imgsize-21626.cms",
+      "summary": "<a href=\"https://timesofindia.indiatimes.com/education/news/west-bengal-madrasah-time-table-2027-revised-high-madrasah-alim-fazil-exams-from-march-2/articleshow/136723850.cms\"><img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136723850.cms\" /></a>West Bengal's Madrasah board issues a revised timetable for examinations beginning on March 2, 2027. It replaces September 2026 schedules, applying to regular, external, casual and compartmental candidates.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.08
+      "time_sec": 15.12
     },
     {
       "category": "Entertainment",
-      "title": "Javed Akhtar breaks silence on UAE visa denial with a witty post on X: 'Money is honey'",
-      "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/javed-akhtar-breaks-silence-on-uae-visa-denial-with-a-witty-post-on-x-money-is-honey/articleshow/136701211.cms",
-      "published": "2026-12-13T18:29:12+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136701309,imgsize-598880.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136701211.cms\" />Javed Akhtar addressed reports of a UAE visa refusal in a post on X, saying officials asked him to avoid religion and politics during his stay. He reportedly agreed, but the visa was not granted, leading to cancellations of three Dubai programmes: a festival, a music evening and tributes to Sahir Ludhianvi and Shailendra.",
+      "title": "Eid 2027 box-office clash: Aneet Padda's 'Shakti Shalini' to take on Akshay's 'Mauja Hi Mauja'",
+      "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/eid-2027-box-office-clash-locked-aneet-paddas-horror-film-shakti-shalini-to-take-on-akshay-kumars-mauja-hi-mauja-on-the-festive-weekend/articleshow/136730362.cms",
+      "published": "2026-12-14T19:24:27+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136730762,imgsize-597911.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136730362.cms\" />Maddock Films has set Aneet Padda\u2019s horror film Shakti Shalini for an Eid 2027 release, where it will compete with Akshay Kumar\u2019s Mauja Hi Mauja. Joining Maddock\u2019s horror universe, Shakti Shalini is envisioned as a straight horror story without comedy.",
+      "model": "facebook/bart-large-cnn (HuggingFace API)",
+      "time_sec": 15.13
+    },
+    {
+      "category": "Entertainment",
+      "title": "Alia has a dark side and deglammed look in 'Love &amp; War' kept under wraps: 'SLB knows what...'",
+      "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/alia-bhatt-has-a-dark-side-and-deglammed-look-in-love-war-which-is-kept-under-wraps-sanjay-leela-bhansali-knows-what-hes-doing/articleshow/136730179.cms",
+      "published": "2026-12-14T19:08:30+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136730387,imgsize-228107.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136730179.cms\" />A music-led first look at Sanjay Leela Bhansali\u2019s Love &amp; War has introduced its cast without revealing much about Alia Bhatt\u2019s character. She is reportedly Rozy, a cabaret performer with a concealed darker nature; the trailer is expected in January.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
       "time_sec": 15.1
     },
     {
       "category": "Entertainment",
-      "title": "Ajith Kumar's airport video with Arjun sparks 'Mankatha' reunion buzz",
-      "url": "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/ajith-kumar-wraps-up-first-schedule-of-dare-devil-airport-video-with-arjun-sparks-mankatha-reunion-buzz/articleshow/136700842.cms",
-      "published": "2026-12-13T17:49:10+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136700855,imgsize-92095.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136700842.cms\" />Ajith Kumar has wrapped the first shooting schedule of Dare Devil in Hyderabad and returned to Chennai. The film reunites him with director Adhik Ravichandran after Good Bad Ugly, with Sreeleela as the female lead and Parthiban, Prabhu, Sunil and Unni Mukundan reportedly among the cast.",
+      "title": "Nawazuddin reveals he doubted Raju Hirani's confidence as a director: 'Will he be able to...'",
+      "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/nawazuddin-siddiqui-reveals-he-doubted-rajkumar-hiranis-confidence-as-filmmaker-when-he-met-him-first-time-on-munna-bhai-m-b-b-s-sets-will-he-be-able-to-direct-properly-or-not/articleshow/136729258.cms",
+      "published": "2026-12-14T18:37:22+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136729478,imgsize-542305.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136729258.cms\" />Nawazuddin Siddiqui says he initially questioned whether the shy, soft-spoken Rajkumar Hirani could direct after meeting him on the set of Munna Bhai MBBS. The film\u2019s success soon changed his mind.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.15
+      "time_sec": 15.1
     },
     {
       "category": "Entertainment",
-      "title": "KJo reveals why 'Koffee With Karan' is ending; says actors are now afraid of PR nightmares",
-      "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/karan-johar-reveals-why-koffee-with-karan-is-ending-despite-huge-numbers-says-actors-are-now-afraid-of-pr-nightmares-and-no-longer-candid/articleshow/136699832.cms",
-      "published": "2026-12-13T17:09:50+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136700042,imgsize-885800.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136699832.cms\" />After launching in 2004 with Shah Rukh Khan and Kajol, Koffee With Karan is approaching its final chapter: Karan Johar says season nine will be the last. He points to guests\u2019 growing caution, shaped by online criticism and publicity teams, as a reason the once-frank interviews have changed.",
+      "title": "Chitrangda admits 'Maatrubhumi' didn't get expected response: 'People expected more drama'",
+      "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/chitrangda-singh-admits-maatrubhumi-did-not-get-expected-response-people-expected-more-of-the-drama-and-entertainment-that-they-associate-with-a-salman-khan-film/articleshow/136728856.cms",
+      "published": "2026-12-14T18:17:29+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136728961,imgsize-461653.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136728856.cms\" />Chitrangda Singh acknowledged that Maatrubhumi fell short of box-office expectations but defended its emotional storytelling, saying the team made it with honesty. After winning Best Actress at the 32nd SOL Lions Gold Awards for the war drama, she noted audiences may have wanted more entertainment and praised Salman Khan\u2019s commitment.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.11
-    },
-    {
-      "category": "Entertainment",
-      "title": "When Trisha recalled her debut film 'Mounam Pesiyadhe'",
-      "url": "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/trisha-krishnan-completes-24-years-in-cinema-when-the-south-actress-recalled-her-debut-film-mounam-pesiyadhe-and-working-with-suriya/articleshow/136699837.cms",
-      "published": "2026-12-13T16:58:55+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136699849,imgsize-115680.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136699837.cms\" />Trisha celebrated 24 years in Tamil cinema by looking back at Mounam Pesiyadhe, her 2002 debut as a lead actor. The film, starring Suriya and Laila, was set for a theatrical re-release on February 13, 2026.",
-      "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.09
+      "time_sec": 15.12
     }
   ]
 }
