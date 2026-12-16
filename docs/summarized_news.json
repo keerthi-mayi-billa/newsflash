@@ -1,87 +1,87 @@
 {
-  "generated_at": "2026-12-15T19:50:06",
+  "generated_at": "2026-12-16T11:57:11",
   "model": "facebook/bart-large-cnn (HuggingFace API)",
   "total": 28,
   "articles": [
     {
       "category": "Top Stories",
-      "title": "India-US trade deal: Why is it still 'interim', what's pending and what next",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/india-us-trade-deal-why-is-it-still-interim-whats-pending-and-what-next/articleshow/136751656.cms",
-      "published": "Tue, 15 Dec 2026 14:06:43 +0530",
-      "image_url": "https://static.toiimg.com/photo/msid-136751755,imgsize-1824325.cms",
-      "summary": "Determine the monthly installment amount for a loan Estimate the returns on investments made through SIPs Find out maturity amount and interest earned on PPF Check maturity amount and interest earned on an FD Estimate the pension amount and corpus accumulated under NPS A Mutual Fund Calculator helps estimate the future value of investments.",
+      "title": "Congress neta Kamal Kishore shot dead outside party office in Chandigarh",
+      "url": "https://timesofindia.indiatimes.com/city/chandigarh/shots-fired-outside-congress-bhawan-in-chandigarh/articleshow/136786825.cms",
+      "published": "Wed, 16 Dec 2026 16:08:16 +0530",
+      "image_url": "https://static.toiimg.com/photo/msid-136787582,imgsize-95751.cms",
+      "summary": "Mohali District Congress president Kamal Kishore Sharma was shot outside Congress Bhawan in Chandigarh's Sector 15 on Wednesday. The shooting occurred around 3.20pm, and Sharma was taken to PGIMER, where he was declared dead.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.11
+      "time_sec": 15.06
     },
     {
       "category": "Top Stories",
-      "title": "Trainwreck Trump torches G20 with boasts and insults amid deference for China &amp; Russia",
-      "url": "https://timesofindia.indiatimes.com/world/us/trainwreck-donald-trump-torches-g20-with-boasts-and-insults-amid-deference-for-china-and-russia/articleshow/136766324.cms",
-      "published": "Tue, 15 Dec 2026 22:29:44 +0530",
-      "image_url": "https://static.toiimg.com/photo/msid-136766970,imgsize-59146.cms",
-      "summary": "Trump hosted the G20 at his Florida estate, criticizing leaders and departing from diplomatic protocol. European leaders confronted Putin over Ukraine, while he denied invading and ended his remote address.",
+      "title": "Sonny Baker scripts history, becomes IPL's costliest English player",
+      "url": "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/sonny-baker-scripts-history-leaves-sam-curran-and-ben-stokes-behind-to-become-ipls-costliest-english-player/articleshow/136787710.cms",
+      "published": "Wed, 16 Dec 2026 16:31:44 +0530",
+      "image_url": "https://static.toiimg.com/photo/msid-136787919,imgsize-588626.cms",
+      "summary": "Delhi Capitals made Sonny Baker the costliest English signing at auction with a Rs 24 crore bid, beating competition from Lucknow and Rajasthan; his salary, however, was capped at Rs 18 crore. In 2026, he took 21 wickets in eight Vitality Blast matches, helped Manchester Super Giants win The Hundred, and represented England across formats.",
+      "model": "facebook/bart-large-cnn (HuggingFace API)",
+      "time_sec": 15.07
+    },
+    {
+      "category": "Top Stories",
+      "title": "'Jen'surrection and the parable of Judas",
+      "url": "https://timesofindia.indiatimes.com/technology/tech-news/random-musing-saheb-bibi-spy-employee-aur-ai-part-3-jensurrection-and-the-parable-of-judas/articleshow/136753810.cms",
+      "published": "Tue, 15 Dec 2026 15:38:46 +0530",
+      "image_url": "https://static.toiimg.com/photo/msid-136754009,imgsize-317482.cms",
+      "summary": "In 2008, capitalism gave us institutions too big to fail. Now, it has employees too big to fire.",
+      "model": "facebook/bart-large-cnn (HuggingFace API)",
+      "time_sec": 0.0
+    },
+    {
+      "category": "Top Stories",
+      "title": "Apple CEO John Ternus did not say yes to the top job right away; he went to his wife",
+      "url": "https://timesofindia.indiatimes.com/technology/tech-news/john-ternus-did-not-say-yes-to-the-apple-ceo-job-right-away-reveals-what-his-wife-told-him-john-you-love-apple-you-have-to-/articleshow/136786365.cms",
+      "published": "Wed, 16 Dec 2026 15:55:58 +0530",
+      "image_url": "https://static.toiimg.com/photo/msid-136786563,imgsize-129262.cms",
+      "summary": "Apple CEO John Ternus did not accept the top job right away. On the OMR Podcast, he said he took time to weigh the decision with his wife before agreeing to succeed Tim Cook.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
       "time_sec": 15.09
     },
     {
-      "category": "Top Stories",
-      "title": "India's big trade power play: How PM Modi sealed pacts with all seven G7 nations",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/indias-big-trade-power-play-how-pm-modi-sealed-pacts-with-all-seven-g7-nations/articleshow/136766238.cms",
-      "published": "Tue, 15 Dec 2026 22:27:47 +0530",
-      "image_url": "https://static.toiimg.com/photo/msid-136766394,imgsize-74210.cms",
-      "summary": "Determine the monthly installment amount for a loan Estimate the returns on investments made through SIPs Find out maturity amount and interest earned on PPF Check maturity amount and interest earned on an FD Estimate the pension amount and corpus accumulated under NPS A Mutual Fund Calculator helps estimate the future value of investments.",
-      "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.11
-    },
-    {
-      "category": "Top Stories",
-      "title": "Microsoft GitHub COO Kyle Daigle has a message for engineers on Coding",
-      "url": "https://timesofindia.indiatimes.com/technology/tech-news/microsoft-github-coo-kyle-daigle-has-a-message-for-engineers-on-coding-future-will-not-belong-to-whoever-generates-the-most-code-it-will-to-those-who-can-make/articleshow/136769766.cms",
-      "published": "Wed, 16 Dec 2026 00:20:05 +0530",
-      "image_url": "https://static.toiimg.com/photo/msid-136769814,imgsize-93576.cms",
-      "summary": "Microsoft GitHub COO Daigle says AI agents will shift software development from code generation towards reliable and secure production systems. He says verification, testing and security checks must accompany rising agent-generated code contributions throughout development.",
-      "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.17
-    },
-    {
       "category": "India",
-      "title": "Jacky Liang 'escalated' fatal subway confrontation, lawyer for 15-year-old girl charged in case Yana Jackson claims; says client did nothing wrong",
-      "url": "https://timesofindia.indiatimes.com/world/us/jacky-liang-escalated-fatal-subway-confrontation-lawyer-for-15-year-old-girl-charged-in-case-yana-jackson-claims-says-client-did-nothing-wrong/articleshow/136770249.cms",
-      "published": "2026-12-16T00:51:13+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136770357,imgsize-18220.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136770249.cms\" />",
+      "title": "Georgia cemetery buries man in wrong grave, then allegedly digs up another",
+      "url": "https://timesofindia.indiatimes.com/world/us/a-georgia-cemetery-buried-a-man-in-the-wrong-grave-his-family-says-workers-dug-up-another-grave-while-trying-to-move-his-remains-to-the-correct-one/articleshow/136788266.cms",
+      "published": "2026-12-16T16:48:11+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136788434,imgsize-2213411.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136788266.cms\" />",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
       "time_sec": 0.0
     },
     {
       "category": "India",
-      "title": "Illinois court keeps $8,750 monthly payments despite investigator's evidence of ex-wife's romance",
-      "url": "https://timesofindia.indiatimes.com/world/us/an-illinois-man-hired-a-private-investigator-to-follow-his-former-wife-hoping-to-end-his-8750-monthly-payments-despite-evidence-of-holidays-with-her-boyfriend-a-court-has-refused-to-end-the-payments/articleshow/136768664.cms",
-      "published": "2026-12-16T00:30:54+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136770012,imgsize-1019104.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136768664.cms\" />An Illinois appeals court upheld Stuart Yoss\u2019s obligation to pay his former wife Cori $8,750 each month. The court said he failed to prove she shared a marriage-like home and life with Shane Armstrong.",
-      "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.13
-    },
-    {
-      "category": "India",
-      "title": "Virginia IT firm's CFO stabbed to death by 16-year-old son at $2m home during argument; company says, 'We are shocked and deeply saddened'",
-      "url": "https://timesofindia.indiatimes.com/world/us/virginia-it-firms-cfo-stabbed-to-death-by-16-year-old-son-at-2m-home-during-argument-company-says-we-are-shocked-and-deeply-saddened/articleshow/136769676.cms",
-      "published": "2026-12-16T00:16:51+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136769788,imgsize-27454.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136769676.cms\" />",
+      "title": "\u2018Purely fake news\u2019: Sergio Gor denies Rubio plans to quit Trump admin for 2028 race",
+      "url": "https://timesofindia.indiatimes.com/world/us/purely-fake-news-sergio-gor-rejects-reports-of-marco-rubio-quitting-trump-admin-for-2028-presidential-race/articleshow/136787615.cms",
+      "published": "2026-12-16T16:34:37+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136787803,imgsize-1195282.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136787615.cms\" />",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
       "time_sec": 0.0
     },
     {
       "category": "India",
-      "title": "Florida company wins $95.8 million after rival allegedly uses drink formula shared under NDA",
-      "url": "https://timesofindia.indiatimes.com/world/us/a-florida-company-shared-its-drink-formula-with-a-potential-buyer-under-a-confidentiality-agreement-a-federal-jury-has-now-awarded-it-95-8-million-after-finding-the-information-was-used-to-develop-a-rival-product/articleshow/136722451.cms",
-      "published": "2026-12-16T01:00:00+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136722845,imgsize-1504138.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136722451.cms\" />",
+      "title": "Nvidia chips sought for China's military AI research despite US export restrictions",
+      "url": "https://timesofindia.indiatimes.com/world/us/nvidia-chips-sought-for-chinas-military-ai-research-despite-us-export-restrictions-report/articleshow/136785704.cms",
+      "published": "2026-12-16T15:55:42+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136786464,imgsize-1547820.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136785704.cms\" />Chinese military-linked groups sought Nvidia chips despite US export controls for research and military applications. A Georgetown analysis found units requested controlled data-centre chips at least 79 times since mid-2023.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 0.0
+      "time_sec": 15.08
+    },
+    {
+      "category": "India",
+      "title": "Indian-origin doctor arrived in US with $10.45; Dallas firm goes on to close $6 billion in deals",
+      "url": "https://timesofindia.indiatimes.com/world/us/an-indian-origin-doctor-arrived-in-the-us-at-26-with-just-10-45-his-dallas-firm-has-since-completed-deals-worth-over-6-billion-and-he-has-been-named-a-national-finalist-for-eys-entrepreneur-award/articleshow/136786186.cms",
+      "published": "2026-12-16T16:10:00+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136786334,imgsize-79670.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136786186.cms\" />After winning EY\u2019s Southwest regional award, Dr Bharat Sangani became a national finalist for EY Entrepreneur Of The Year 2026. He arrived from India with $10.45, trained as a cardiologist in Ohio, and later practised in Mississippi.",
+      "model": "facebook/bart-large-cnn (HuggingFace API)",
+      "time_sec": 15.08
     },
     {
       "category": "Technology",
@@ -121,47 +121,47 @@
       "image_url": "https://static.toiimg.com/photo/msid-108562767,imgsize-729272.cms",
       "summary": "The TOI Tech Desk is a dedicated team of journalists committed to delivering the latest and most relevant news from the world of technology to readers of The Times of India. TOI Tech Desk\u00e2\u0080\u0099s news coverage spans a wide spectrum across gadget launches, gadget reviews, trends, in-depth analysis, exclusive reports and breaking stories that impact technology and the digital universe.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.12
+      "time_sec": 15.08
     },
     {
       "category": "Business",
-      "title": "India-US FTA balances farm export opportunities with safeguards for sensitive sectors",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/india-us-interim-trade-deal-balances-farm-export-opportunities-with-safeguards-for-sensitive-sectors/articleshow/136765963.cms",
-      "published": "2026-12-15T22:16:55+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136766147,imgsize-120668.cms",
+      "title": "The art of making a deal: Meet one of world\u2019s toughest trade negotiators - and he\u2019s from India",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/the-art-of-making-a-deal-meet-one-of-worlds-toughest-trade-negotiators-and-hes-from-india/articleshow/136784526.cms",
+      "published": "2026-12-16T16:18:54+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136784876,imgsize-668165.cms",
       "summary": "Determine the monthly installment amount for a loan Estimate the returns on investments made through SIPs Find out maturity amount and interest earned on PPF Check maturity amount and interest earned on an FD Estimate the pension amount and corpus accumulated under NPS A Mutual Fund Calculator helps estimate the future value of investments.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.13
+      "time_sec": 15.08
     },
     {
       "category": "Business",
-      "title": "India-US FTA: FM says pact will open opportunities for MSMEs, farmers &amp; exporters",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/india-us-trade-deal-sitharaman-says-pact-will-open-opportunities-for-msmes-farmers-and-exporters/articleshow/136763835.cms",
-      "published": "2026-12-15T21:16:32+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136764662,imgsize-66650.cms",
+      "title": "Russian crude imports drop: Middle East share rises to 46%, Russia goes down to 32%",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/indias-crude-oil-imports-from-russia-plunge-to-7-month-low-middle-easts-share-rises-to-46/articleshow/136785709.cms",
+      "published": "2026-12-16T15:38:54+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136785857,imgsize-845348.cms",
       "summary": "Determine the monthly installment amount for a loan Estimate the returns on investments made through SIPs Find out maturity amount and interest earned on PPF Check maturity amount and interest earned on an FD Estimate the pension amount and corpus accumulated under NPS A Mutual Fund Calculator helps estimate the future value of investments.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.14
+      "time_sec": 15.05
     },
     {
       "category": "Business",
-      "title": "Dairy, cereals and sugar off the table: Understanding India's red lines in US trade deal",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/dairy-cereals-and-sugar-off-the-table-understanding-indias-red-lines-in-us-trade-deal/articleshow/136758678.cms",
-      "published": "2026-12-15T18:04:37+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136759158,imgsize-316084.cms",
+      "title": "Accenture drops 50-plus IIT hires; campuses scramble to find alternative jobs",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/accentures-hiring-reversal-hits-50-plus-iit-students-selected-for-rs-22-23-lakh-jobs-iits-scramble-to-find-alternative-jobs-reopen-placement-drives-and-approach-companies-with-unfilled-vacancies-as-they-await-an-explanation-from-it-major/articleshow/136779810.cms",
+      "published": "2026-12-16T15:08:00+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136779957,imgsize-666243.cms",
       "summary": "Determine the monthly installment amount for a loan Estimate the returns on investments made through SIPs Find out maturity amount and interest earned on PPF Check maturity amount and interest earned on an FD Estimate the pension amount and corpus accumulated under NPS A Mutual Fund Calculator helps estimate the future value of investments.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.11
+      "time_sec": 15.06
     },
     {
       "category": "Business",
-      "title": "India's labour force participation rate rises to 56.3% in Nov, female participation up",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/indias-labour-force-participation-rate-rises-to-56-3-in-november-female-participation-up/articleshow/136756805.cms",
-      "published": "2026-12-15T17:15:18+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136756963,imgsize-229386.cms",
-      "summary": "Determine the monthly installment amount for a loan Estimate the returns on investments made through SIPs Find out maturity amount and interest earned on PPF Check maturity amount and interest earned on an FD Estimate the pension amount and corpus accumulated under NPS A Mutual Fund Calculator helps estimate the future value of investments.",
+      "title": "Stock market today: BSE Sensex tumbles over 1%, NSE Nifty50 below 25,700",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/sensex-stock-market-today-16-decembember-2026-live-updates-nse-bse-gift-nifty-50-top-gainers-losers-mcx-stocks-in-focus-market-news/liveblog/136776109.cms",
+      "published": "2026-12-16T08:12:11+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136776109,imgsize-288809.cms",
+      "summary": "Sectoral indices came under pressure, with the Nifty PSU Bank plunging 3.69% and the Nifty IT declining 2.80%. The Nifty Auto fell 1.36%, while the Oil and Gas index dropped 1.56%.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.11
+      "time_sec": 15.08
     },
     {
       "category": "Sports",
@@ -171,7 +171,7 @@
       "image_url": "https://static.toiimg.com/photo/msid-55231018,imgsize-115793.cms",
       "summary": "2nd Test: India beat Bangladesh by seven wickets to sweep series 2nd Test, Day 4: India push for victory with T20-style batting 2nd Test, Day 1: B'desh 107/3 vs India on rain-shortened opening day Ashwin shines as India hammer Bangladesh in Chennai Test 1st Test, Day 3: India hold upper hand despite spirited Bangladesh chase 1st Test, Day 2: India in box seat after Bumrah takes four-for vs B'desh 1st Test, Day 1: Ashwin, Jadeja dig India out of trouble vs B'desh France waves farewell to Paralympics with spectacular ceremony Navdeep's gold, Simran's bronze take India's medal tally to 29 Paris Paralympics: India's flag bearers for closing ceremony.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.09
+      "time_sec": 15.05
     },
     {
       "category": "Sports",
@@ -181,7 +181,7 @@
       "image_url": "https://static.toiimg.com/photo/msid-55141314,imgsize-418241.cms",
       "summary": "2nd Test: India beat Bangladesh by seven wickets to sweep series 2nd Test, Day 4: India push for victory with T20-style batting 2nd Test, Day 1: B'desh 107/3 vs India on rain-shortened opening day Ashwin shines as India hammer Bangladesh in Chennai Test 1st Test, Day 3: India hold upper hand despite spirited Bangladesh chase 1st Test, Day 2: India in box seat after Bumrah takes four-for vs B'desh 1st Test, Day 1: Ashwin, Jadeja dig India out of trouble vs B'desh France waves farewell to Paralympics with spectacular ceremony Navdeep's gold, Simran's bronze take India's medal tally to 29 Paris Paralympics: India's flag bearers for closing ceremony.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.11
+      "time_sec": 15.08
     },
     {
       "category": "Sports",
@@ -191,7 +191,7 @@
       "image_url": "https://static.toiimg.com/photo/msid-55137561,imgsize-493316.cms",
       "summary": "2nd Test: India beat Bangladesh by seven wickets to sweep series 2nd Test, Day 4: India push for victory with T20-style batting 2nd Test, Day 1: B'desh 107/3 vs India on rain-shortened opening day Ashwin shines as India hammer Bangladesh in Chennai Test 1st Test, Day 3: India hold upper hand despite spirited Bangladesh chase 1st Test, Day 2: India in box seat after Bumrah takes four-for vs B'desh 1st Test, Day 1: Ashwin, Jadeja dig India out of trouble vs B'desh France waves farewell to Paralympics with spectacular ceremony Navdeep's gold, Simran's bronze take India's medal tally to 29 Paris Paralympics: India's flag bearers for closing ceremony.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.13
+      "time_sec": 15.09
     },
     {
       "category": "Sports",
@@ -201,87 +201,87 @@
       "image_url": "https://static.toiimg.com/photo/msid-55137685,imgsize-46999.cms",
       "summary": "2nd Test: India beat Bangladesh by seven wickets to sweep series 2nd Test, Day 4: India push for victory with T20-style batting 2nd Test, Day 1: B'desh 107/3 vs India on rain-shortened opening day Ashwin shines as India hammer Bangladesh in Chennai Test 1st Test, Day 3: India hold upper hand despite spirited Bangladesh chase 1st Test, Day 2: India in box seat after Bumrah takes four-for vs B'desh 1st Test, Day 1: Ashwin, Jadeja dig India out of trouble vs B'desh France waves farewell to Paralympics with spectacular ceremony Navdeep's gold, Simran's bronze take India's medal tally to 29 Paris Paralympics: India's flag bearers for closing ceremony.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.11
+      "time_sec": 15.05
     },
     {
       "category": "Education",
-      "title": "CUET PG 2027: NTA issues five-point advisory for applicants, asks candidates to update Aadhaar and category certificates",
-      "url": "https://timesofindia.indiatimes.com/education/news/cuet-pg-2027-nta-issues-five-point-advisory-for-applicants-asks-candidates-to-update-aadhaar-and-category-certificates/articleshow/136756345.cms",
-      "published": "2026-12-15T16:51:01+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136756476,imgsize-29942.cms",
-      "summary": "<a href=\"https://timesofindia.indiatimes.com/education/news/cuet-pg-2027-nta-issues-five-point-advisory-for-applicants-asks-candidates-to-update-aadhaar-and-category-certificates/articleshow/136756345.cms\"><img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136756345.cms\" /></a>The National Testing Agency (NTA) has issued a five-point advisory for CUET PG 2027 aspirants, urging them to update their Aadhaar, UDID and category certificates before registration. Candidates have also been advised to complete DigiLocker Re-KYC, verify personal details against Class 10 records and monitor official websites for examination-related announcements..",
+      "title": "Supreme Court rules TET not mandatory for special educator recruitment across states, RCI-qualified candidates get major relief",
+      "url": "https://timesofindia.indiatimes.com/education/news/supreme-court-rules-tet-not-mandatory-for-special-educator-recruitment-across-states-rci-qualified-candidates-get-major-relief/articleshow/136788081.cms",
+      "published": "2026-12-16T16:38:26+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136788081,imgsize-154480.cms",
+      "summary": "<a href=\"https://timesofindia.indiatimes.com/education/news/supreme-court-rules-tet-not-mandatory-for-special-educator-recruitment-across-states-rci-qualified-candidates-get-major-relief/articleshow/136788081.cms\"><img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136788081.cms\" /></a>The Supreme Court has ruled that general TET qualification is not compulsory for appointing special educators holding recognised Rehabilitation Council of India (RCI) qualifications and valid registration. The verdict applies across all States and Union Territories, directing authorities to follow RCI-prescribed eligibility norms.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.13
+      "time_sec": 15.06
     },
     {
       "category": "Education",
-      "title": "WBBME revised exam schedule 2027 released for High Madrasah, Alim and Fazil: Check steps to download timetable here",
-      "url": "https://timesofindia.indiatimes.com/education/news/wbbme-revised-exam-schedule-2027-released-for-high-madrasah-alim-and-fazil-check-steps-to-download-timetable-here/articleshow/136755145.cms",
-      "published": "2026-12-15T16:13:59+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136755260,imgsize-77390.cms",
-      "summary": "<a href=\"https://timesofindia.indiatimes.com/education/news/wbbme-revised-exam-schedule-2027-released-for-high-madrasah-alim-and-fazil-check-steps-to-download-timetable-here/articleshow/136755145.cms\"><img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136755145.cms\" /></a>The West Bengal Board of Madrasah Education has announced the revised examination schedule for High Madrasah, Alim and Fazil examinations 2027. The examinations will begin on March 2 and continue through March 28.",
+      "title": "Two school students from Kargil win national energy conservation awards, bringing recognition to Ladakh's young artistic talent at New Delhi's National Painting Competition 2026",
+      "url": "https://timesofindia.indiatimes.com/education/news/two-school-students-from-kargil-win-national-energy-conservation-awards-bringing-recognition-to-ladakhs-young-artistic-talent-at-new-delhis-national-painting-competition-2026/articleshow/136785368.cms",
+      "published": "2026-12-16T16:29:21+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136785559,imgsize-275695.cms",
+      "summary": "<a href=\"https://timesofindia.indiatimes.com/education/news/two-school-students-from-kargil-win-national-energy-conservation-awards-bringing-recognition-to-ladakhs-young-artistic-talent-at-new-delhis-national-painting-competition-2026/articleshow/136785368.cms\"><img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136785368.cms\" /></a>Two students from Kargil, Ladakh, have earned national recognition at the National Painting Competition on Energy Conservation 2026. Sakina Kousar, a Class VI student, and Arif Hussain Ibrahimi, a Class X student, received Appreciation Prizes in their respective categories at an award ceremony held at Vigyan Bhavan, New Delhi.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.11
+      "time_sec": 15.07
     },
     {
       "category": "Education",
-      "title": "Bareilly School Holiday 2026: Schools up to Class 8 closed for two days amid severe cold wave, check details here",
-      "url": "https://timesofindia.indiatimes.com/education/news/bareilly-school-holiday-2026-schools-up-to-class-8-closed-for-two-days-amid-severe-cold-wave-check-details-here/articleshow/136753732.cms",
-      "published": "2026-12-15T16:01:06+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136754285,imgsize-134398.cms",
-      "summary": "<a href=\"https://timesofindia.indiatimes.com/education/news/bareilly-school-holiday-2026-schools-up-to-class-8-closed-for-two-days-amid-severe-cold-wave-check-details-here/articleshow/136753732.cms\"><img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136753732.cms\" /></a>The Bareilly district administration has announced a two-day school holiday for students from nursery to Class 8 on December 15 and 16, 2026, amid severe cold wave conditions and dense fog. District Magistrate Avinash Singh has directed all government and private schools to comply with the closure order as the IMD warns of continued cold-day conditions across Uttar Pradesh..",
+      "title": "PM Scholarship Scheme 2027: Check eligibility, scholarship amount, courses covered, documents required and how to apply online",
+      "url": "https://timesofindia.indiatimes.com/education/news/pm-scholarship-scheme-2027-check-eligibility-scholarship-amount-courses-covered-documents-required-and-how-to-apply-online/articleshow/136787206.cms",
+      "published": "2026-12-16T16:17:16+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136787321,imgsize-57080.cms",
+      "summary": "<a href=\"https://timesofindia.indiatimes.com/education/news/pm-scholarship-scheme-2027-check-eligibility-scholarship-amount-courses-covered-documents-required-and-how-to-apply-online/articleshow/136787206.cms\"><img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136787206.cms\" /></a>The Prime Minister\u2019s Scholarship Scheme 2027 offers financial assistance to the dependent children and widows of eligible ex-servicemen and former Coast Guard personnel pursuing professional education. Eligible boys receive Rs 30,000 annually, while girls get Rs 36,000.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.1
+      "time_sec": 15.08
     },
     {
       "category": "Education",
-      "title": "KSP PST/ET call letter 2026 released at cetonline.karnataka.gov.in; physical test rescheduled: Direct link to download hall tickets here",
-      "url": "https://timesofindia.indiatimes.com/education/news/ksp-pst/et-call-letter-2026-released-at-cetonline-karnataka-gov-in-physical-test-rescheduled-direct-link-to-download-hall-tickets-here/articleshow/136751941.cms",
-      "published": "2026-12-15T14:15:56+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136752062,imgsize-48882.cms",
-      "summary": "<a href=\"https://timesofindia.indiatimes.com/education/news/ksp-pst/et-call-letter-2026-released-at-cetonline-karnataka-gov-in-physical-test-rescheduled-direct-link-to-download-hall-tickets-here/articleshow/136751941.cms\"><img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136751941.cms\" /></a>The Karnataka Examinations Authority (KEA) has released the KSP PST/ET Call Letter 2026 for candidates shortlisted for the Karnataka Police physical tests. The authority has also revised the examination schedule, with the PST and ET rounds now set to begin on December 18.",
-      "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.1
-    },
-    {
-      "category": "Entertainment",
-      "title": "SHOTS FIRED outside Ekta Kapoor's Balaji Telefilms office in Mumbai: Two men on bike flee",
-      "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/shots-fired-outside-ekta-kapoors-balaji-telefilms-office-in-mumbai-two-men-on-a-motorcycle-flee-police-probe-authenticity-of-lawrence-bishnoi-gangs-claim/articleshow/136766738.cms",
-      "published": "2026-12-15T22:43:09+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136766931,imgsize-509235.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136766738.cms\" />Two men on a motorcycle fired shots outside Balaji Telefilms\u2019 Mumbai office, Balaji House, on Tuesday night and fled. No injuries were reported.",
+      "title": "UBSE date sheet 2027: Uttarakhand Class 10, 12 time table released; check complete exam schedule here",
+      "url": "https://timesofindia.indiatimes.com/education/news/ubse-date-sheet-2027-uttarakhand-class-10-12-time-table-released-check-complete-exam-schedule-here/articleshow/136786352.cms",
+      "published": "2026-12-16T16:06:55+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136787007,imgsize-193220.cms",
+      "summary": "<a href=\"https://timesofindia.indiatimes.com/education/news/ubse-date-sheet-2027-uttarakhand-class-10-12-time-table-released-check-complete-exam-schedule-here/articleshow/136786352.cms\"><img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136786352.cms\" /></a>UBSE has released the 2027 Class 10 and Class 12 examination timetable, with papers beginning February 22. Class 10 exams will end March 17, while Class 12 papers continue through March 18, in one shift.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
       "time_sec": 15.09
     },
     {
       "category": "Entertainment",
-      "title": "Ekta Kapoor office firing: AICWA seeks police protection for producer, Jeetendra, Tusshar and demands NIA probe",
-      "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/ekta-kapoor-office-firing-incident-aicwa-seeks-police-protection-for-ekta-kapoor-jeetendra-and-tusshar-kapoor-demands-nia-probe-into-bishnoi-network-and-urges-cm-devendra-fadnavis-to-step-in/articleshow/136767750.cms",
-      "published": "2026-12-15T23:17:45+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136767972,imgsize-664490.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136767750.cms\" />Calling the firing at Balaji Telefilms\u2019 office an assault on the entire film industry, AICWA urged Maharashtra Chief Minister Devendra Fadnavis to boost protection for Ektaa Kapoor and her family. Citing attacks, threats and extortion targeting industry figures, it called for arrests, action against the alleged gang network, an NIA probe, a dedicated security task force, patrols, CCTV, faster trials and a government prevention report..",
+      "title": "Shekhar Kapur reveals he turned down MASSIVE Rs 300 crore offer for 'Mr India 2'",
+      "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/shekhar-kapur-reveals-he-turned-down-massive-rs-300-crore-offer-for-the-sequel-of-anil-kapoor-and-sridevis-mr-india-its-film-that-emotionally-move-generations/articleshow/136788312.cms",
+      "published": "2026-12-16T16:52:17+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136788584,imgsize-720355.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136788312.cms\" />A lucrative Rs 300-crore offer couldn\u2019t persuade Shekhar Kapur to make a Mr India sequel. He said he turned it down because the 1987 original kept bringing viewers back, making a lasting connection more important than quick profits.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.1
+      "time_sec": 15.07
     },
     {
       "category": "Entertainment",
-      "title": "Bhumi Pednekar reveals she had 'a massive crush on Imran Khan' while growing up",
-      "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/bhumi-pednekar-reveals-she-had-a-massive-crush-on-imran-khan-while-growing-up-says-i-think-the-universe-chose-this-film-for-me-ahead-of-adhure-hum-adhure-tum-release/articleshow/136766323.cms",
-      "published": "2026-12-15T22:29:18+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136766432,imgsize-590759.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136766323.cms\" />Bhumi Pednekar said she admired Imran Khan growing up and dreamed of sharing the screen with him. At a promotional event, she recalled her sister sending an Imran magazine cover and voicing that hope.",
+      "title": "'Aamir Khan lectured me on commodity, superstars are self-consumed'",
+      "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/aamir-khan-lectured-me-on-commodity-prices-for-30minutes-recalls-global-investor-and-author-ruchir-sharma-superstars-are-self-consumed-they-never-ask-about-you/articleshow/136788103.cms",
+      "published": "2026-12-16T16:40:52+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136788277,imgsize-166185.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136788103.cms\" />At a New York TIME magazine gathering in 2013, Aamir Khan reportedly spent close to half an hour discussing commodity prices with author Ruchir Sharma. Sharma recalled the conversation as an example of celebrities focusing on their own interests instead of asking others questions.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
       "time_sec": 15.11
     },
     {
       "category": "Entertainment",
-      "title": "Sunita Ahuja's FIRST LOOK from 'Hero Ki Horrorine' out; producer says, 'Maa bete ka debut extra special hai'",
-      "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/sunita-ahujas-quirky-first-look-from-hero-ki-horrorine-unveiled-producer-ektaa-kapoor-says-yeh-maa-bete-ka-debut-thoda-extra-special-hai/articleshow/136764982.cms",
-      "published": "2026-12-15T21:35:55+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136765093,imgsize-674153.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136764982.cms\" />Ektaa Kapoor unveiled the first look of Hero Ki Horrorine, marking Sunita Ahuja\u2019s big-screen acting debut. She will share the screen with son Yashvardhan, who is launching his Bollywood leading-man career.",
+      "title": "Allu Arjun to host special screening of \u2018Avengers Doomsday\u2019 in Hyderabad",
+      "url": "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/allu-arjun-to-host-special-screening-of-avengers-doomsday-in-hyderabad-becomes-first-celebrity-outside-mcu-to-collaborate-with-marvel/articleshow/136788079.cms",
+      "published": "2026-12-16T16:40:43+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136788265,imgsize-78147.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136788079.cms\" />Allu Arjun will host a Hyderabad screening of Marvel\u2019s Avengers Doomsday on December 16, alongside family. The event marks Marvel\u2019s first celebrity partnership outside its cinematic universe.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.11
+      "time_sec": 15.09
+    },
+    {
+      "category": "Entertainment",
+      "title": "\u2018Mahakali\u2019 release postponed from January 2027 to Summer 2027",
+      "url": "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/mahakali-release-prasanth-varmas-film-starring-bhoomi-shetty-and-akshaye-khanna-pushed-to-summer-2027/articleshow/136787181.cms",
+      "published": "2026-12-16T16:16:06+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136787295,imgsize-77868.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136787181.cms\" />Mahakali's release has moved from January 8, 2027, to Summer 2027, with no new date confirmed. Puja Kolluru directs the PVCU's second instalment, introducing the franchise's first female superhero.",
+      "model": "facebook/bart-large-cnn (HuggingFace API)",
+      "time_sec": 15.07
     }
   ]
 }
