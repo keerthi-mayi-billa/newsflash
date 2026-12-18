@@ -1,87 +1,87 @@
 {
-  "generated_at": "2026-12-17T06:25:21",
+  "generated_at": "2026-12-18T05:48:25",
   "model": "facebook/bart-large-cnn (HuggingFace API)",
   "total": 28,
   "articles": [
     {
       "category": "Top Stories",
-      "title": "Explained: Why India-EU FTA is being called the \u2018mother of all trade deals\u2019",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/explained-why-india-eu-fta-is-being-called-the-mother-of-all-trade-deals/articleshow/136807259.cms",
-      "published": "Thu, 17 Dec 2026 09:57:53 +0530",
-      "image_url": "https://static.toiimg.com/photo/msid-136808724,imgsize-554482.cms",
-      "summary": "Determine the monthly installment amount for a loan Estimate the returns on investments made through SIPs Find out maturity amount and interest earned on PPF Check maturity amount and interest earned on an FD Estimate the pension amount and corpus accumulated under NPS A Mutual Fund Calculator helps estimate the future value of investments.",
-      "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.01
-    },
-    {
-      "category": "Top Stories",
-      "title": "TN CM Vijay distributes 123 SUVs to MLAs; DMK, Left parties opt out",
-      "url": "https://timesofindia.indiatimes.com/city/chennai/cm-vijay-distributes-123-mahindra-scorpios-to-tamil-nadu-mlas-dmk-and-left-parties-opt-out/articleshow/136809657.cms",
-      "published": "Thu, 17 Dec 2026 10:30:52 +0530",
-      "image_url": "https://static.toiimg.com/photo/msid-136809874,imgsize-1248334.cms",
-      "summary": "Tamil Nadu Chief Minister C Joseph Vijay handed Mahindra Scorpio SUVs to legislators under the state scheme Thursday. About 123 lawmakers were eligible, although the DMK and several other parties rejected the vehicles.",
-      "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.01
-    },
-    {
-      "category": "Top Stories",
-      "title": "'He did not show he was sad': Ishan Kishan on Mohd Siraj's absence from playing XI",
-      "url": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/he-did-not-show-he-was-sad-ishan-kishan-reveals-what-impressed-him-about-siraj-during-his-absence-from-playing-xi/articleshow/136810703.cms",
-      "published": "Thu, 17 Dec 2026 11:23:41 +0530",
-      "image_url": "https://static.toiimg.com/photo/msid-136810847,imgsize-601773.cms",
-      "summary": "Mohammed Siraj made an impact on his return to India\u2019s ODI team, taking three wickets against Sri Lanka on Wednesday. Ishan Kishan praised his persistence, saying Siraj continued training and backing teammates while out of the side.",
-      "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.02
-    },
-    {
-      "category": "Top Stories",
-      "title": "BJP-led alliance in UP under strain? Nishad Party stages protest over quota demand",
-      "url": "https://timesofindia.indiatimes.com/india/bjp-led-alliance-in-up-under-strain-nishad-party-stages-protest-over-quota-demand/articleshow/136810467.cms",
-      "published": "Thu, 17 Dec 2026 11:07:16 +0530",
-      "image_url": "https://static.toiimg.com/photo/msid-136810545,imgsize-114842.cms",
+      "title": "Bengal mine tragedy: PM holds meet as toll hits 42; unlisted miners deepen crisis",
+      "url": "https://timesofindia.indiatimes.com/india/bengal-mine-disaster-unlisted-miners-secondary-blast-fears-delays-in-dna-testing-top-developments/articleshow/136837775.cms",
+      "published": "Fri, 18 Dec 2026 08:15:11 +0530",
+      "image_url": "https://static.toiimg.com/photo/msid-136840262,imgsize-204332.cms",
       "summary": "",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
       "time_sec": 0.0
     },
     {
+      "category": "Top Stories",
+      "title": "\u2018Small surprise\u2019: Bishnoi gang claims firing at singer Guru Randhawa\u2019s Punjab home",
+      "url": "https://timesofindia.indiatimes.com/india/small-surprise-bishnoi-gang-claims-firing-at-singer-guru-randhawas-punjab-home-threatens-next-target/articleshow/136840165.cms",
+      "published": "Fri, 18 Dec 2026 10:44:31 +0530",
+      "image_url": "https://static.toiimg.com/photo/msid-136840284,imgsize-123758.cms",
+      "summary": "",
+      "model": "facebook/bart-large-cnn (HuggingFace API)",
+      "time_sec": 0.0
+    },
+    {
+      "category": "Top Stories",
+      "title": "Onion ring: 100kg cocaine found hidden in fake vegetables in Spain",
+      "url": "https://timesofindia.indiatimes.com/world/europe/onion-ring-100kg-cocaine-found-hidden-in-fake-vegetables-in-spain/articleshow/136839998.cms",
+      "published": "Fri, 18 Dec 2026 10:48:29 +0530",
+      "image_url": "https://static.toiimg.com/photo/msid-136840374,imgsize-99654.cms",
+      "summary": "",
+      "model": "facebook/bart-large-cnn (HuggingFace API)",
+      "time_sec": 0.0
+    },
+    {
+      "category": "Top Stories",
+      "title": "'Pheku Super League': Rajasthan Royals' brutal PSL jibe sets social media buzzing",
+      "url": "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/pheku-super-league-rajasthan-royals-brutal-psl-jibe-sets-social-media-buzzing/articleshow/136838963.cms",
+      "published": "Fri, 18 Dec 2026 10:14:25 +0530",
+      "image_url": "https://static.toiimg.com/photo/msid-136839716,imgsize-1218047.cms",
+      "summary": "Rajasthan Royals posted a video with Jofra Archer and Mohammed Shami, prompting speculation about its reference to PSL recruitment. Archer rejected a call labelled Pheku Super League, while Shami displayed a newspaper headline reading Not For Sale.",
+      "model": "facebook/bart-large-cnn (HuggingFace API)",
+      "time_sec": 15.09
+    },
+    {
       "category": "India",
-      "title": "Wyoming woman\u2019s $12,000 rainbow-shaped plot sparks road access battle",
-      "url": "https://timesofindia.indiatimes.com/world/us/wyoming-woman-who-ran-for-governor-bought-a-rainbow-shaped-two-acre-riverfront-property-for-just-12000-with-no-road-access-she-is-now-fighting-for-a-route-through-state-trust-land-and-neighbouring-private-properties/articleshow/136810290.cms",
-      "published": "2026-12-17T11:20:47+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136810775,imgsize-1249855.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136810290.cms\" />",
+      "title": "Onion ring: 100kg cocaine found hidden in fake vegetables in Spain",
+      "url": "https://timesofindia.indiatimes.com/world/europe/onion-ring-100kg-cocaine-found-hidden-in-fake-vegetables-in-spain/articleshow/136839998.cms",
+      "published": "2026-12-18T10:48:29+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136840374,imgsize-99654.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136839998.cms\" />",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
       "time_sec": 0.0
     },
     {
       "category": "India",
-      "title": "Khloe Kardashian's brand ordered to pay $9 million to cancer-stricken ex-employee in firing lawsuit",
-      "url": "https://timesofindia.indiatimes.com/world/us/khloe-kardashians-good-american-faces-9-million-payout-in-wrongful-termination-case-former-employee-alleged-she-was-fired-after-seeking-work-from-home-arrangement-during-cancer-treatment/articleshow/136809268.cms",
-      "published": "2026-12-17T11:10:00+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136809300,imgsize-1306127.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136809268.cms\" />",
+      "title": "Brian May turns 157 acres of farmland into a thriving wildlife haven",
+      "url": "https://timesofindia.indiatimes.com/world/uk/queen-guitarist-brian-may-began-transforming-157-acres-of-farmland-in-2013-more-than-a-decade-later-his-dorset-wildlife-reserve-has-over-100000-trees-and-shrubs-and-provides-a-growing-habitat-for-birds-insects-and-mammals/articleshow/136839021.cms",
+      "published": "2026-12-18T10:14:20+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136839687,imgsize-962938.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136839021.cms\" />",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
       "time_sec": 0.0
     },
     {
       "category": "India",
-      "title": "Tennessee father who lost daughter on Christmas Eve in 1999 turns college football passion into $42,000 fundraiser for sick children",
-      "url": "https://timesofindia.indiatimes.com/world/us/a-tennessee-father-who-lost-his-daughter-on-christmas-eve-in-1999-turned-his-love-of-college-football-into-a-way-to-help-sick-children-he-has-now-raised-42000-for-hospitals-in-iowa-and-tennessee/articleshow/136808212.cms",
-      "published": "2026-12-17T11:07:00+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136808416,imgsize-759489.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136808212.cms\" />",
+      "title": "A Renaissance portrait by Quentin Metsys sells for \u00a311.32 million in London",
+      "url": "https://timesofindia.indiatimes.com/world/uk/a-renaissance-portrait-acquired-by-a-private-new-york-collection-in-1976-has-returned-to-auction-50-years-later-selling-for-11-32-million-in-london-and-setting-a-new-auction-record-for-quentin-metsys/articleshow/136818821.cms",
+      "published": "2026-12-18T10:01:36+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136818941,imgsize-1805515.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136818821.cms\" />Quentin Metsys\u2019s painting An Old Man sold for \u00a311.32 million at Christie\u2019s London Old Masters sale on December 8, 2026. The auction set a world record for Metsys, bringing the work back to market after five decades in a New York collection.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 0.0
+      "time_sec": 15.09
     },
     {
       "category": "India",
-      "title": "Detroit funeral director buys $125,000 mansion, spends 15 years restoring it and lists it for $1.35 million",
-      "url": "https://timesofindia.indiatimes.com/real-estate/news/a-27-year-old-detroit-funeral-director-paid-125000-for-a-historic-mansion-that-needed-extensive-repairs-after-spending-15-years-restoring-it-room-by-room-he-has-put-the-seven-bedroom-property-up-for-1-35-million/articleshow/136799761.cms",
-      "published": "2026-12-17T11:05:00+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136800159,imgsize-129070.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136799761.cms\" />After purchasing Detroit\u2019s Kirn Mansion in 2011, Paddy Lynch spent 15 years restoring its historic interiors and features. The 11,000-square-foot, seven-bedroom home, now listed for $1.35 million, includes a carriage-house apartment.",
+      "title": "Meet Nawneet Ranjan: He left America to film Dharavi, but a meeting with young girls changed his mission",
+      "url": "https://timesofindia.indiatimes.com/life-style/people/meet-nawneet-ranjan-indian-origin-filmmaker-who-left-america-to-make-a-documentary-on-dharavi-but-his-meeting-with-young-girls-inspired-him-to-start-an-initiative-that-has-helped-over-600-students/articleshow/136813456.cms",
+      "published": "2026-12-18T10:01:04+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136814900,imgsize-898673.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136813456.cms\" />",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.01
+      "time_sec": 0.0
     },
     {
       "category": "Technology",
@@ -121,47 +121,47 @@
       "image_url": "https://static.toiimg.com/photo/msid-108562767,imgsize-729272.cms",
       "summary": "The TOI Tech Desk is a dedicated team of journalists committed to delivering the latest and most relevant news from the world of technology to readers of The Times of India. TOI Tech Desk\u00e2\u0080\u0099s news coverage spans a wide spectrum across gadget launches, gadget reviews, trends, in-depth analysis, exclusive reports and breaking stories that impact technology and the digital universe.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.01
+      "time_sec": 15.16
     },
     {
       "category": "Business",
-      "title": "Explained: What makes India-EU FTA special &amp; why is it the \u2018mother of all trade deals\u2019?",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/explained-why-india-eu-fta-is-being-called-the-mother-of-all-trade-deals/articleshow/136807259.cms",
-      "published": "2026-12-17T09:57:53+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136808724,imgsize-554482.cms",
+      "title": "Rupee rebounds to 92.15 against dollar on trade optimism, foreign inflows",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/rupee-rebounds-to-92-15-against-dollar-on-trade-optimism-foreign-inflows/articleshow/136839489.cms",
+      "published": "2026-12-18T10:21:29+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136839644,imgsize-82062.cms",
       "summary": "Determine the monthly installment amount for a loan Estimate the returns on investments made through SIPs Find out maturity amount and interest earned on PPF Check maturity amount and interest earned on an FD Estimate the pension amount and corpus accumulated under NPS A Mutual Fund Calculator helps estimate the future value of investments.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.01
+      "time_sec": 15.12
     },
     {
       "category": "Business",
-      "title": "India-EU trade deal benefits India, what gets cheaper for you - top 10 points",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/india-eu-fta-how-mother-of-all-trade-deals-benefits-india-what-gets-cheaper-for-you-sector-wise-impact-top-10-points/articleshow/136793991.cms",
-      "published": "2026-12-16T21:09:51+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136796272,imgsize-563684.cms",
+      "title": "Wife deposits Rs 15 lakh alimony after demonetisation, gets tax notice; what ITAT ruled",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/in-october-2016-wife-got-rs-15-lakh-cash-alimony-from-husband-but-she-deposited-it-december-after-demonetisation-invalidates-old-rs-500-and-rs-1000-notes-bank-flags-deposit-triggering-income-tax-notice-but-she-cites-fathers-death-for-delay-and-itat-indore-grants-relief/articleshow/136815274.cms",
+      "published": "2026-12-18T09:59:51+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136826819,imgsize-557371.cms",
       "summary": "Determine the monthly installment amount for a loan Estimate the returns on investments made through SIPs Find out maturity amount and interest earned on PPF Check maturity amount and interest earned on an FD Estimate the pension amount and corpus accumulated under NPS A Mutual Fund Calculator helps estimate the future value of investments.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.01
+      "time_sec": 15.1
     },
     {
       "category": "Business",
-      "title": "\u2018Extinction-level event\u2019: US Senate backs Chinese car ban until 2042 over threat to auto industry",
-      "url": "https://timesofindia.indiatimes.com/business/international-business/extinction-level-event-us-senate-backs-chinese-car-ban-until-2042-over-threat-to-auto-industry/articleshow/136807550.cms",
-      "published": "2026-12-17T08:33:50+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136807832,imgsize-138470.cms",
+      "title": "RIL, ONGC Videsh join hands for oil project in Venezuela",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/ril-ongc-videsh-join-hands-for-oil-project-in-venezuela/articleshow/136833460.cms",
+      "published": "2026-12-18T03:15:42+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136833497,imgsize-97080.cms",
       "summary": "Determine the monthly installment amount for a loan Estimate the returns on investments made through SIPs Find out maturity amount and interest earned on PPF Check maturity amount and interest earned on an FD Estimate the pension amount and corpus accumulated under NPS A Mutual Fund Calculator helps estimate the future value of investments.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.01
+      "time_sec": 15.13
     },
     {
       "category": "Business",
-      "title": "Vande Bharat sleeper trains: 7th, 8th rakes rolled out for testing; 5 more by H1 2027",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/vande-bharat-sleeper-trains-set-for-a-bigger-2027-rollout-as-indian-railways-has-rolled-out-the-seventh-and-eighth-rakes-for-testing-five-more-rakes-from-beml-are-expected-to-be-rolled-out-in-the-first-half-of-2027-as-occupancy-on-current-ones-hits-112/articleshow/136781133.cms",
-      "published": "2026-12-17T09:01:00+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136781447,imgsize-687105.cms",
+      "title": "Only 30% exports to face 17% additional US tariff: Comm secretary Rajesh Agrawal",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/only-30-exports-to-face-17-additional-us-tariff-comm-secretary-rajesh-agrawal/articleshow/136833048.cms",
+      "published": "2026-12-18T02:20:05+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136833091,imgsize-53014.cms",
       "summary": "Determine the monthly installment amount for a loan Estimate the returns on investments made through SIPs Find out maturity amount and interest earned on PPF Check maturity amount and interest earned on an FD Estimate the pension amount and corpus accumulated under NPS A Mutual Fund Calculator helps estimate the future value of investments.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.01
+      "time_sec": 15.19
     },
     {
       "category": "Sports",
@@ -171,7 +171,7 @@
       "image_url": "https://static.toiimg.com/photo/msid-55231018,imgsize-115793.cms",
       "summary": "2nd Test: India beat Bangladesh by seven wickets to sweep series 2nd Test, Day 4: India push for victory with T20-style batting 2nd Test, Day 1: B'desh 107/3 vs India on rain-shortened opening day Ashwin shines as India hammer Bangladesh in Chennai Test 1st Test, Day 3: India hold upper hand despite spirited Bangladesh chase 1st Test, Day 2: India in box seat after Bumrah takes four-for vs B'desh 1st Test, Day 1: Ashwin, Jadeja dig India out of trouble vs B'desh France waves farewell to Paralympics with spectacular ceremony Navdeep's gold, Simran's bronze take India's medal tally to 29 Paris Paralympics: India's flag bearers for closing ceremony.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.02
+      "time_sec": 15.18
     },
     {
       "category": "Sports",
@@ -181,7 +181,7 @@
       "image_url": "https://static.toiimg.com/photo/msid-55141314,imgsize-418241.cms",
       "summary": "2nd Test: India beat Bangladesh by seven wickets to sweep series 2nd Test, Day 4: India push for victory with T20-style batting 2nd Test, Day 1: B'desh 107/3 vs India on rain-shortened opening day Ashwin shines as India hammer Bangladesh in Chennai Test 1st Test, Day 3: India hold upper hand despite spirited Bangladesh chase 1st Test, Day 2: India in box seat after Bumrah takes four-for vs B'desh 1st Test, Day 1: Ashwin, Jadeja dig India out of trouble vs B'desh France waves farewell to Paralympics with spectacular ceremony Navdeep's gold, Simran's bronze take India's medal tally to 29 Paris Paralympics: India's flag bearers for closing ceremony.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.01
+      "time_sec": 15.16
     },
     {
       "category": "Sports",
@@ -191,7 +191,7 @@
       "image_url": "https://static.toiimg.com/photo/msid-55137561,imgsize-493316.cms",
       "summary": "2nd Test: India beat Bangladesh by seven wickets to sweep series 2nd Test, Day 4: India push for victory with T20-style batting 2nd Test, Day 1: B'desh 107/3 vs India on rain-shortened opening day Ashwin shines as India hammer Bangladesh in Chennai Test 1st Test, Day 3: India hold upper hand despite spirited Bangladesh chase 1st Test, Day 2: India in box seat after Bumrah takes four-for vs B'desh 1st Test, Day 1: Ashwin, Jadeja dig India out of trouble vs B'desh France waves farewell to Paralympics with spectacular ceremony Navdeep's gold, Simran's bronze take India's medal tally to 29 Paris Paralympics: India's flag bearers for closing ceremony.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.01
+      "time_sec": 15.11
     },
     {
       "category": "Sports",
@@ -201,87 +201,87 @@
       "image_url": "https://static.toiimg.com/photo/msid-55137685,imgsize-46999.cms",
       "summary": "2nd Test: India beat Bangladesh by seven wickets to sweep series 2nd Test, Day 4: India push for victory with T20-style batting 2nd Test, Day 1: B'desh 107/3 vs India on rain-shortened opening day Ashwin shines as India hammer Bangladesh in Chennai Test 1st Test, Day 3: India hold upper hand despite spirited Bangladesh chase 1st Test, Day 2: India in box seat after Bumrah takes four-for vs B'desh 1st Test, Day 1: Ashwin, Jadeja dig India out of trouble vs B'desh France waves farewell to Paralympics with spectacular ceremony Navdeep's gold, Simran's bronze take India's medal tally to 29 Paris Paralympics: India's flag bearers for closing ceremony.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.01
+      "time_sec": 15.09
     },
     {
       "category": "Education",
-      "title": "Supreme Court rules general TET not mandatory for special educator recruitment, says RCI qualifications sufficient",
-      "url": "https://timesofindia.indiatimes.com/education/news/supreme-court-rules-general-tet-not-mandatory-for-special-educator-recruitment-says-rci-qualifications-sufficient/articleshow/136809751.cms",
-      "published": "2026-12-17T11:24:53+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136809751,imgsize-143960.cms",
-      "summary": "<a href=\"https://timesofindia.indiatimes.com/education/news/supreme-court-rules-general-tet-not-mandatory-for-special-educator-recruitment-says-rci-qualifications-sufficient/articleshow/136809751.cms\"><img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136809751.cms\" /></a>The Supreme Court has clarified that general TET qualification cannot be imposed as an additional eligibility condition for recruiting special educators who fulfil the Rehabilitation Council of India's prescribed standards. The ruling applies across states and Union Territories and directs Madhya Pradesh to continue its pending recruitment process in accordance with the applicable RCI qualification and registration requirements..",
+      "title": "IIT Bombay, Rosatom announce winners of Atomic Hack India 2026; Team Nucleus gets Moscow visit and internship opportunity",
+      "url": "https://timesofindia.indiatimes.com/education/news/iit-bombay-rosatom-announce-winners-of-atomic-hack-india-2026-team-nucleus-gets-moscow-visit-and-internship-opportunity/articleshow/136839944.cms",
+      "published": "2026-12-18T10:33:56+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136839944,imgsize-70788.cms",
+      "summary": "<a href=\"https://timesofindia.indiatimes.com/education/news/iit-bombay-rosatom-announce-winners-of-atomic-hack-india-2026-team-nucleus-gets-moscow-visit-and-internship-opportunity/articleshow/136839944.cms\"><img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136839944.cms\" /></a>IIT Bombay and Russian state-owned corporation Rosatom have announced the winners of Atomic Hack India 2026, a national engineering hackathon held in Mumbai. Team Nucleus secured the top position, earning an invitation to Moscow and an internship opportunity.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.01
+      "time_sec": 15.21
     },
     {
       "category": "Education",
-      "title": "Meet E C George Sudarshan: The Kerala physicist whose work shaped modern physics, earned Richard Feynman's acknowledgement and contributed to Nobel-winning discoveries, but never won the prize himself",
-      "url": "https://timesofindia.indiatimes.com/education/news/meet-e-c-george-sudarshan-the-kerala-physicist-whose-work-shaped-modern-physics-earned-richard-feynmans-acknowledgement-and-contributed-to-nobel-winning-discoveries-but-never-won-the-prize-himself/articleshow/136809090.cms",
-      "published": "2026-12-17T09:54:16+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136809282,imgsize-182157.cms",
-      "summary": "<a href=\"https://timesofindia.indiatimes.com/education/news/meet-e-c-george-sudarshan-the-kerala-physicist-whose-work-shaped-modern-physics-earned-richard-feynmans-acknowledgement-and-contributed-to-nobel-winning-discoveries-but-never-won-the-prize-himself/articleshow/136809090.cms\"><img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136809090.cms\" /></a>Indian physicist E C George Sudarshan made groundbreaking contributions to particle physics and quantum optics but never received the Nobel Prize. His work on the V-A theory of weak interactions and the mathematical formulation of quantum optics became central to discoveries recognised by Nobel awards in 1979 and 2005.",
+      "title": "NTA warns UGC NET candidates against fake question paper scam; seller demanded Rs 10,000 through UPI",
+      "url": "https://timesofindia.indiatimes.com/education/news/nta-warns-ugc-net-candidates-against-fake-question-paper-scam-seller-demanded-rs-10000-through-upi/articleshow/136839636.cms",
+      "published": "2026-12-18T10:17:11+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136839746,imgsize-54292.cms",
+      "summary": "<a href=\"https://timesofindia.indiatimes.com/education/news/nta-warns-ugc-net-candidates-against-fake-question-paper-scam-seller-demanded-rs-10000-through-upi/articleshow/136839636.cms\"><img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136839636.cms\" /></a>The National Testing Agency (NTA) has cautioned UGC NET aspirants against a fraudulent Telegram offer claiming to sell the English examination question paper for Rs 10,000. Following a complaint to Delhi Police's IFSO unit, the agency confirmed that the paper was fabricated and no question paper had been compromised.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.01
+      "time_sec": 15.11
     },
     {
       "category": "Education",
-      "title": "One book that interests you or Rs 1 lakh in reward? Study reveals how interest and money influence learning and memory",
-      "url": "https://timesofindia.indiatimes.com/education/news/one-book-that-interests-you-or-rs-1-lakh-in-reward-study-reveals-how-interest-and-money-influence-learning-and-memory/articleshow/136808804.cms",
-      "published": "2026-12-17T09:43:51+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136809132,imgsize-1206291.cms",
-      "summary": "<a href=\"https://timesofindia.indiatimes.com/education/news/one-book-that-interests-you-or-rs-1-lakh-in-reward-study-reveals-how-interest-and-money-influence-learning-and-memory/articleshow/136808804.cms\"><img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136808804.cms\" /></a>A new study by Sorbonne University researchers explores how intrinsic and extrinsic motivation influence learning and memory. Published in Communications Psychology, the research finds that personal interest can improve memory performance while requiring less mental effort than external rewards.",
+      "title": "Karnataka PG AYUSH Counselling 2026: KEA releases Round 3 provisional seat allotment result; check admission schedule and steps to download",
+      "url": "https://timesofindia.indiatimes.com/education/news/karnataka-pg-ayush-counselling-2026-kea-releases-round-3-provisional-seat-allotment-result-check-admission-schedule-and-steps-to-download/articleshow/136838957.cms",
+      "published": "2026-12-18T09:35:11+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136839027,imgsize-1920570.cms",
+      "summary": "<a href=\"https://timesofindia.indiatimes.com/education/news/karnataka-pg-ayush-counselling-2026-kea-releases-round-3-provisional-seat-allotment-result-check-admission-schedule-and-steps-to-download/articleshow/136838957.cms\"><img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136838957.cms\" /></a>The Karnataka Examination Authority (KEA) has published the provisional seat allotment result for Round 3 of PG AYUSH Counselling 2026. Candidates can access the allotment PDF through the official website.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.01
+      "time_sec": 15.12
     },
     {
       "category": "Education",
-      "title": "US senators introduce new bill to protect OPT permanently and grant dual intent to F-1 students, offering Indian graduates greater immigration flexibility in America",
-      "url": "https://timesofindia.indiatimes.com/education/news/us-senators-introduce-new-bill-to-protect-opt-permanently-and-grant-dual-intent-to-f-1-students-offering-indian-graduates-greater-immigration-flexibility-in-america/articleshow/136808972.cms",
-      "published": "2026-12-17T09:33:54+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136808955,imgsize-251006.cms",
-      "summary": "<a href=\"https://timesofindia.indiatimes.com/education/news/us-senators-introduce-new-bill-to-protect-opt-permanently-and-grant-dual-intent-to-f-1-students-offering-indian-graduates-greater-immigration-flexibility-in-america/articleshow/136808972.cms\"><img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136808972.cms\" /></a>US senators Andy Kim and John Hickenlooper have introduced the Keep Innovators in America Act, proposing to protect Optional Practical Training (OPT) by incorporating it into federal immigration law. The legislation also seeks to grant dual intent to F-1 international students, allowing them to pursue permanent residency without automatically jeopardising their student status.",
+      "title": "UK rejoins Erasmus+ in 2027: What the \u00a3570-million deal means for Indian students, European exchanges, university partnerships and new immigration rules",
+      "url": "https://timesofindia.indiatimes.com/education/news/uk-rejoins-erasmus-in-2027-what-the-570-million-deal-means-for-indian-students-european-exchanges-university-partnerships-and-new-immigration-rules/articleshow/136838869.cms",
+      "published": "2026-12-18T09:23:45+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136838860,imgsize-251006.cms",
+      "summary": "<a href=\"https://timesofindia.indiatimes.com/education/news/uk-rejoins-erasmus-in-2027-what-the-570-million-deal-means-for-indian-students-european-exchanges-university-partnerships-and-new-immigration-rules/articleshow/136838869.cms\"><img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136838869.cms\" /></a>The UK will rejoin the EU's Erasmus+ programme in 2027 under a \u00a3570-million agreement, restoring opportunities for international student exchanges, training and institutional partnerships. The deal could benefit Indian students at participating British universities, subject to programme eligibility and immigration requirements.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.02
+      "time_sec": 15.09
     },
     {
       "category": "Entertainment",
-      "title": "'Avengers: Doomsday' Movie Review and Release Live Updates",
-      "url": "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/avengers-doomsday-movie-review-release-live-update-robert-downey-jr-chris-evans-pedro-pascal-avengers-doomsday-review-and-box-office-collection/liveblog/136806465.cms",
-      "published": "2026-12-17T06:57:04+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136806465,imgsize-47310.cms",
-      "summary": "An X user wrote, \"Positive: \u2022 First minutes it was just fan service and I wished there would be more characters revealed. \u2022 RDJ just delivered a performance that will be long remembered \u2022 Movie delivered what it was intending to do.",
+      "title": "Justin Timberlake opens up about how he was sexually assaulted at his Baptist church daycare",
+      "url": "https://timesofindia.indiatimes.com/entertainment/english/music/news/justin-timberlake-reveals-that-he-was-sexually-assaulted-as-child-i-remember-this-feeling-of-heartbreak/articleshow/136840564.cms",
+      "published": "2026-12-18T11:00:37+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136840625,imgsize-208526.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136840564.cms\" />Justin Timberlake said he was sexually assaulted at age three at a Baptist church daycare, describing how the experience affected his family. His mother recalled how they discovered where it happened.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.01
+      "time_sec": 15.17
     },
     {
       "category": "Entertainment",
-      "title": "Hilary Duff cancels upcoming Nashville performance after feeling \u2018under the weather'",
-      "url": "https://timesofindia.indiatimes.com/entertainment/english/music/news/hilary-duff-cancels-her-performance-for-the-annual-nashville-jingle-ball-event-due-to-health-issues-im-heartbroken-to-miss-it/articleshow/136810606.cms",
-      "published": "2026-12-17T11:14:22+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136810660,imgsize-55850.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136810606.cms\" />Hilary Duff has cancelled her appearance at Nashville\u2019s Jingle Ball after feeling unwell, following her doctor\u2019s advice to rest. In an Instagram message, she apologised to fans and said she was heartbroken to miss the show.",
+      "title": "Celine Dion shares new photos with her 3 sons",
+      "url": "https://timesofindia.indiatimes.com/entertainment/english/music/news/celine-dion-shares-rare-photos-with-her-3-sons-as-she-gears-up-to-welcome-a-new-chapter-says-our-love-continues-to-grow/articleshow/136840478.cms",
+      "published": "2026-12-18T10:55:18+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136840517,imgsize-75850.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136840478.cms\" />As the holidays neared, Celine Dion offered a family glimpse, sharing photos with sons Ren\u00e9-Charles, Nelson, and Eddy. Her eldest, 25-year-old Ren\u00e9-Charles, is building a music career and has released tracks under the name Big Tip.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.01
+      "time_sec": 15.12
     },
     {
       "category": "Entertainment",
-      "title": "Actor Chris Noth denies allegations after being accused of having an affair with a college student",
-      "url": "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/sex-and-the-city-alum-chris-noth-accused-of-cheating-on-wife-with-20-year-old-college-student-the-actor-denies-all-allegations/articleshow/136810543.cms",
-      "published": "2026-12-17T11:09:47+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136810595,imgsize-40626.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136810543.cms\" />Reeves\u2019s account concerns an alleged 2012 encounter with actor Chris Noth, whom she said she met while visiting a New York restaurant with friends during her internship. At 20, she said she was unaware he was married and that he asked her to keep the affair private.",
+      "title": "South Indian stars with no lead release in 2026: Mahesh Babu, Kamal Haasan and others",
+      "url": "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/south-indian-stars-who-had-no-releases-in-2026-allu-arjun-mahesh-babu-kamal-haasan-rishab-shetty-and-others-who-kept-fans-waiting/articleshow/136839174.cms",
+      "published": "2026-12-18T09:55:06+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136839350,imgsize-120955.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136839174.cms\" />Several South Indian stars had no 2026 releases, even as regional industries delivered films. Allu Arjun prepares Raaka with Atlee; Mahesh Babu films Rajamouli\u2019s Varanasi for 2027, and Jr NTR\u2019s Dragon is due in June 2027.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.01
+      "time_sec": 15.12
     },
     {
       "category": "Entertainment",
-      "title": "Jimmy Kimmel renews 'Jimmy Kimmel Live!' contract",
-      "url": "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/jimmy-kimmel-renews-jimmy-kimmel-live-contract-through-may-2028-amid-white-house-pressure-and-donald-trump-firing-demands/articleshow/136810323.cms",
-      "published": "2026-12-17T10:56:20+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136810357,imgsize-137256.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136810323.cms\" />Jimmy Kimmel has signed a deal with ABC for one year, keeping him as host through May 2028. The extension followed retirement speculation and questions about ABC's future in television as Kimmel's contract approached its 2027 expiry.",
+      "title": "Gautam Ghattamaneni gives \u2018Avengers: Doomsday\u2019 2.5 stars, calls it \u2018mid\u2019",
+      "url": "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/mahesh-babus-son-gautam-ghattamaneni-slams-avengers-doomsday-as-a-predictable-nothing-burger-says-he-cant-believe-he-woke-up-at-6-am-for-it/articleshow/136838955.cms",
+      "published": "2026-12-18T09:35:17+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136838995,imgsize-151965.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136838955.cms\" />Gautam Ghattamaneni rated Avengers: Doomsday two-and-a-half stars and criticised its effort to recreate the Infinity Saga. He said its opening half showed promise, while the later story repeated earlier MCU patterns and lacked significance.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.01
+      "time_sec": 15.16
     }
   ]
 }
