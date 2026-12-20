@@ -1,87 +1,87 @@
 {
-  "generated_at": "2026-12-19T05:38:37",
+  "generated_at": "2026-12-20T05:33:48",
   "model": "facebook/bart-large-cnn (HuggingFace API)",
   "total": 28,
   "articles": [
     {
       "category": "Top Stories",
-      "title": "Alice Huang in Shanghai, rebuilding business empire; barred from leaving China: Report",
-      "url": "https://timesofindia.indiatimes.com/world/us/alice-huang-resurfaces-in-shanghai-trying-to-rebuild-business-empire-barred-from-leaving-china-report/articleshow/136866982.cms",
-      "published": "Sat, 19 Dec 2026 07:39:34 +0530",
-      "image_url": "https://static.toiimg.com/photo/msid-136867005,imgsize-200056.cms",
-      "summary": "",
-      "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 0.0
-    },
-    {
-      "category": "Top Stories",
-      "title": "\u2018He had PM ambitions\u2019: Congress on why Sharad Pawar 'quit' the party in 1999",
-      "url": "https://timesofindia.indiatimes.com/india/he-had-pm-ambitions-congress-on-why-sharad-pawar-quit-the-party-in-1999/articleshow/136869060.cms",
-      "published": "Sat, 19 Dec 2026 10:50:53 +0530",
-      "image_url": "https://static.toiimg.com/photo/msid-136869450,imgsize-562618.cms",
-      "summary": "Maharashtra Congress president Harshwardhan Sapkal claimed Sharad Pawar left Congress in 1999 to pursue the prime minister\u2019s post, amid tensions over NCP(SP) backing for the Centre\u2019s delimitation Bills. Citing accounts in books by Sonia Gandhi and Pawar's biography, Sapkal described the split as ambition-driven and claimed Pawar became a Congress ally for benefits, including government positions..",
+      "title": "Maharashtra govt rules out probe into 1,200-acre allotment to Sule's son-in-law's firm",
+      "url": "https://timesofindia.indiatimes.com/city/pune/no-inquiry-into-allotment-of-2700-acres-to-private-firms-at-haregaon-says-maharashtra-revenue-minister-in-written-reply/articleshow/136862305.cms",
+      "published": "Sat, 19 Dec 2026 05:52:00 +0530",
+      "image_url": "https://static.toiimg.com/photo/msid-136888647,imgsize-103366.cms",
+      "summary": "Maharashtra ruled out an inquiry into leases covering 2,700 acres at Haregaon Mala for companies. Cabinet and chief minister approved land allotments in 2026 for defence and renewable energy projects.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
       "time_sec": 15.14
     },
     {
       "category": "Top Stories",
-      "title": "Rohit Sharma on the brink of history: Record no Indian has ever achieved",
-      "url": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/history-beckons-rohit-sharma-eyes-record-no-indian-has-ever-achieved/articleshow/136869153.cms",
-      "published": "Sat, 19 Dec 2026 10:55:27 +0530",
-      "image_url": "https://static.toiimg.com/photo/msid-136869534,imgsize-38623.cms",
-      "summary": "After scoring centuries in the first two matches against Sri Lanka, Rohit Sharma is now looking to become the first Indian and only the third cricketer overall to score hundreds in all three matches of a bilateral ODI series..",
+      "title": "At least 9 dead after fire breaks out at furniture warehouse in Surat's Ichhapore",
+      "url": "https://timesofindia.indiatimes.com/city/surat/at-least-9-dead-after-fire-breaks-out-at-furniture-warehouse-in-surats-ichhapore/articleshow/136889570.cms",
+      "published": "Sun, 20 Dec 2026 10:22:27 +0530",
+      "image_url": "https://static.toiimg.com/photo/msid-136889669,imgsize-118545.cms",
+      "summary": "Nine people died after a fire broke out at Vovla Furniture's warehouse in Surat district on Sunday. The godown stood in RJD Textile Park, in Ichhapore, on the outskirts of Surat city.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.17
+      "time_sec": 15.13
     },
     {
       "category": "Top Stories",
-      "title": "Gurgaon man slams 9-year-old girl's head on road during walk with mother; she dies",
-      "url": "https://timesofindia.indiatimes.com/city/gurgaon/stranger-smashes-9-year-old-girls-head-on-road-in-gurgaon-kills-her-accused-suffering-from-mental-health-issues-say-police/articleshow/136861283.cms",
-      "published": "Sat, 19 Dec 2026 04:28:00 +0530",
-      "image_url": "https://static.toiimg.com/photo/msid-136868965,imgsize-122440.cms",
-      "summary": "Nine-year-old Manya died Friday after a man allegedly slammed her onto pavement during a walk. The suspect slapped and punched Manya\u2019s mother when she intervened, then fled as residents approached.",
+      "title": "7 killed as Hasina's Awami League supporters clash with security forces in Bangladesh",
+      "url": "https://timesofindia.indiatimes.com/world/south-asia/7-die-in-clashes-between-awami-supporters-security-personnel/articleshow/136884976.cms",
+      "published": "Sun, 20 Dec 2026 02:09:39 +0530",
+      "image_url": "https://static.toiimg.com/photo/msid-136885029,imgsize-92228.cms",
+      "summary": "Police and Awami League activists clashed in Gopalganj and Madaripur on Saturday, leaving seven people dead. Reports put injuries at about 60 amid violence linked to the banned party\u2019s lockdown programme.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.19
+      "time_sec": 15.15
     },
     {
-      "category": "India",
-      "title": "AI to direct planes, humans to step in during emergencies? FAA's big automation push",
-      "url": "https://timesofindia.indiatimes.com/world/us/ai-to-direct-planes-humans-to-step-in-during-emergencies-faas-big-automation-push/articleshow/136868666.cms",
-      "published": "2026-12-19T10:09:06+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136868820,imgsize-118374.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136868666.cms\" />",
+      "category": "Top Stories",
+      "title": "Science needs the freedom to fail",
+      "url": "https://timesofindia.indiatimes.com/science/science-needs-the-freedom-to-fail/articleshow/136888384.cms",
+      "published": "Sun, 20 Dec 2026 08:08:45 +0530",
+      "image_url": "https://static.toiimg.com/photo/msid-136888459,imgsize-322122.cms",
+      "summary": "",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
       "time_sec": 0.0
     },
     {
       "category": "India",
-      "title": "Australian council ordered to pay A$2.36 million to manager after fake racist email ruined her career; appeals court upholds damages",
-      "url": "https://timesofindia.indiatimes.com/world/australia/an-australian-council-manager-became-unable-to-work-after-a-fabricated-email-portraying-her-as-racist-was-tabled-in-parliament-in-2017-appeals-judges-have-now-upheld-her-a2-36-million-damages-award/articleshow/136838252.cms",
-      "published": "2026-12-19T10:01:00+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136838376,imgsize-821327.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136838252.cms\" />",
+      "title": "Baby gorilla Jameela finds a mother in Ohio as Freddy carries her on her back",
+      "url": "https://timesofindia.indiatimes.com/world/us/a-baby-gorilla-named-jameela-was-left-orphaned-after-a-complicated-birth-at-a-texas-zoo-so-she-was-moved-to-ohio-another-female-gorilla-named-freddy-accepted-her-and-began-carrying-her-on-back/articleshow/136832364.cms",
+      "published": "2026-12-20T00:00:00+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136832505,imgsize-72688.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136832364.cms\" />",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
       "time_sec": 0.0
     },
     {
       "category": "India",
-      "title": "\u2018Need transparency\u2019: Republican-led Oklahoma sues Trump administration over Epstein files",
-      "url": "https://timesofindia.indiatimes.com/world/us/need-transparency-republican-led-oklahoma-first-to-sue-trump-administration-over-epstein-files/articleshow/136867541.cms",
-      "published": "2026-12-19T08:36:23+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136867628,imgsize-97610.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136867541.cms\" />",
+      "title": "Spokane approves record $5M settlement over 2024 fatal police shooting of Joshua Musselman",
+      "url": "https://timesofindia.indiatimes.com/world/us/a-washington-family-sued-spokane-over-the-fatal-police-shooting-of-joshua-musselman-in-2024-alleging-failures-in-the-response-to-his-mental-health-needs-the-city-has-now-approved-a-record-5-million-settlement/articleshow/136871594.cms",
+      "published": "2026-12-20T10:01:00+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136871653,imgsize-207500.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136871594.cms\" />",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
       "time_sec": 0.0
     },
     {
       "category": "India",
-      "title": "All flights grounded at Los Angeles airport after radar glitch",
-      "url": "https://timesofindia.indiatimes.com/world/us/all-flights-grounded-at-los-angeles-airport-after-radar-glitch/articleshow/136867341.cms",
-      "published": "2026-12-19T08:16:59+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136867417,imgsize-108760.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136867341.cms\" />",
+      "title": "JD Vance booed at Turning Point USA event, calls hecklers 'ankle-biters', 'cowards'",
+      "url": "https://timesofindia.indiatimes.com/world/us/i-understand-the-frustration-jd-vance-booed-at-turning-point-usa-event/articleshow/136888788.cms",
+      "published": "2026-12-20T09:25:01+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136889080,imgsize-63364.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136888788.cms\" />Vice President JD Vance was met with boos at Turning Point USA\u2019s convention, where he dismissed hecklers as \u201cankle-biters\u201d and \u201ccowards.\u201d After inviting one attendee to speak onstage, he was backed by supporters chanting \u201cUSA.\u201d Vance also grew emotional recalling Charlie Kirk and meeting Kirk\u2019s children, as speculation mounted about a possible 2028 Republican primary against Marco Rubio, while midterm results raised questions about his political standing..",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 0.0
+      "time_sec": 15.11
+    },
+    {
+      "category": "India",
+      "title": "Potato Rescue: Sharing Excess Rescues 17.5 Million Pounds; nine farms supply hunger-relief groups",
+      "url": "https://timesofindia.indiatimes.com/world/us/a-philadelphia-college-student-used-50-leftover-meal-credits-to-feed-people-in-need-rather-than-let-them-expire-eight-years-later-the-nonprofit-he-founded-has-completed-a-rescue-of-17-5-million-pounds-of-potatoes/articleshow/136872706.cms",
+      "published": "2026-12-20T09:01:00+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136872766,imgsize-243392.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136872706.cms\" />Sharing Excess grew from Drexel student Evan Ehlers\u2019s effort to redirect unused meal-swipe food to people in need. Today, the Philadelphia nonprofit rescues surplus from farms, retailers and wholesalers for hunger-relief groups.",
+      "model": "facebook/bart-large-cnn (HuggingFace API)",
+      "time_sec": 15.09
     },
     {
       "category": "Technology",
@@ -121,7 +121,27 @@
       "image_url": "https://static.toiimg.com/photo/msid-108562767,imgsize-729272.cms",
       "summary": "The TOI Tech Desk is a dedicated team of journalists committed to delivering the latest and most relevant news from the world of technology to readers of The Times of India. TOI Tech Desk\u00e2\u0080\u0099s news coverage spans a wide spectrum across gadget launches, gadget reviews, trends, in-depth analysis, exclusive reports and breaking stories that impact technology and the digital universe.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.13
+      "time_sec": 15.11
+    },
+    {
+      "category": "Business",
+      "title": "Mother-in-law, 88, denied her Noida home for 16 years; HC orders son\u2019s wife to vacate",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/88-year-old-mother-in-law-lives-in-eight-rented-homes-over-18-years-despite-owning-a-noida-house-as-her-daughter-in-law-occupies-the-property-delhi-high-court-orders-the-sons-wife-to-vacate-after-her-husband-arranges-suitable-alternative-accommodation-at-his-expense/articleshow/136870030.cms",
+      "published": "2026-12-19T15:58:00+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136870433,imgsize-656827.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136870030.cms\" />The mother and son approached the court seeking to recover possession of the Noida property from his wife. On November 30, 2026, the woman secured relief in the Delhi High Court, which directed her daughter-in-law to vacate the house and ordered the son to arrange alternative accommodation for his wife..",
+      "model": "facebook/bart-large-cnn (HuggingFace API)",
+      "time_sec": 15.12
+    },
+    {
+      "category": "Business",
+      "title": "Smaller US importers may get up to $30 billion in tariff refunds after court ruling",
+      "url": "https://timesofindia.indiatimes.com/business/international-business/smaller-us-importers-may-get-up-to-30-billion-in-tariff-refunds-after-court-ruling/articleshow/136868316.cms",
+      "published": "2026-12-19T11:02:57+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136869626,imgsize-45614.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136868316.cms\" />A Manhattan judge has ordered officials to make tariff refunds more accessible to smaller importers within 60 days, after existing procedures largely favored big businesses. Judge Eaton certified eligible importers as a class, enabling them to seek reimbursements without filing individual lawsuits.",
+      "model": "facebook/bart-large-cnn (HuggingFace API)",
+      "time_sec": 15.07
     },
     {
       "category": "Business",
@@ -129,9 +149,9 @@
       "url": "https://timesofindia.indiatimes.com/business/india-business/infosys-employees-will-have-to-spend-at-least-6-hours-a-day-working-from-office-from-january-1-2027-up-from-the-earlier-3-5-hour-minimum-as-indias-second-largest-it-services-firm-tightens-its-hybrid-work-rules-while-retaining-the-10-day-monthly-office-target-excluding-holidays-and-leave-days/articleshow/136811993.cms",
       "published": "2026-12-19T07:01:00+05:30",
       "image_url": "https://static.toiimg.com/photo/msid-136812394,imgsize-312347.cms",
-      "summary": "Determine the monthly installment amount for a loan Estimate the returns on investments made through SIPs Find out maturity amount and interest earned on PPF Check maturity amount and interest earned on an FD Estimate the pension amount and corpus accumulated under NPS A Mutual Fund Calculator helps estimate the future value of investments.",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136811993.cms\" />The move comes amid a broader shift across the IT industry, where companies are placing greater emphasis on bringing teams together to address client requirements in a business environment being rapidly reshaped by technological change and artificial intelligence. The revised attendance policy will come into force on January 1, 2027, according to the memo..",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.11
+      "time_sec": 15.12
     },
     {
       "category": "Business",
@@ -139,29 +159,9 @@
       "url": "https://timesofindia.indiatimes.com/business/india-business/india-gets-250-billion-fdi-commitment-from-canada-piyush-goyal/articleshow/136862182.cms",
       "published": "2026-12-19T00:38:35+05:30",
       "image_url": "https://static.toiimg.com/photo/msid-136862265,imgsize-39670.cms",
-      "summary": "Determine the monthly installment amount for a loan Estimate the returns on investments made through SIPs Find out maturity amount and interest earned on PPF Check maturity amount and interest earned on an FD Estimate the pension amount and corpus accumulated under NPS A Mutual Fund Calculator helps estimate the future value of investments.",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136862182.cms\" />India secured a Canadian pledge to invest $250 billion over 15 years under a proposed free trade agreement. The pact could cover services, minerals and technology, while protecting sensitive farm and dairy products.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.12
-    },
-    {
-      "category": "Business",
-      "title": "Future rate action to be data driven: MPC",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/future-rate-action-to-be-data-driven-mpc/articleshow/136862184.cms",
-      "published": "2026-12-19T00:38:38+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136862184,imgsize-129358.cms",
-      "summary": "Determine the monthly installment amount for a loan Estimate the returns on investments made through SIPs Find out maturity amount and interest earned on PPF Check maturity amount and interest earned on an FD Estimate the pension amount and corpus accumulated under NPS A Mutual Fund Calculator helps estimate the future value of investments.",
-      "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.16
-    },
-    {
-      "category": "Business",
-      "title": "PSB foreign investment ceiling may rise to 49%",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/psb-foreign-investment-ceiling-may-rise-to-49/articleshow/136862185.cms",
-      "published": "2026-12-19T00:38:44+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136862286,imgsize-192824.cms",
-      "summary": "Determine the monthly installment amount for a loan Estimate the returns on investments made through SIPs Find out maturity amount and interest earned on PPF Check maturity amount and interest earned on an FD Estimate the pension amount and corpus accumulated under NPS A Mutual Fund Calculator helps estimate the future value of investments.",
-      "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.14
+      "time_sec": 15.1
     },
     {
       "category": "Sports",
@@ -169,9 +169,9 @@
       "url": "https://timesofindia.indiatimes.com/sports/new-zealand-in-india-2016/top-stories/india-v-new-zealand-odi-tickets-worth-rs-52-36-lakh-went-unsold-claims-ck-khanna/articleshow/55230517.cms",
       "published": "2016-11-03T21:55:58+05:30",
       "image_url": "https://static.toiimg.com/photo/msid-55231018,imgsize-115793.cms",
-      "summary": "2nd Test: India beat Bangladesh by seven wickets to sweep series 2nd Test, Day 4: India push for victory with T20-style batting 2nd Test, Day 1: B'desh 107/3 vs India on rain-shortened opening day Ashwin shines as India hammer Bangladesh in Chennai Test 1st Test, Day 3: India hold upper hand despite spirited Bangladesh chase 1st Test, Day 2: India in box seat after Bumrah takes four-for vs B'desh 1st Test, Day 1: Ashwin, Jadeja dig India out of trouble vs B'desh France waves farewell to Paralympics with spectacular ceremony Navdeep's gold, Simran's bronze take India's medal tally to 29 Paris Paralympics: India's flag bearers for closing ceremony.",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/55230517.cms\" />\"Tickets worth Rupees 52,36,000 were unsold. Why all the tickets were not sold-out? DDCA started online ticket sale quite late that too without proper advertisement,\" Khanna claimed in a media release..",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.14
+      "time_sec": 15.16
     },
     {
       "category": "Sports",
@@ -179,9 +179,9 @@
       "url": "https://timesofindia.indiatimes.com/sports/new-zealand-in-india-2016/top-stories/icc-odi-rankings-axar-patel-breaks-into-top-10-bowlers-amit-mishra-achieves-career-best-spot/articleshow/55141314.cms",
       "published": "2016-10-30T16:11:42+05:30",
       "image_url": "https://static.toiimg.com/photo/msid-55141314,imgsize-418241.cms",
-      "summary": "2nd Test: India beat Bangladesh by seven wickets to sweep series 2nd Test, Day 4: India push for victory with T20-style batting 2nd Test, Day 1: B'desh 107/3 vs India on rain-shortened opening day Ashwin shines as India hammer Bangladesh in Chennai Test 1st Test, Day 3: India hold upper hand despite spirited Bangladesh chase 1st Test, Day 2: India in box seat after Bumrah takes four-for vs B'desh 1st Test, Day 1: Ashwin, Jadeja dig India out of trouble vs B'desh France waves farewell to Paralympics with spectacular ceremony Navdeep's gold, Simran's bronze take India's medal tally to 29 Paris Paralympics: India's flag bearers for closing ceremony.",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/55141314.cms\" />Axar Patel has become the highest placed India bowler in the latest ICC ODI rankings after breaking into the top-10 bowler's list while legspinner Amit Mishra has vaulted 25 places to enter the top-20..",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.12
+      "time_sec": 15.14
     },
     {
       "category": "Sports",
@@ -189,9 +189,9 @@
       "url": "https://timesofindia.indiatimes.com/sports/new-zealand-in-india-2016/top-stories/india-odi-series-report-card-virat-kohli-amit-mishra-and-then-some/articleshow/55137550.cms",
       "published": "2016-10-30T08:56:59+05:30",
       "image_url": "https://static.toiimg.com/photo/msid-55137561,imgsize-493316.cms",
-      "summary": "2nd Test: India beat Bangladesh by seven wickets to sweep series 2nd Test, Day 4: India push for victory with T20-style batting 2nd Test, Day 1: B'desh 107/3 vs India on rain-shortened opening day Ashwin shines as India hammer Bangladesh in Chennai Test 1st Test, Day 3: India hold upper hand despite spirited Bangladesh chase 1st Test, Day 2: India in box seat after Bumrah takes four-for vs B'desh 1st Test, Day 1: Ashwin, Jadeja dig India out of trouble vs B'desh France waves farewell to Paralympics with spectacular ceremony Navdeep's gold, Simran's bronze take India's medal tally to 29 Paris Paralympics: India's flag bearers for closing ceremony.",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/55137550.cms\" />TOI Sports runs the rule over the performers for India during their 3-2 ODI series win over New Zealand. A report card on the players who featured in India's first ODI series win at home in two years, over NZ across five matches..",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.11
+      "time_sec": 15.1
     },
     {
       "category": "Sports",
@@ -199,89 +199,89 @@
       "url": "https://timesofindia.indiatimes.com/sports/new-zealand-in-india-2016/top-stories/india-v-new-zealand-5th-odi-vizag-wasnt-easy-sitting-out-of-test-matches-says-mishra/articleshow/55137710.cms",
       "published": "2016-10-30T09:28:42+05:30",
       "image_url": "https://static.toiimg.com/photo/msid-55137685,imgsize-46999.cms",
-      "summary": "2nd Test: India beat Bangladesh by seven wickets to sweep series 2nd Test, Day 4: India push for victory with T20-style batting 2nd Test, Day 1: B'desh 107/3 vs India on rain-shortened opening day Ashwin shines as India hammer Bangladesh in Chennai Test 1st Test, Day 3: India hold upper hand despite spirited Bangladesh chase 1st Test, Day 2: India in box seat after Bumrah takes four-for vs B'desh 1st Test, Day 1: Ashwin, Jadeja dig India out of trouble vs B'desh France waves farewell to Paralympics with spectacular ceremony Navdeep's gold, Simran's bronze take India's medal tally to 29 Paris Paralympics: India's flag bearers for closing ceremony.",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/55137710.cms\" />Mishra didn't mince words when asked about the frustration of having to sit out, but added that coach Anil Kumble's tips had helped him tide over the low phase..",
+      "model": "facebook/bart-large-cnn (HuggingFace API)",
+      "time_sec": 15.09
+    },
+    {
+      "category": "Education",
+      "title": "IBPS Clerk Mains admit card 2026 released at ibps.in: Check direct download link, exam date and key details here",
+      "url": "https://timesofindia.indiatimes.com/education/news/ibps-clerk-mains-admit-card-2026-released-at-ibps-in-check-direct-download-link-exam-date-and-key-details-here/articleshow/136889018.cms",
+      "published": "2026-12-20T09:23:34+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136889106,imgsize-79334.cms",
+      "summary": "<a href=\"https://timesofindia.indiatimes.com/education/news/ibps-clerk-mains-admit-card-2026-released-at-ibps-in-check-direct-download-link-exam-date-and-key-details-here/articleshow/136889018.cms\"><img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136889018.cms\" /></a>The Institute of Banking Personnel Selection (IBPS) has released the IBPS Clerk Mains Admit Card 2026 on December 19 at its official website, ibps.in. Candidates who cleared the preliminary examination can download their Phase II call letters using their login credentials.",
+      "model": "facebook/bart-large-cnn (HuggingFace API)",
+      "time_sec": 15.07
+    },
+    {
+      "category": "Education",
+      "title": "UPESSC UP PGT answer key 2026 out at upessc.up.gov.in: Direct link to download answer keys here",
+      "url": "https://timesofindia.indiatimes.com/education/news/upessc-up-pgt-answer-key-2026-out-at-upessc-up-gov-in-direct-link-to-download-answer-keys-here/articleshow/136888781.cms",
+      "published": "2026-12-20T08:56:58+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136888862,imgsize-40030.cms",
+      "summary": "<a href=\"https://timesofindia.indiatimes.com/education/news/upessc-up-pgt-answer-key-2026-out-at-upessc-up-gov-in-direct-link-to-download-answer-keys-here/articleshow/136888781.cms\"><img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136888781.cms\" /></a>The Uttar Pradesh Education Services Selection Commission (UPESSC) has published the provisional UP PGT Answer Key 2026 for the Lecturer recruitment examination conducted on December 15 and 16. Candidates can access the Master Set answer key using their login credentials.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
       "time_sec": 15.16
     },
     {
       "category": "Education",
-      "title": "India joins EU's \u20ac93.5-billion Horizon Europe programme from January 1: What it means for Indian universities, PhD scholars and startups",
-      "url": "https://timesofindia.indiatimes.com/education/news/india-joins-eus-93-5-billion-horizon-europe-programme-from-january-1-what-it-means-for-indian-universities-phd-scholars-and-startups/articleshow/136869414.cms",
-      "published": "2026-12-19T10:45:05+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136868971,imgsize-251006.cms",
-      "summary": "<a href=\"https://timesofindia.indiatimes.com/education/news/india-joins-eus-93-5-billion-horizon-europe-programme-from-january-1-what-it-means-for-indian-universities-phd-scholars-and-startups/articleshow/136869414.cms\"><img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136869414.cms\" /></a>India will join the EU's \u20ac93.5-billion Horizon Europe research programme from January 1, 2027, subject to completion of formal procedures. The association will give eligible Indian universities, research institutions, startups and businesses access to funding under Pillar II, covering areas such as AI, healthcare, climate and clean energy.",
+      "title": "Common Law Admission Test officials: We did not run any test for AI, followed due processes in making question paper",
+      "url": "https://timesofindia.indiatimes.com/education/news/common-law-admission-test-officials-we-did-not-run-any-test-for-ai-followed-due-processes-in-making-question-paper/articleshow/136888882.cms",
+      "published": "2026-12-20T00:40:00+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136880629,imgsize-425897.cms",
+      "summary": "<a href=\"https://timesofindia.indiatimes.com/education/news/common-law-admission-test-officials-we-did-not-run-any-test-for-ai-followed-due-processes-in-making-question-paper/articleshow/136888882.cms\"><img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136888882.cms\" /></a>Amid growing student concerns over the CLAT 2027 question paper, answer key discrepancies and rank inflation, Consortium officials have defended the examination process. CLAT convener Prof Nandimath Omprakash V and Consortium president Prof Dilip Ukey maintained that the paper was prepared and vetted by experts, emphasising that varying difficulty levels do not necessarily indicate poor quality.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.13
+      "time_sec": 15.15
     },
     {
       "category": "Education",
-      "title": "Working through an IT consultancy in the US? Why Indian STEM OPT students should examine their employers now",
-      "url": "https://timesofindia.indiatimes.com/education/news/working-through-an-it-consultancy-in-the-us-why-indian-stem-opt-students-should-examine-their-employers-now/articleshow/136868582.cms",
-      "published": "2026-12-19T09:52:12+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136868541,imgsize-174664.cms",
-      "summary": "<a href=\"https://timesofindia.indiatimes.com/education/news/working-through-an-it-consultancy-in-the-us-why-indian-stem-opt-students-should-examine-their-employers-now/articleshow/136868582.cms\"><img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136868582.cms\" /></a>US immigration authorities have audited 16 STEM OPT employers across Northern Virginia, Maryland and Washington, D.C., collecting nearly 700 employment verification forms. The investigation uncovered potential programme violations, including questionable worksites, payment discrepancies, inadequate training and unverifiable employment arrangements.",
-      "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.17
-    },
-    {
-      "category": "Education",
-      "title": "Bihar school holiday: Patna DM suspends classes up to Class 8, check official order details",
-      "url": "https://timesofindia.indiatimes.com/education/news/bihar-school-holiday-patna-dm-suspends-classes-up-to-class-8-check-official-order-details/articleshow/136868151.cms",
-      "published": "2026-12-19T09:32:18+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136868164,imgsize-266590.cms",
-      "summary": "<a href=\"https://timesofindia.indiatimes.com/education/news/bihar-school-holiday-patna-dm-suspends-classes-up-to-class-8-check-official-order-details/articleshow/136868151.cms\"><img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136868151.cms\" /></a>Patna school closed today: Patna District Magistrate Kundan Kumar has ordered the closure of all government and private schools up to Class 8 on December 19, 2026, amid severe cold conditions. The directive also covers pre-schools and Anganwadi centres across the district.",
-      "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.16
-    },
-    {
-      "category": "Education",
-      "title": "RRB NTPC Graduate Admit Card 2026 expected today; check download schedule and exam details",
-      "url": "https://timesofindia.indiatimes.com/education/news/rrb-ntpc-graduate-admit-card-2026-expected-today-check-download-schedule-and-exam-details/articleshow/136867517.cms",
-      "published": "2026-12-19T08:42:28+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136867688,imgsize-80776.cms",
-      "summary": "<a href=\"https://timesofindia.indiatimes.com/education/news/rrb-ntpc-graduate-admit-card-2026-expected-today-check-download-schedule-and-exam-details/articleshow/136867517.cms\"><img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136867517.cms\" /></a>RRB NTPC Graduate Admit Card 2026: RRB NTPC Graduate Admit Card 2026 is expected to be released from December 19 for candidates appearing in the December 23 CBT 1 examination. Hall tickets for subsequent examination dates will be issued in phases.",
-      "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.14
-    },
-    {
-      "category": "Entertainment",
-      "title": "\u2018Vishwambhara\u2019: Chiranjeevi\u2019s film eyes Maha Shivaratri release",
-      "url": "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/vishwambhara-update-chiranjeevis-socio-fantasy-film-targets-maha-shivaratri-release-after-multiple-delays-report/articleshow/136869310.cms",
-      "published": "2026-12-19T10:46:56+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136869432,imgsize-74328.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136869310.cms\" />Chiranjeevi\u2019s socio-fantasy film Vishwambhara is reportedly targeting Maha Shivaratri for release after delays involving extensive visual-effects work and changes prompted by teaser criticism. Chiranjeevi has reportedly finished dubbing, watched the final cut, and discussed plans with producers Vamshi and Vikram.",
-      "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.18
-    },
-    {
-      "category": "Entertainment",
-      "title": "'King' advance booking headed for Rs 10 crore mark",
-      "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/king-advance-booking-shah-rukh-khans-film-headed-for-rs-10-crore-mark-ahead-of-christmas-release/articleshow/136869079.cms",
-      "published": "2026-12-19T10:37:37+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136869301,imgsize-358074.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136869079.cms\" />Shah Rukh Khan's action thriller King has moved about 206,000 tickets for 6,350 domestic shows, including block bookings; excluding those, sales stand near 150,000. Hindi screenings generate most advance revenue, with Maharashtra leading state collections, ahead of Delhi and Karnataka.",
-      "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.31
-    },
-    {
-      "category": "Entertainment",
-      "title": "KISS members Paul Stanley and Gene Simmons\u2019s sons reveal how supportive their fathers are of their band",
-      "url": "https://timesofindia.indiatimes.com/entertainment/english/music/news/paul-stanley-and-gene-simmonss-sons-share-how-their-kiss-dads-are-supportive-of-their-band-theyre-just-being-very-cheerlead-y-and-letting-us-do-our-thing/articleshow/136868897.cms",
-      "published": "2026-12-19T10:16:49+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136868994,imgsize-235648.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136868897.cms\" />Rather than treating family ties as a management arrangement, Evan Stanley and Nick Simmons say their fathers have kept a distance while cheering them on. Nick described the KISS musicians as supportive, not controlling, and Evan recalled his father praising clips of the pair\u2019s chemistry.",
+      "title": "Meet Sudarshan Lakshmanan, the Lexington High School student whose interest in science communication has taken him from a Grade 10 biology classroom to international recognition at just 16",
+      "url": "https://timesofindia.indiatimes.com/education/news/meet-sudarshan-lakshmanan-the-lexington-high-school-student-whose-interest-in-science-communication-has-taken-him-from-a-grade-10-biology-classroom-to-international-recognition-at-just-16/articleshow/136875011.cms",
+      "published": "2026-12-19T19:00:52+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136875182,imgsize-187533.cms",
+      "summary": "<a href=\"https://timesofindia.indiatimes.com/education/news/meet-sudarshan-lakshmanan-the-lexington-high-school-student-whose-interest-in-science-communication-has-taken-him-from-a-grade-10-biology-classroom-to-international-recognition-at-just-16/articleshow/136875011.cms\"><img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136875011.cms\" /></a>A Grade 10 biology lesson transformed 16-year-old Sudarshan Lakshmanan's outlook on science, inspiring an interest in memory and biomedical engineering. The Lexington High School student in Massachusetts has now become a finalist in the 2026 Breakthrough Junior Challenge, an international competition that encourages students to explain complex scientific concepts through short videos.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
       "time_sec": 15.1
     },
     {
       "category": "Entertainment",
-      "title": "Saif Ali Khan's 'Brothers behaving' post sparks online debate",
-      "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/saif-ali-khans-brothers-behaving-post-sparks-online-debate-actor-features-ibrahim-ali-khan-taimur-ali-khan-and-jeh-ali-khan-netizens-say-hmmm-damage-control/articleshow/136867766.cms",
-      "published": "2026-12-19T08:53:05+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136867813,imgsize-464773.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136867766.cms\" />Saif Ali Khan shared photographs of his three sons watching the full moon together on social media. He recalled his mother\u2019s interest in lunar nights and described the brothers\u2019 moment of harmony in his caption.",
+      "title": "Christina Ricci comments about Justin Timberlake and his 4-part docuseries",
+      "url": "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/christina-ricci-takes-jab-at-justin-timberlake-in-new-social-media-post-men-will-literally-release-4-part-documentary/articleshow/136889959.cms",
+      "published": "2026-12-20T10:48:28+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136890003,imgsize-333638.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136889959.cms\" />An Instagram post from Christina Ricci has sparked speculation that she was criticizing Justin Timberlake\u2019s new documentary. Set to Britney Spears\u2019 \u201cPiece of Me,\u201d it joked about men avoiding therapy.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.14
+      "time_sec": 15.13
+    },
+    {
+      "category": "Entertainment",
+      "title": "Adivi Sesh calls 'Dhurandhar' the best action film",
+      "url": "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/adivi-sesh-calls-dhurandhar-the-best-action-film-of-the-last-two-years-i-was-so-proud-that-that-film-was-made/articleshow/136889935.cms",
+      "published": "2026-12-20T10:44:10+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136889948,imgsize-248906.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136889935.cms\" />Sesh praised Dhurandhar\u2019s first part as a filmmaking milestone, noting its reach among Telugu audiences. He challenged regional cinema labels, pointing to varied Malayalam, Telugu and Hindi films and audiences.",
+      "model": "facebook/bart-large-cnn (HuggingFace API)",
+      "time_sec": 15.12
+    },
+    {
+      "category": "Entertainment",
+      "title": "Vidyut Jammwal attends the Hindu Media Conference and talks about the importance of sacred scriptures",
+      "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/vidyut-jammwal-comments-on-the-importance-of-preserving-sacred-scriptures-iski-pooja-karni-padegiisko-sadhna-padega/articleshow/136889534.cms",
+      "published": "2026-12-20T10:09:42+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136889551,imgsize-35888.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136889534.cms\" />At the Hindu Media Conference in Mumbai, Vidyut Jammwal urged people to engage more deeply with Hindu scriptures. He recalled watching his mother sound a conch during daily prayers and recited Patanjali Yoga Sutras on the value of consistent practice.",
+      "model": "facebook/bart-large-cnn (HuggingFace API)",
+      "time_sec": 15.08
+    },
+    {
+      "category": "Entertainment",
+      "title": "'Athimanoharam' Day 1 advance booking far behind 'Drishyam 3'",
+      "url": "https://timesofindia.indiatimes.com/entertainment/malayalam/movies/news/athimanoharam-day-1-advance-booking-hits-rs-2-82-cr-how-mohanlals-christmas-eve-release-compares-with-drishyam-3-pre-sales/articleshow/136889175.cms",
+      "published": "2026-12-20T09:32:37+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136889186,imgsize-387316.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136889175.cms\" />Athimanoharam has earned Rs. 2.82 crore in opening-day advance bookings ahead of its December 24 release, while advance sales across two dates total Rs.",
+      "model": "facebook/bart-large-cnn (HuggingFace API)",
+      "time_sec": 15.07
     }
   ]
 }
