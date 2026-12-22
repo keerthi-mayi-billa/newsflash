@@ -1,87 +1,87 @@
 {
-  "generated_at": "2026-12-21T06:06:05",
+  "generated_at": "2026-12-22T07:00:04",
   "model": "facebook/bart-large-cnn (HuggingFace API)",
   "total": 28,
   "articles": [
     {
       "category": "Top Stories",
-      "title": "'Jal, jungle &amp; zameen': Rahul, oppn bats for tribal rights ahead of winter session",
-      "url": "https://timesofindia.indiatimes.com/india/winter-session-parliament-braces-for-stormy-start-as-rahul-oppn-mps-move-adjournment-motions-over-tribal-rights/articleshow/136910886.cms",
-      "published": "Mon, 21 Dec 2026 10:44:32 +0530",
-      "image_url": "https://static.toiimg.com/photo/msid-136911124,imgsize-1015715.cms",
+      "title": "B'luru bros attack cops during raid, shot in legs; mother threatens to blow up cylinder",
+      "url": "https://timesofindia.indiatimes.com/city/bengaluru/brothers-attack-cops-during-raid-shot-in-legs-mother-threatens-to-blow-up-gas-cylinder/articleshow/136926793.cms",
+      "published": "Mon, 21 Dec 2026 22:56:00 +0530",
+      "image_url": "https://static.toiimg.com/photo/msid-136940022,imgsize-79447.cms",
+      "summary": "Police raided the Bannerghatta home of brothers Prajwal and Ujwal after reports of their return. Mother Nagarathna allegedly threatened officers with a gas cylinder and released the family dog there.",
+      "model": "facebook/bart-large-cnn (HuggingFace API)",
+      "time_sec": 15.07
+    },
+    {
+      "category": "Top Stories",
+      "title": "'RSS volunteer': Kharge's remark on Rajya Sabha Chairman Radhakrishnan triggers uproar",
+      "url": "https://timesofindia.indiatimes.com/india/rss-volunteer-mallikarjun-kharges-remark-on-rajya-sabha-chairman-cp-radhakrishnan-triggers-uproar/articleshow/136941627.cms",
+      "published": "Tue, 22 Dec 2026 11:59:03 +0530",
+      "image_url": "https://static.toiimg.com/photo/msid-136941703,imgsize-92367.cms",
       "summary": "",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
       "time_sec": 0.0
     },
     {
       "category": "Top Stories",
-      "title": "Telangana man, who went to Russia on business visa and joined army, goes missing",
-      "url": "https://timesofindia.indiatimes.com/city/hyderabad/medchal-man-who-went-to-russia-on-biz-visa-joined-army-goes-missing/articleshow/136904055.cms",
-      "published": "Mon, 21 Dec 2026 05:45:00 +0530",
-      "image_url": "https://static.toiimg.com/photo/msid-136908345,imgsize-198276.cms",
-      "summary": "A Medchal man who joined the Russian army after travelling to Russia has gone missing. His family has not heard from him since December 10, after roommates reported drone attack.",
+      "title": "Bishnoi gang shooter Himanshu Goswami arrested in Assam over Balaji Telefilms attack",
+      "url": "https://timesofindia.indiatimes.com/city/delhi/lawrence-bishnoi-gang-shooter-himanshu-goswami-arrested-in-assam-over-balaji-telefilms-attack-also-wanted-in-goa-casino-firing-case/articleshow/136940184.cms",
+      "published": "Tue, 22 Dec 2026 12:09:55 +0530",
+      "image_url": "https://static.toiimg.com/photo/msid-136941882,imgsize-100974.cms",
+      "summary": "Himanshu Goswami, identified as the main shooter in the Balaji Telefilms attack, was arrested in Guwahati. Delhi\u2019s Special Cell arrested him in an intelligence-backed operation; he is also wanted in Goa.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.02
+      "time_sec": 15.05
     },
     {
       "category": "Top Stories",
-      "title": "Defying FBI heat: Lawrence Bishnoi gang strikes in California, threatens more bloodshed",
-      "url": "https://timesofindia.indiatimes.com/india/defying-fbi-heat-lawrence-bishnoi-gang-strikes-in-california-threatens-more-bloodshed/articleshow/136909586.cms",
-      "published": "Mon, 21 Dec 2026 09:06:56 +0530",
-      "image_url": "https://static.toiimg.com/photo/msid-136909611,imgsize-117146.cms",
-      "summary": "The Lawrence Bishnoi group claimed responsibility for a shooting at businessman Gourav Pandit\u2019s home in Selma, California. In a post, it accused Pandit of backing groups opposed to the gang, listed his Nelson Boulevard address, and called the shooting a \u201ctrailer,\u201d threatening more violence unless he changed course.",
-      "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.01
-    },
-    {
-      "category": "Top Stories",
-      "title": "\u2018IPL needs to have stricter player regulations\u2019: Ravi Shastri",
-      "url": "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/ipl-needs-to-have-stricter-player-regulations-former-india-captain-and-coach-ravi-shastri/articleshow/136908436.cms",
-      "published": "Mon, 21 Dec 2026 08:01:51 +0530",
-      "image_url": "https://static.toiimg.com/photo/msid-136908625,imgsize-60672.cms",
+      "title": "Israel PM to meet Trump, deliver stark warning: Iran's regime won't fall to bombs",
+      "url": "https://timesofindia.indiatimes.com/world/middle-east/bombs-can-hit-iran-but-cant-topple-its-regime-israel-pm-to-tell-trump/articleshow/136940761.cms",
+      "published": "Tue, 22 Dec 2026 11:21:33 +0530",
+      "image_url": "https://static.toiimg.com/photo/msid-136940780,imgsize-55874.cms",
       "summary": "",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
       "time_sec": 0.0
     },
     {
       "category": "India",
-      "title": "Quote of the day by Thomas Edison: \"Opportunity is missed by most people\u2026\"",
-      "url": "https://timesofindia.indiatimes.com/science/quote-of-the-day-by-thomas-edison-opportunity-is-missed-by-most-people-because-it-is-a-reminder-that-success-often-begins-with-effort/articleshow/136911537.cms",
-      "published": "2026-12-21T11:09:29+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136911647,imgsize-277216.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136911537.cms\" />",
+      "title": "Meet Vignesh Rajendran: Indian-origin entrepreneur who began studying computational biology in high school; his AI startup has raised $250 million in under two years",
+      "url": "https://timesofindia.indiatimes.com/world/us/meet-vignesh-rajendran-the-29-year-old-indian-origin-founder-who-began-studying-computational-biology-in-a-vermont-high-school-his-new-york-ai-startup-has-raised-250-million-in-less-than-two-years/articleshow/136918053.cms",
+      "published": "2026-12-22T12:05:00+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136918217,imgsize-711342.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136918053.cms\" />",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
       "time_sec": 0.0
     },
     {
       "category": "India",
-      "title": "Dead platypus sent to Churchill as wartime gift to ease diplomatic tensions",
-      "url": "https://timesofindia.indiatimes.com/world/rest-of-world/a-dead-platypus-was-sent-to-winston-churchill-as-a-gift-during-world-war-ii-the-unusual-australian-animal-became-part-of-an-effort-to-ease-tensions-between-britain-and-australia/articleshow/136911344.cms",
-      "published": "2026-12-21T11:08:25+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136911594,imgsize-606920.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136911344.cms\" />",
+      "title": "A small Roman statue in a Rome museum had been missing its head since at least 1893, and archaeologists digging at a sanctuary in Rieti province have found it. The head now sits on the 2,000-year-old figure unsupported",
+      "url": "https://timesofindia.indiatimes.com/science/archaeology/a-small-roman-statue-in-a-rome-museum-had-been-missing-its-head-since-at-least-1893-and-archaeologists-digging-at-a-sanctuary-in-rieti-province-have-found-it-the-head-now-sits-on-the-2000-year-old-figure-unsupported/articleshow/136917703.cms",
+      "published": "2026-12-22T12:03:00+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136918155,imgsize-72146.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136917703.cms\" />A head discovered during 2023 excavations in Montenero Sabino has been reunited with its statuette at Rome\u2019s Barracco Museum. It fits the figure without support, helping researchers identify the sculpture as a peplophora dating to the Augustan period.",
+      "model": "facebook/bart-large-cnn (HuggingFace API)",
+      "time_sec": 15.09
+    },
+    {
+      "category": "India",
+      "title": "Scientists uncover honey and royal jelly inside 2,500-year-old Greek jars",
+      "url": "https://timesofindia.indiatimes.com/science/archaeology/scientists-solve-a-70-year-mystery-inside-2500-year-old-bronze-jars-found-at-an-ancient-greek-shrine-in-italy-chemical-tests-reveal-traces-of-honey-and-royal-jelly-offering-clues-about-ancient-religious-offerings/articleshow/136921812.cms",
+      "published": "2026-12-22T12:01:00+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136921953,imgsize-1028096.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136921812.cms\" />",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
       "time_sec": 0.0
     },
     {
       "category": "India",
-      "title": "Divers leave ancient Caribbean turtle-shaped bowl untouched; Florida researchers help preserve it",
-      "url": "https://timesofindia.indiatimes.com/science/archaeology/two-divers-photographed-a-broken-clay-bowl-in-a-caribbean-cave-and-left-it-untouched-florida-researchers-have-now-helped-preserve-a-rare-turtle-shaped-vessel-possibly-brought-to-the-islands-1300-years-ago/articleshow/136889811.cms",
-      "published": "2026-12-21T10:59:00+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136889913,imgsize-1387332.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136889811.cms\" />Divers Mark Parrish and John Garvin discovered a pottery vessel in a submerged cave in the Turks and Caicos and photographed it without disturbing it. Museum officials and archaeologists arranged its recovery in January 2020.",
+      "title": "Uzbek couple turn 1,000-year-old food tradition into grant-winning UK business",
+      "url": "https://timesofindia.indiatimes.com/world/uk/uzbek-couple-wait-10-years-for-asylum-in-the-uk-then-turn-a-1000-year-old-family-food-tradition-into-a-business-that-won-a-10000-grant-through-a-programme/articleshow/136923592.cms",
+      "published": "2026-12-22T11:59:51+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136923779,imgsize-109206.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136923592.cms\" />",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.02
-    },
-    {
-      "category": "India",
-      "title": "From coal miner's son to philanthropist: Businessman pledges $50 million for cancer research",
-      "url": "https://timesofindia.indiatimes.com/world/us/a-new-york-businessman-whose-father-worked-in-a-coal-mine-and-mother-in-a-factory-founded-an-investment-firm-in-1986-he-and-his-wife-have-now-pledged-50-million-to-build-a-cancer-research-centre/articleshow/136892181.cms",
-      "published": "2026-12-21T10:57:10+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136892284,imgsize-975121.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136892181.cms\" />George and Kathleen Karpus donated $50 million to establish a cancer research centre at the University of Rochester. The centre will unite scientists, doctors and experts to turn discoveries into treatments and involve more patients in research.",
-      "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.02
+      "time_sec": 0.0
     },
     {
       "category": "Technology",
@@ -121,47 +121,47 @@
       "image_url": "https://static.toiimg.com/photo/msid-108562767,imgsize-729272.cms",
       "summary": "The TOI Tech Desk is a dedicated team of journalists committed to delivering the latest and most relevant news from the world of technology to readers of The Times of India. TOI Tech Desk\u00e2\u0080\u0099s news coverage spans a wide spectrum across gadget launches, gadget reviews, trends, in-depth analysis, exclusive reports and breaking stories that impact technology and the digital universe.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.02
+      "time_sec": 15.05
     },
     {
       "category": "Business",
-      "title": "Landlord finds outsider running rented shop; HC orders eviction of both tenants",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/landlord-visits-rented-shop-over-unpaid-rent-finds-another-man-running-it-and-files-for-eviction-tenant-claims-he-is-only-a-business-partner-but-the-deed-gives-other-man-sole-control-of-business-and-responsibility-for-rent-so-jammu-and-kashmir-high-court-orders-both-to-vacate/articleshow/136909837.cms",
-      "published": "2026-12-21T11:02:00+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136910043,imgsize-725997.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136909837.cms\" />The case concerned a man who rented out his property in Lal Bazar in 1989 to tenant no. 1.",
+      "title": "What is the gold price prediction on December 22, 2026?",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/gold-price-prediction-today-where-are-gold-rates-headed-on-december-22-2026-and-in-the-near-term-mcx-gold-silver-prices/articleshow/136940696.cms",
+      "published": "2026-12-22T11:29:44+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136940739,imgsize-598649.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136940696.cms\" />Gold price prediction today: Gold posted its second straight weekly loss in the week ending December 18. It closed with a weekly loss of nearly 2% at $3657.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.01
+      "time_sec": 15.06
     },
     {
       "category": "Business",
-      "title": "Bank holidays this week: Where will banks remain closed - check statewise list",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/bank-holidays-this-week-where-will-banks-remain-closed-check-statewise-list/articleshow/136910978.cms",
-      "published": "2026-12-21T10:51:33+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136911228,imgsize-188584.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136910978.cms\" />Bank branches in parts of India will observe closures from Dec. 23 to 25 this week for Christmas and regional events.",
+      "title": "Landlord withholds Rs 2.24 cr deposit; HC orders refund with 15% interest or sale of two flats",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/landlord-withholds-tenants-rs-2-24-crore-security-deposit-after-early-exit-claiming-loss-of-future-rent-bombay-high-court-orders-full-refund-with-15-interest-from-july-2017-warning-that-landlords-two-flats-can-be-sold-if-he-fails-to-pay/articleshow/136928000.cms",
+      "published": "2026-12-22T10:10:00+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136938170,imgsize-656983.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136928000.cms\" />The tenant paid an interest-free security deposit of Rs 2.24 crore to the landlord. Both the agreements were subsequently renewed in 2016 for a further two-year period.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.02
+      "time_sec": 15.04
     },
     {
       "category": "Business",
-      "title": "Rupee gains 14 paise against US dollar, but crude oil surge and Fed outlook pose risks",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/rupee-gains-14-paise-against-us-dollar-but-crude-oil-surge-and-fed-outlook-pose-risks/articleshow/136910613.cms",
-      "published": "2026-12-21T10:23:40+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136910677,imgsize-82062.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136910613.cms\" />The rupee gained 14 paise to 92.24 against the dollar in early trading, helped by foreign investor inflows. However, traders cited risks from higher crude prices, a stronger dollar, Federal Reserve rate expectations and elevated Treasury yields.",
+      "title": "Which are the top stocks to buy or sell on December 22, 2026?",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/top-stock-recommendations-for-december-22-2026-force-motors-bharat-dynamics-ltd-persistent-systems-sbi-cards-and-payment-services-stocks-to-buy-or-sell-today/articleshow/136939148.cms",
+      "published": "2026-12-22T10:00:16+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136939226,imgsize-401496.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136939148.cms\" />Stock market recommendations: Force Motors, Bharat Dynamics Ltd, and Persistent Systems are the top stocks to buy today on December 22, 2026, according to Somil Mehta, Head of Retail Research, Mirae Asset ShareKhan..",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.02
+      "time_sec": 15.05
     },
     {
       "category": "Business",
-      "title": "Wife sells old house, jointly buys new one with husband &amp; gets tax notice; what ITAT ruled",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/wife-sells-old-house-for-rs-16-5-lakh-then-jointly-buys-a-rs-62-27-lakh-property-with-her-husband-but-income-tax-department-denies-her-section-54-exemption-on-rs-10-53-lakh-capital-gains-because-she-did-not-initially-file-an-itr-itat-jaipur-rules-in-her-favour/articleshow/136909497.cms",
-      "published": "2026-12-21T09:59:00+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136909599,imgsize-644410.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136909497.cms\" />A couple living abroad bought a property jointly for Rs 62.27 lakh in 2025. The wife\u2019s share of the purchase was Rs 34.89 lakh, which she described as 50% of property's value.",
+      "title": "Lottery agent earns Rs 95 lakh but declares Rs 10 lakh income, gets notice; what ITAT said",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/a-kerala-lottery-agent-earns-rs-95-09-lakh-in-gross-commission-but-declares-income-of-only-rs-10-19-lakh-income-after-expenses-tax-department-estimates-50-of-his-receipts-as-profit-under-section-44ada-but-itat-cochin-rules-provision-meant-for-specified-professionals-cannot-apply-to-his-business/articleshow/136927713.cms",
+      "published": "2026-12-22T09:01:00+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136927853,imgsize-708904.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136927713.cms\" />A man, who was an authorised agent of the Kerala State Lotteries Department, got Rs 95.09 lakh in commission from lottery ticket sales. This was for the assessment year 2020-21.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.01
+      "time_sec": 15.06
     },
     {
       "category": "Sports",
@@ -171,7 +171,7 @@
       "image_url": "https://static.toiimg.com/photo/msid-55231018,imgsize-115793.cms",
       "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/55230517.cms\" />\"Tickets worth Rupees 52,36,000 were unsold. Why all the tickets were not sold-out? DDCA started online ticket sale quite late that too without proper advertisement,\" Khanna claimed in a media release..",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.02
+      "time_sec": 15.05
     },
     {
       "category": "Sports",
@@ -181,7 +181,7 @@
       "image_url": "https://static.toiimg.com/photo/msid-55141314,imgsize-418241.cms",
       "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/55141314.cms\" />Axar Patel has become the highest placed India bowler in the latest ICC ODI rankings after breaking into the top-10 bowler's list while legspinner Amit Mishra has vaulted 25 places to enter the top-20..",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.02
+      "time_sec": 15.04
     },
     {
       "category": "Sports",
@@ -191,7 +191,7 @@
       "image_url": "https://static.toiimg.com/photo/msid-55137561,imgsize-493316.cms",
       "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/55137550.cms\" />TOI Sports runs the rule over the performers for India during their 3-2 ODI series win over New Zealand. A report card on the players who featured in India's first ODI series win at home in two years, over NZ across five matches..",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.02
+      "time_sec": 15.03
     },
     {
       "category": "Sports",
@@ -201,87 +201,87 @@
       "image_url": "https://static.toiimg.com/photo/msid-55137685,imgsize-46999.cms",
       "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/55137710.cms\" />Mishra didn't mince words when asked about the frustration of having to sit out, but added that coach Anil Kumble's tips had helped him tide over the low phase..",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.02
+      "time_sec": 15.05
     },
     {
       "category": "Education",
-      "title": "Want to study abroad without an education loan? These fully funded scholarships have deadlines approaching in January 2027",
-      "url": "https://timesofindia.indiatimes.com/education/news/want-to-study-abroad-without-an-education-loan-these-fully-funded-scholarships-have-deadlines-approaching-in-january-2027/articleshow/136910627.cms",
-      "published": "2026-12-21T11:06:00+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136909896,imgsize-196165.cms",
-      "summary": "<a href=\"https://timesofindia.indiatimes.com/education/news/want-to-study-abroad-without-an-education-loan-these-fully-funded-scholarships-have-deadlines-approaching-in-january-2027/articleshow/136910627.cms\"><img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136910627.cms\" /></a>Indian students planning to study abroad in 2027 can explore four fully funded scholarship opportunities with application deadlines in December 2026 and January 2027. The Gates Cambridge Scholarship, Oxford's Clarendon Fund, France's Eiffel Excellence Scholarship and Erasmus Mundus Joint Masters offer financial support covering tuition, living expenses and other costs.",
+      "title": "Beyond academics: Rajasthan youth roundtable encourages young people to explore AI-based farming, innovation and public health initiatives for a sustainable future",
+      "url": "https://timesofindia.indiatimes.com/education/news/beyond-academics-rajasthan-youth-roundtable-encourages-young-people-to-explore-ai-based-farming-innovation-and-public-health-initiatives-for-a-sustainable-future/articleshow/136940530.cms",
+      "published": "2026-12-22T11:18:47+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136940624,imgsize-155997.cms",
+      "summary": "<a href=\"https://timesofindia.indiatimes.com/education/news/beyond-academics-rajasthan-youth-roundtable-encourages-young-people-to-explore-ai-based-farming-innovation-and-public-health-initiatives-for-a-sustainable-future/articleshow/136940530.cms\"><img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136940530.cms\" /></a>A youth roundtable at Tantia University in Sri Ganganagar discussed AI-based farming, scientific organic agriculture and sustainable resource management. Agricultural experts Dr.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.01
+      "time_sec": 15.04
     },
     {
       "category": "Education",
-      "title": "RGPV Result 2026 announced; check semester-wise marksheets at result.rgpv.ac.in",
-      "url": "https://timesofindia.indiatimes.com/education/news/rgpv-result-2026-announced-check-semester-wise-marksheets-at-result-rgpv-ac-in/articleshow/136910763.cms",
-      "published": "2026-12-21T10:31:50+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136910829,imgsize-121021.cms",
-      "summary": "<a href=\"https://timesofindia.indiatimes.com/education/news/rgpv-result-2026-announced-check-semester-wise-marksheets-at-result-rgpv-ac-in/articleshow/136910763.cms\"><img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136910763.cms\" /></a>RGPV Result 2026: Rajiv Gandhi Proudyogiki Vishwavidyalaya (RGPV), Bhopal, has announced the RGPV Result 2026 for various courses and semesters. Students can check their main semester, back-paper, revaluation and challenge evaluation results through result.rgpv.ac.in.",
+      "title": "CAT 2026 result expected soon; check scorecard date, admission schedule and percentile estimates",
+      "url": "https://timesofindia.indiatimes.com/education/news/cat-2026-result-expected-soon-check-scorecard-date-admission-schedule-and-percentile-estimates/articleshow/136940170.cms",
+      "published": "2026-12-22T11:06:01+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136940457,imgsize-92926.cms",
+      "summary": "<a href=\"https://timesofindia.indiatimes.com/education/news/cat-2026-result-expected-soon-check-scorecard-date-admission-schedule-and-percentile-estimates/articleshow/136940170.cms\"><img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136940170.cms\" /></a>CAT 2026 result: The CAT 2026 result is expected by the first week of January 2027, although an earlier announcement around December 23-24 is anticipated based on previous trends. Conducted on November 29, the examination recorded approximately 2.44 lakh candidates appearing from 2.84 lakh registrations.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.01
+      "time_sec": 15.07
     },
     {
       "category": "Education",
-      "title": "US proposes ending deference for H-1B and L-1 extensions: Why Indian F-1 and OPT students should pay attention",
-      "url": "https://timesofindia.indiatimes.com/education/news/us-proposes-ending-deference-for-h-1b-and-l-1-extensions-why-indian-f-1-and-opt-students-should-pay-attention/articleshow/136909619.cms",
-      "published": "2026-12-21T10:14:00+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136909588,imgsize-126566.cms",
-      "summary": "<a href=\"https://timesofindia.indiatimes.com/education/news/us-proposes-ending-deference-for-h-1b-and-l-1-extensions-why-indian-f-1-and-opt-students-should-pay-attention/articleshow/136909619.cms\"><img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136909619.cms\" /></a>The US has proposed ending deference to previous immigration approvals when reviewing H-1B and L-1 visa extensions, potentially increasing scrutiny for Indian professionals. While the proposal does not directly affect F-1 students applying for OPT or STEM OPT, graduates transitioning to H-1B employment could face additional documentation requirements, Requests for Evidence and longer processing times.",
+      "title": "UPSC NDA 1 2027: Application window closes today for 394 vacancies, check direct link, eligibility and fee",
+      "url": "https://timesofindia.indiatimes.com/education/news/upsc-nda-1-2027-application-window-closes-today-for-394-vacancies-check-direct-link-eligibility-and-fee/articleshow/136937684.cms",
+      "published": "2026-12-22T10:43:24+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136937730,imgsize-181693.cms",
+      "summary": "<a href=\"https://timesofindia.indiatimes.com/education/news/upsc-nda-1-2027-application-window-closes-today-for-394-vacancies-check-direct-link-eligibility-and-fee/articleshow/136937684.cms\"><img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136937684.cms\" /></a>UPSC NDA application last date: The Union Public Service Commission will close registrations for UPSC NDA 1 2027 today, December 22, at 6 pm. The examination will fill 394 vacancies across the Army, Navy and Air Force wings, including 24 posts for female candidates.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.02
+      "time_sec": 15.04
     },
     {
       "category": "Education",
-      "title": "UP school timing update: Prayagraj revises opening hours for government and private schools amid cold",
-      "url": "https://timesofindia.indiatimes.com/education/news/up-school-timing-update-prayagraj-revises-opening-hours-for-government-and-private-schools-amid-cold/articleshow/136910016.cms",
-      "published": "2026-12-21T09:48:26+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136910053,imgsize-53728.cms",
-      "summary": "<a href=\"https://timesofindia.indiatimes.com/education/news/up-school-timing-update-prayagraj-revises-opening-hours-for-government-and-private-schools-amid-cold/articleshow/136910016.cms\"><img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136910016.cms\" /></a>Prayagraj has revised school timings amid increasing cold conditions, directing all schools from pre-primary to Class 8 to open at 9 am from December 21, 2026. The order applies to government, private, aided, recognised, CBSE, ICSE, Madrasa Board and Social Welfare Department-run institutions.",
+      "title": "UPSC CDS 1 2027 registration closes today: Apply by 6 pm for 451 defence academy vacancies",
+      "url": "https://timesofindia.indiatimes.com/education/news/upsc-cds-1-2027-registration-closes-today-apply-by-6-pm-for-451-defence-academy-vacancies/articleshow/136937849.cms",
+      "published": "2026-12-22T10:40:35+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136937887,imgsize-87797.cms",
+      "summary": "<a href=\"https://timesofindia.indiatimes.com/education/news/upsc-cds-1-2027-registration-closes-today-apply-by-6-pm-for-451-defence-academy-vacancies/articleshow/136937849.cms\"><img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136937849.cms\" /></a>UPSC CDS application last date: The Union Public Service Commission will close applications for UPSC CDS 1 2027 today, December 22, at 6 pm. The recruitment examination offers 451 vacancies across IMA, INA, AFA and OTA, including positions for male and female candidates.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.01
+      "time_sec": 15.06
     },
     {
       "category": "Entertainment",
-      "title": "Tabu says her bond with Nagarjuna is most Important to her",
-      "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/tabu-says-her-bond-with-nagarjuna-is-most-important-to-her-bigg-boss-telugu-10-host-calls-drishyam-actress-my-world/articleshow/136911573.cms",
-      "published": "2026-12-21T11:05:44+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136911598,imgsize-278424.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136911573.cms\" />Nagarjuna and Tabu reunited at the Bigg Boss Telugu 10 finale, where he told her, \"You are my world, Tabu.\" She called their bond \"most important\" to her, sang a song from their 1996 film Ninne Pelladtha, and stayed diplomatic on choosing between him and Salman Khan. Their film King 100 has been postponed..",
+      "title": "Adivi Sesh urges relocation of five Assam elephants to sanctuaries",
+      "url": "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/adivi-sesh-appeals-to-tamil-nadu-government-urges-relocation-of-five-assam-elephants-to-sanctuaries-calls-for-shift-to-life-sized-mechanical-elephants/articleshow/136941470.cms",
+      "published": "2026-12-22T11:49:31+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136941508,imgsize-59468.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136941470.cms\" />Calling for more humane temple practices, Adivi Sesh asked Tamil Nadu ministers in a December 21 letter to relocate five elephants from Assam to sanctuaries. He raised concerns about maternal separation and loud temple environments, and proposed curbs on buying more elephants alongside robotic substitutes, which some temples already use.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.02
+      "time_sec": 15.04
     },
     {
       "category": "Entertainment",
-      "title": "Shraddha Kapoor reveals Shakti Kapoor scolded her over work complaints",
-      "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/my-apologies-to-everyone-in-my-professional-circles-shraddha-kapoor-reveals-shakti-kapoor-scolded-her-over-work-complaints/articleshow/136910990.cms",
-      "published": "2026-12-21T10:40:48+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136911045,imgsize-232166.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136910990.cms\" />Shraddha Kapoor apologized on LinkedIn after industry contacts reportedly struggled to reach her for professional work. She said she works independently after leaving her previous representation arrangement, which created confusion about contact details.",
+      "title": "'I looked her up on Wikipedia': Rimi Tomy and Libin Mathew",
+      "url": "https://timesofindia.indiatimes.com/entertainment/malayalam/movies/news/i-looked-her-up-on-wikipedia-to-learn-more-about-her-rimi-tomy-and-libin-mathew-share-love-story-how-a-mumbai-gym-meeting-sparked-everything/articleshow/136941360.cms",
+      "published": "2026-12-22T11:43:45+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136941387,imgsize-358039.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136941360.cms\" />A chance meeting at a Mumbai gym set the stage for Rimi Tomy and Libin Mathew\u2019s relationship. In their first interview since their November 2026 wedding, the couple spoke on Tomy\u2019s YouTube channel about how Libin first noticed her and looked her up online.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.01
+      "time_sec": 15.13
     },
     {
       "category": "Entertainment",
-      "title": "'Hanuman Ansh' director Vishal questions five decades of tilak-wearing villains in cinema",
-      "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/hanuman-ansh-director-vishal-chaturvedi-questions-five-decades-of-tilak-wearing-villains-in-cinema-why-is-that-i-couldnt-understand-this/articleshow/136911478.cms",
-      "published": "2026-12-21T11:02:27+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136911552,imgsize-234531.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136911478.cms\" />Filmmaker Vishal Chaturvedi addressed the World Hindu Congress 2026 in Mumbai during a panel on civilisational storytelling. He criticised cinema\u2019s portrayal of tilak-wearing characters as villains and urged creators to represent Hindu traditions differently.",
+      "title": "Mithun breaks silence on King controversy amid SRK fans\u2019 backlash",
+      "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/mithun-chakraborty-breaks-silence-on-king-controversy-amid-srk-fans-backlash-reveals-conversation-with-shah-rukh-khan-says-i-am-not-against-hindi-films/articleshow/136941177.cms",
+      "published": "2026-12-22T11:36:08+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136941232,imgsize-290753.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136941177.cms\" />Mithun Chakraborty has clarified that he is not against Hindi films after facing backlash from Shah Rukh Khan's fans for seeking prime-time slots for Bengali cinema ahead of King. The veteran says he has spoken to SRK.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.02
+      "time_sec": 15.08
     },
     {
       "category": "Entertainment",
-      "title": "Michael Bolton shares a new health update 3 years after his brain cancer diagnosis",
-      "url": "https://timesofindia.indiatimes.com/entertainment/english/music/news/michael-boltons-health-update-3-years-after-brain-cancer-diagnosis-the-singer-is-really-not-doing-well-after-fighting-brain-cancer/articleshow/136911446.cms",
-      "published": "2026-12-21T11:01:12+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136911525,imgsize-82902.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136911446.cms\" />Reports say Michael Bolton\u2019s health has declined since his glioblastoma diagnosis, and he lives in Connecticut with daughter Taryn. Daughters Isa and Holly reportedly visit often, while friends have struggled to see him because his daughters limit access as his condition worsens.",
+      "title": "Salman Khan's 'Monster' to book December 2027 release?",
+      "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/salman-khans-monster-to-drop-eid-release-for-december-2027-debut-could-clash-with-avengers-secret-wars-or-ahaan-panday-and-aneet-paddas-film-reports/articleshow/136940957.cms",
+      "published": "2026-12-22T11:32:11+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136941078,imgsize-266991.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136940957.cms\" />Salman Khan\u2019s upcoming film Monster may target December 2027 after reportedly moving away from its planned Eid release. Directed by Vamshi Paidipally, the action drama stars Nayanthara opposite Salman and is backed by producer Dil Raju.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.02
+      "time_sec": 15.04
     }
   ]
 }
