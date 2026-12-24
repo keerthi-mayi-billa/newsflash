@@ -1,87 +1,87 @@
 {
-  "generated_at": "2026-12-23T06:27:55",
+  "generated_at": "2026-12-24T06:37:19",
   "model": "facebook/bart-large-cnn (HuggingFace API)",
   "total": 28,
   "articles": [
     {
       "category": "Top Stories",
-      "title": "\u2018Am talking about car\u2019: Udhayanidhi's \u2018double-meaning\u2019 jibe at CM Vijay triggers backlash",
-      "url": "https://timesofindia.indiatimes.com/india/i-am-talking-about-the-car-udhayanidhi-stalins-double-meaning-jibe-at-cm-vijay-over-mlas-suv-triggers-backlash/articleshow/136971448.cms",
-      "published": "Wed, 23 Dec 2026 11:27:21 +0530",
-      "image_url": "https://static.toiimg.com/photo/msid-136971680,imgsize-96060.cms",
+      "title": "Indian woman goes missing during scuba diving excursion off Thailand's Pattaya coast",
+      "url": "https://timesofindia.indiatimes.com/world/south-asia/indian-woman-goes-missing-during-scuba-diving-excursion-off-thailands-pattaya-coast/articleshow/137002729.cms",
+      "published": "Thu, 24 Dec 2026 10:12:08 +0530",
+      "image_url": "https://static.toiimg.com/photo/msid-137003017,imgsize-88484.cms",
+      "summary": "Indian tourist Saranya Ravichandiran remained missing six days after disappearing during a scuba dive off Pattaya. Search teams deployed boats, drones and divers to search underwater, at sea and from the air.",
+      "model": "facebook/bart-large-cnn (HuggingFace API)",
+      "time_sec": 15.14
+    },
+    {
+      "category": "Top Stories",
+      "title": "'If someone does wrong, will call it out': Priyanka defends 'gaddar' jab as allies fume",
+      "url": "https://timesofindia.indiatimes.com/india/if-someone-does-wrong-we-will-call-it-out-priyanka-defends-gaddar-remark-as-congress-allies-hit-back/articleshow/137004435.cms",
+      "published": "Thu, 24 Dec 2026 11:21:11 +0530",
+      "image_url": "https://static.toiimg.com/photo/msid-137004500,imgsize-121584.cms",
       "summary": "",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
       "time_sec": 0.0
     },
     {
       "category": "Top Stories",
-      "title": "India create history vs SL, leave Pakistan behind with record-breaking T20I feat",
-      "url": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/india-create-history-against-sri-lanka-leave-pakistan-behind-with-record-breaking-t20i-feat/articleshow/136970834.cms",
-      "published": "Wed, 23 Dec 2026 11:33:41 +0530",
-      "image_url": "https://static.toiimg.com/photo/msid-136971711,imgsize-139912.cms",
-      "summary": "India defeated Sri Lanka by five wickets in Rajkot, earning its 25th T20I win against one opponent. Axar Patel took four wickets for 26 runs, restricting Sri Lanka to 168 for eight in the opening match.",
+      "title": "World Rapid &amp; Blitz: Can India find medal hopefuls beyond Humpy, Harika, Vaishali?",
+      "url": "https://timesofindia.indiatimes.com/sports/chess/world-rapid-blitz-chess-can-india-find-medal-hopefuls-beyond-koneru-humpy-harika-dronavalli-vaishali/articleshow/137003772.cms",
+      "published": "Thu, 24 Dec 2026 11:13:07 +0530",
+      "image_url": "https://static.toiimg.com/photo/msid-137004280,imgsize-118589.cms",
+      "summary": "As the world\u2019s top female chess players gather in Istanbul for the World Rapid and Blitz Championships, India\u2019s strongest women prepare to challenge reigning champions and international favourites. Led by experienced Grandmasters Harika Dronavalli, Koneru Humpy and Vaishali Rameshbabu, India also looks to rising stars like Savitha Shri for a breakthrough.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.13
+      "time_sec": 15.1
     },
     {
       "category": "Top Stories",
-      "title": "SP-Cong seat tussle sees familiar troubleshooter in action: Priyanka Gandhi Vadra",
-      "url": "https://timesofindia.indiatimes.com/india/sp-congress-seat-sharing-tussle-in-up-sees-a-familiar-troubleshooter-in-action-priyanka-gandhi-vadra/articleshow/136952196.cms",
-      "published": "Tue, 22 Dec 2026 19:09:02 +0530",
-      "image_url": "https://static.toiimg.com/photo/msid-136953381,imgsize-1094704.cms",
-      "summary": "After weeks of deadlock over seat sharing for the 2027 Uttar Pradesh assembly elections, the SP and Congress appear close to reaching an agreement, with Priyanka Gandhi Vadra playing a key role. As the Congress struggles to manage its regional allies, the latest breakthrough highlights Priyanka's growing importance as the party's troubleshooter, both in alliance negotiations and internal crises..",
+      "title": "HPV isn\u2019t just a cervical cancer virus: Doctors explain what else the virus can affect",
+      "url": "https://timesofindia.indiatimes.com/health/hpv-isnt-just-a-cervical-cancer-virus-doctors-explain-what-else-the-virus-can-affect/articleshow/137003543.cms",
+      "published": "Thu, 24 Dec 2026 10:38:36 +0530",
+      "image_url": "https://static.toiimg.com/photo/msid-137003578,imgsize-1681289.cms",
+      "summary": "HPV affects people of all genders, causing cancers, warts, respiratory growths, and precancerous changes beyond the cervix. The virus spreads through sexual contact, may remain unnoticed for years, and includes low-risk and high-risk strains.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.17
-    },
-    {
-      "category": "Top Stories",
-      "title": "Starting Jan 19, US immigration authority changes citizenship form for Green Card holders",
-      "url": "https://timesofindia.indiatimes.com/technology/tech-news/as-starting-january-19-us-immigration-authority-changes-citizenship-form-for-green-card-holders-it-makes-a-no-rejection-promise-to-applicants-and-that-only-officers-who-have-completed-the-required-/articleshow/136969673.cms",
-      "published": "Wed, 23 Dec 2026 10:24:01 +0530",
-      "image_url": "https://static.toiimg.com/photo/msid-136969712,imgsize-71684.cms",
-      "summary": "Starting January 19, 2027, USCIS will require naturalisation applicants to use revised Form N-400. The form requests social media handles for the previous five years and email addresses for the previous ten.",
-      "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.06
+      "time_sec": 15.04
     },
     {
       "category": "India",
-      "title": "Granddaughter preserves letters of Czech resistance fighter executed by Nazis in 1942",
-      "url": "https://timesofindia.indiatimes.com/world/us/a-czech-resistance-fighter-wrote-letters-to-her-family-from-nazi-prisons-some-on-toilet-paper-decades-later-her-ohio-granddaughter-saved-the-fragile-pages-from-being-destroyed-and-donated-them-to-an-iowa-museum/articleshow/136943626.cms",
-      "published": "2026-12-23T11:15:00+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136945148,imgsize-34028.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136943626.cms\" />Czech resistance fighter Miloslava Gschwindova wrote letters to her family while imprisoned by the Nazis before her execution in 1942. Decades later, her granddaughter Colette Gschwind refused to destroy the documents and donated them to a museum in Iowa, preserving a part of her family's history..",
-      "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.11
-    },
-    {
-      "category": "India",
-      "title": "Just 5% of US neighbourhoods get 37% of FEMA aid; 22 million face flood risk",
-      "url": "https://timesofindia.indiatimes.com/world/us/just-5-of-us-neighbourhoods-account-for-37-of-federal-disaster-aid-22-million-people-live-in-these-flood-hotspots-covering-most-of-orlando-baton-rouge-jacksonville-and-tampa-metros/articleshow/136969773.cms",
-      "published": "2026-12-23T10:35:13+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136969895,imgsize-2120293.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136969773.cms\" />",
+      "title": "US Army veteran finally earns University of Miami degree 68 years later",
+      "url": "https://timesofindia.indiatimes.com/world/us/a-us-army-veteran-left-the-university-of-miami-without-receiving-his-degree-in-1961-after-being-called-to-military-service-68-years-later-an-unexpected-effort-to-revisit-his-unfinished-education-helped-him-fulfil-a-lifelong-academic-goal/articleshow/137004371.cms",
+      "published": "2026-12-24T11:22:02+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-137004562,imgsize-1220340.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137004371.cms\" />",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
       "time_sec": 0.0
     },
     {
       "category": "India",
-      "title": "British teen quits school before GCSEs and builds a $14 million AI startup",
-      "url": "https://timesofindia.indiatimes.com/world/uk/british-teenager-left-school-before-completing-his-gcses-to-build-an-ai-assistant-at-17-toby-brown-has-raised-1-million-and-secured-a-place-on-huruns-2026-uk-under25s-list-with-his-startup-valued-at-14-million/articleshow/136969335.cms",
-      "published": "2026-12-23T10:09:35+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136969566,imgsize-1376223.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136969335.cms\" />",
+      "title": "Hasina plans return: Rattled B'desh halts Indian cargo trains, puts army on alert",
+      "url": "https://timesofindia.indiatimes.com/world/south-asia/sheikh-hasina-plans-return-bangladesh-halts-indian-cargo-trains-pm-rahman-asks-army-to-be-ready/articleshow/137003793.cms",
+      "published": "2026-12-24T11:07:15+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-137004120,imgsize-110030.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137003793.cms\" />Amid rising unrest, Bangladesh suspended freight services on the Darshana\u2013Gede route with India through December 31 and prohibited wagons and locomotives, though Dhaka suggested operations might restart earlier. Ex-PM Sheikh Hasina\u2019s announced return, after her 2024 flight to India, sharpened tensions; diplomats were briefed as violence claimed eleven lives and PM Tarique Rahman vowed to stand firm on security..",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 0.0
+      "time_sec": 15.12
     },
     {
       "category": "India",
-      "title": "Tamil Nadu-born scientist Rajan Natarajan wins lifetime achievement award in the US",
-      "url": "https://timesofindia.indiatimes.com/world/us/an-indian-origin-scientist-from-a-tamil-nadu-village-became-marylands-deputy-secretary-of-state-rajan-natarajan-later-founded-a-firm-that-added-60-staff-in-under-four-years-and-has-now-won-a-lifetime-award/articleshow/136942317.cms",
-      "published": "2026-12-23T10:10:00+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136942512,imgsize-37815.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136942317.cms\" />After bioscience research, Rajan Natarajan entered Maryland public service, serving as deputy secretary of state for policy and backing small businesses. He founded Global Alliant, which added 60 employees in under four years and pursued contracts through certification programmes.",
+      "title": "Orphaned Florida panther cub who lost a leg finds a companion at zoo",
+      "url": "https://timesofindia.indiatimes.com/science/wildlife/meet-miccochoobe-the-orphaned-florida-panther-who-lost-her-front-left-leg-after-being-hit-by-a-car-the-five-month-old-survivor-has-now-been-introduced-to-peppercorn-another-rescued-cub-at-a-florida-zoo/articleshow/137003527.cms",
+      "published": "2026-12-24T11:06:00+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-137003671,imgsize-128170.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137003527.cms\" />After her mother died in a collision, panther cub Miccochoobe was struck by a vehicle and had a front leg amputated. Wildlife officials brought her to the Central Florida Zoo, where she has cleared quarantine and is meeting cub Peppercorn as staff monitor them.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.05
+      "time_sec": 15.08
+    },
+    {
+      "category": "India",
+      "title": "Christmas Eve Supermoon: Full Moon nears Earth after sunset; skywatchers can view it unaided",
+      "url": "https://timesofindia.indiatimes.com/science/space/christmas-supermoon-2026-how-to-watch-the-closest-full-moon-since-january-2018-tonight-as-it-rises-in-the-east-around-sunset-on-christmas-eve-with-no-telescope-needed-and-it-wont-be-this-close-again-until-2028/articleshow/137001646.cms",
+      "published": "2026-12-24T11:04:00+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-137001690,imgsize-976237.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137001646.cms\" />The Cold Moon reaches peak illumination at 6:58 am IST on December 24, marking 2026\u2019s final full Moon. It will pass about 356,740 kilometres from Earth before reaching perigee later, making it a supermoon and the closest full Moon since January 2018.",
+      "model": "facebook/bart-large-cnn (HuggingFace API)",
+      "time_sec": 15.1
     },
     {
       "category": "Technology",
@@ -121,47 +121,47 @@
       "image_url": "https://static.toiimg.com/photo/msid-108562767,imgsize-729272.cms",
       "summary": "The TOI Tech Desk is a dedicated team of journalists committed to delivering the latest and most relevant news from the world of technology to readers of The Times of India. TOI Tech Desk\u00e2\u0080\u0099s news coverage spans a wide spectrum across gadget launches, gadget reviews, trends, in-depth analysis, exclusive reports and breaking stories that impact technology and the digital universe.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.04
+      "time_sec": 15.07
     },
     {
       "category": "Business",
-      "title": "Stock market today: Sensex plunges 250 points, Nifty50 opens below 25,400",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/sensex-stock-market-today-23-december-2026-live-updates-nse-bse-gift-nifty-50-top-gainers-losers-mcx-stocks-in-focus-market-news/liveblog/136967601.cms",
-      "published": "2026-12-23T07:22:53+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136967601,imgsize-138504.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136967601.cms\" />",
+      "title": "UP adds 5,700 km of rail tracks in 12 years, Switzerland has 5,500 kilometres: Vaishnaw",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/india-adds-over-36000-km-of-railway-tracks-in-a-decade-while-uttar-pradesh-alone-gets-5700-km-in-12-years-says-ashwini-vaishnaw-the-minister-compares-the-states-expansion-to-switzerlands-entire-5500-km-railway-network/articleshow/136975219.cms",
+      "published": "2026-12-24T10:10:00+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136989557,imgsize-370074.cms",
+      "summary": "Railway Minister Ashwini Vaishnaw also said that approximately 5,700 kilometres of railway tracks had been laid across Uttar Pradesh over the past 12 years. To illustrate the scale of this expansion by Indian Railways, he compared this with the length with Switzerland's railway network, which spans around 5,500 kilometres in length..",
+      "model": "facebook/bart-large-cnn (HuggingFace API)",
+      "time_sec": 15.05
+    },
+    {
+      "category": "Business",
+      "title": "Which stocks should you buy on December 24, 2026?",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/top-stock-recommendations-for-december-24-2026-exide-industries-tata-consumer-products-fortis-healthcare-best-stocks-to-buy-today/articleshow/137002041.cms",
+      "published": "2026-12-24T09:23:47+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-137002074,imgsize-720683.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137002041.cms\" />Top stock market recommendations: Exide Industries, Tata Consumer Products, and Fortis Healthcare are the top stocks to buy today on December 24, 2026, according to Aakash K Hindocha, Vice President - Research, Nuvama Professional Clients Group/Nuvama Wealth..",
+      "model": "facebook/bart-large-cnn (HuggingFace API)",
+      "time_sec": 15.11
+    },
+    {
+      "category": "Business",
+      "title": "Oil prices continue to fall as Trump rules out immediate military action against Iran",
+      "url": "https://timesofindia.indiatimes.com/business/international-business/oil-prices-continue-to-fall-as-trump-rules-out-immediate-military-action-against-iran/articleshow/137000594.cms",
+      "published": "2026-12-24T07:30:03+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-137000631,imgsize-845348.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137000594.cms\" />Markets faced competing signals as oil slipped: Trump\u2019s rejection of military action against Iran eased immediate supply fears, but attacks on Saudi energy sites and three tankers near Iraq\u2019s Basra port kept regional risks in focus. Brent and WTI had already dropped over 3% Wednesday.",
+      "model": "facebook/bart-large-cnn (HuggingFace API)",
+      "time_sec": 15.12
+    },
+    {
+      "category": "Business",
+      "title": "In a first, private sector executive to helm BSNL",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/in-a-first-private-sector-executive-to-helm-bsnl/articleshow/137000596.cms",
+      "published": "2026-12-24T07:26:10+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-137000610,imgsize-19396.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137000596.cms\" />",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
       "time_sec": 0.0
-    },
-    {
-      "category": "Business",
-      "title": "SME IPOs: Application value halved",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/sme-ipos-application-value-halved/articleshow/136967731.cms",
-      "published": "2026-12-23T08:26:13+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136967754,imgsize-35272.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136967731.cms\" />",
-      "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 0.0
-    },
-    {
-      "category": "Business",
-      "title": "What are the top stocks to buy on December 23, 2026?",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/top-stock-recommendations-for-december-23-2026-titan-company-infosys-avanti-feeds-best-stocks-to-buy-today/articleshow/136967706.cms",
-      "published": "2026-12-23T08:25:25+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136967743,imgsize-741864.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136967706.cms\" />Stock market recommendations: Titan Company, Infosys, and Avanti Feeds are the top stocks identified by Mehul Kothari, DVP of Technical Research at Anand Rathi Shares as buy calls for today, December 23, 2026..",
-      "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.19
-    },
-    {
-      "category": "Business",
-      "title": "Gold loan auction notices rise as gold crashes 35%; govt urges lenders not to rush",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/gold-prices-head-for-their-steepest-annual-fall-since-2013-after-plunging-35-from-januarys-peak-gold-loan-borrowers-face-auction-notices-on-pledged-jewellery-even-without-missed-repayments-as-lenders-seek-additional-collateral-and-the-government-urges-banks-not-to-rush-into-selling-gold/articleshow/136967304.cms",
-      "published": "2026-12-23T09:01:00+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136967602,imgsize-638584.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136967304.cms\" />The gold price rally allowed borrowers to take larger loans against their jewellery, but the subsequent correction has weakened the security backing those borrowings. Gold prices have dropped 35% from their January peak and are heading towards their steepest annual decline since 2013.",
-      "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.04
     },
     {
       "category": "Sports",
@@ -171,7 +171,7 @@
       "image_url": "https://static.toiimg.com/photo/msid-55231018,imgsize-115793.cms",
       "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/55230517.cms\" />\"Tickets worth Rupees 52,36,000 were unsold. Why all the tickets were not sold-out? DDCA started online ticket sale quite late that too without proper advertisement,\" Khanna claimed in a media release..",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.05
+      "time_sec": 15.11
     },
     {
       "category": "Sports",
@@ -181,7 +181,7 @@
       "image_url": "https://static.toiimg.com/photo/msid-55141314,imgsize-418241.cms",
       "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/55141314.cms\" />Axar Patel has become the highest placed India bowler in the latest ICC ODI rankings after breaking into the top-10 bowler's list while legspinner Amit Mishra has vaulted 25 places to enter the top-20..",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.13
+      "time_sec": 15.05
     },
     {
       "category": "Sports",
@@ -201,87 +201,87 @@
       "image_url": "https://static.toiimg.com/photo/msid-55137685,imgsize-46999.cms",
       "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/55137710.cms\" />Mishra didn't mince words when asked about the frustration of having to sit out, but added that coach Anil Kumble's tips had helped him tide over the low phase..",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
+      "time_sec": 15.11
+    },
+    {
+      "category": "Education",
+      "title": "Two months on, over 95,000 aspirants still await MH-SET 2026 results",
+      "url": "https://timesofindia.indiatimes.com/education/news/two-months-on-over-95000-aspirants-still-await-mh-set-2026-results/articleshow/137002209.cms",
+      "published": "2026-12-24T05:08:00+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136994406,imgsize-298086.cms",
+      "summary": "<a href=\"https://timesofindia.indiatimes.com/education/news/two-months-on-over-95000-aspirants-still-await-mh-set-2026-results/articleshow/137002209.cms\"><img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137002209.cms\" /></a>Over 95,000 candidates are awaiting the results of the 41st Maharashtra State Eligibility Test (MH-SET 2026), nearly two months after the examination was held on October 25. Despite the provisional answer key objection window closing on November 3, Savitribai Phule Pune University (SPPU), the state nodal agency, has yet to declare results.",
+      "model": "facebook/bart-large-cnn (HuggingFace API)",
+      "time_sec": 15.1
+    },
+    {
+      "category": "Education",
+      "title": "SSC Stenographer Grade C, D result 2026 released at ssc.gov.in; 24,410 candidates qualify for Skill Test: Check direct link to download",
+      "url": "https://timesofindia.indiatimes.com/education/news/ssc-stenographer-grade-c-d-result-2026-released-at-ssc-gov-in-24410-candidates-qualify-for-skill-test-direct-link-to-download-here/articleshow/136988449.cms",
+      "published": "2026-12-23T20:39:01+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136988602,imgsize-74956.cms",
+      "summary": "<a href=\"https://timesofindia.indiatimes.com/education/news/ssc-stenographer-grade-c-d-result-2026-released-at-ssc-gov-in-24410-candidates-qualify-for-skill-test-direct-link-to-download-here/articleshow/136988449.cms\"><img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136988449.cms\" /></a>SSC has declared Stenographer Grade C and Grade D results, shortlisting candidates for skill tests. The commission conducted the examination between September ninth and twelfth, 2026, at centres across India.",
+      "model": "facebook/bart-large-cnn (HuggingFace API)",
+      "time_sec": 15.13
+    },
+    {
+      "category": "Education",
+      "title": "SEBI Grade A recruitment 2026: Short notification out for 184 Assistant Manager posts; check eligibility and how to apply",
+      "url": "https://timesofindia.indiatimes.com/education/news/sebi-grade-a-recruitment-2026-short-notification-out-for-184-assistant-manager-posts-check-eligibility-and-how-to-apply/articleshow/136986303.cms",
+      "published": "2026-12-23T20:18:13+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136988021,imgsize-4060048.cms",
+      "summary": "<a href=\"https://timesofindia.indiatimes.com/education/news/sebi-grade-a-recruitment-2026-short-notification-out-for-184-assistant-manager-posts-check-eligibility-and-how-to-apply/articleshow/136986303.cms\"><img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136986303.cms\" /></a>SEBI will recruit 184 Officer Grade A posts across seven streams, with details due January 29, 2027. Candidates may apply online, and qualifications differ by stream, covering degrees, postgraduate study and professional credentials.",
+      "model": "facebook/bart-large-cnn (HuggingFace API)",
       "time_sec": 15.07
     },
     {
       "category": "Education",
-      "title": "University of Tokyo UTRIP 2027: Indian BSc and BTech students have just 2 days left to apply for its 6-week summer research internship in Japan; students with 8 years of English-medium education can skip IELTS and TOEFL",
-      "url": "https://timesofindia.indiatimes.com/education/news/university-of-tokyo-utrip-2027-indian-bsc-and-btech-students-have-just-2-days-left-to-apply-for-its-6-week-summer-research-internship-in-japan-students-with-8-years-of-english-medium-education-can-skip-ielts-and-toefl/articleshow/136970194.cms",
-      "published": "2026-12-23T10:40:14+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136969937,imgsize-100623.cms",
-      "summary": "<a href=\"https://timesofindia.indiatimes.com/education/news/university-of-tokyo-utrip-2027-indian-bsc-and-btech-students-have-just-2-days-left-to-apply-for-its-6-week-summer-research-internship-in-japan-students-with-8-years-of-english-medium-education-can-skip-ielts-and-toefl/articleshow/136970194.cms\"><img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136970194.cms\" /></a>The University of Tokyo has invited applications for its 2027 Summer Research Internship Program (UTRIP), a six-week, full-time research opportunity for international undergraduate students in natural sciences. Indian students can apply by December 25, 2026, with an English proficiency test waiver available for those educated continuously in English for eight years.",
+      "title": "The portrait of a 10-year-old Ukrainian boy at his school desk after surviving a Russian bombing and undergoing 36 surgeries wins UNICEF Photo of the Year 2026",
+      "url": "https://timesofindia.indiatimes.com/education/news/the-portrait-of-a-10-year-old-ukrainian-boy-at-his-school-desk-after-surviving-a-russian-bombing-and-undergoing-36-surgeries-wins-unicef-photo-of-the-year-2026/articleshow/136982797.cms",
+      "published": "2026-12-23T18:41:37+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-136985301,imgsize-728532.cms",
+      "summary": "<a href=\"https://timesofindia.indiatimes.com/education/news/the-portrait-of-a-10-year-old-ukrainian-boy-at-his-school-desk-after-surviving-a-russian-bombing-and-undergoing-36-surgeries-wins-unicef-photo-of-the-year-2026/articleshow/136982797.cms\"><img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136982797.cms\" /></a>Ten-year-old Roman survived a Russian attack on a Vinnytsia hospital that killed his mother, then endured 36 operations. His portrait, by French photographer Ga\u00eblle Girbes, has been named UNICEF Germany Photo of the Year 2026..",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.07
-    },
-    {
-      "category": "Education",
-      "title": "Andhra CM Chandrababu Naidu announces 3,000 teacher posts, smart boards and AI tutors for government schools",
-      "url": "https://timesofindia.indiatimes.com/education/news/andhra-cm-chandrababu-naidu-announces-3000-teacher-posts-smart-boards-and-ai-tutors-for-government-schools/articleshow/136969161.cms",
-      "published": "2026-12-23T10:30:13+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136969212,imgsize-105224.cms",
-      "summary": "<a href=\"https://timesofindia.indiatimes.com/education/news/andhra-cm-chandrababu-naidu-announces-3000-teacher-posts-smart-boards-and-ai-tutors-for-government-schools/articleshow/136969161.cms\"><img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136969161.cms\" /></a>Andhra Pradesh Chief Minister N Chandrababu Naidu has announced the recruitment of 3,000 teachers in government schools from June 2027. He also said AI-based tutors and smart boards would be introduced to strengthen classroom learning.",
-      "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.06
-    },
-    {
-      "category": "Education",
-      "title": "OICL AO Recruitment 2026: Short notice released for 596 vacancies, applications open December 29",
-      "url": "https://timesofindia.indiatimes.com/education/news/oicl-ao-recruitment-2026-short-notice-released-for-596-vacancies-applications-open-december-29/articleshow/136968620.cms",
-      "published": "2026-12-23T09:37:29+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136968654,imgsize-258475.cms",
-      "summary": "<a href=\"https://timesofindia.indiatimes.com/education/news/oicl-ao-recruitment-2026-short-notice-released-for-596-vacancies-applications-open-december-29/articleshow/136968620.cms\"><img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136968620.cms\" /></a>OICL AO Recruitment 2026: The Oriental Insurance Company Limited (OICL) has announced 596 Administrative Officer Scale-I vacancies through its recruitment notice dated December 23, 2026. The vacancies include 200 Generalist and 396 Specialist posts, including backlog positions.",
-      "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.06
-    },
-    {
-      "category": "Education",
-      "title": "UPTET 2026: Last date to apply today for primary and upper primary teacher eligibility test",
-      "url": "https://timesofindia.indiatimes.com/education/news/uptet-2026-last-date-to-apply-today-for-primary-and-upper-primary-teacher-eligibility-test/articleshow/136967777.cms",
-      "published": "2026-12-23T08:36:08+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136967898,imgsize-133215.cms",
-      "summary": "<a href=\"https://timesofindia.indiatimes.com/education/news/uptet-2026-last-date-to-apply-today-for-primary-and-upper-primary-teacher-eligibility-test/articleshow/136967777.cms\"><img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136967777.cms\" /></a>UPTET 2026 registration: The Uttar Pradesh Education Service Selection Commission (UPESSC) will close the UPTET 2026 application and fee payment window today, December 23. Candidates seeking eligibility to teach Classes 1 to 8 can apply through the official website after completing One Time Registration.",
-      "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.04
+      "time_sec": 15.09
     },
     {
       "category": "Entertainment",
-      "title": "Beparwah: Makers unveil Ahaan Panday\u2019s character poster",
-      "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/beparwah-poster-ahaan-pandays-intense-first-character-look-gets-revealed-on-his-birthday-film-yo-hit-screens-on-march-26-2027/articleshow/136971641.cms",
-      "published": "2026-12-23T11:33:17+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136971736,imgsize-399419.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136971641.cms\" />Ahaan Panday\u2019s intense first character poster from \u2018Beparwah\u2019 was unveiled on his birthday. Directed by Ali Abbas Zafar and co-starring Sharvari, the YRF romantic action drama releases on March 26, 2027.",
+      "title": "King Movie Review and Release Live Updates",
+      "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/king-movie-review-release-live-update-shah-rukh-khan-deepika-padukone-abhishek-bachchan-suhana_khan-king-review-and-box-office-collection/liveblog/137000354.cms",
+      "published": "2026-12-24T06:24:43+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-137000354,imgsize-156460.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137000354.cms\" />",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.06
+      "time_sec": 0.0
     },
     {
       "category": "Entertainment",
-      "title": "\u2018RC17\u2019: Ram Charan-Sukumar film shoot reportedly delayed to March 2027",
-      "url": "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/rc17-ram-charan-and-sukumar-push-shooting-schedule-to-march-2027-pre-production-underway-report/articleshow/136971318.cms",
-      "published": "2026-12-23T11:25:42+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136971431,imgsize-128827.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136971318.cms\" />Ram Charan and Sukumar will reunite for RC17, with filming reportedly set to begin in March 2027. The schedule shifted from December 2026 to January, and now March, as Sukumar extends pre-production.",
+      "title": "Aryan Khan to make acting debut with dad Shah Rukh Khan?",
+      "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/aryan-khan-makes-big-screen-debut-with-dad-shah-rukh-khan-king-post-credit-scene-hints-at-father-son-clash-in-sequel/articleshow/137005331.cms",
+      "published": "2026-12-24T11:50:31+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-137005394,imgsize-219403.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137005331.cms\" />Shah Rukh Khan\u2019s film King opened in cinemas on December 24, drawing attention to a reported post-credit cameo. Leaked footage reportedly shows Aryan Khan appearing, potentially introducing a storyline for a future instalment in the action franchise.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.06
+      "time_sec": 15.1
     },
     {
       "category": "Entertainment",
-      "title": "Clint Eastwood\u2019s rare pics with family go viral after his death",
-      "url": "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/clint-eastwoods-daughter-alison-shares-rare-photo-with-late-actor-after-his-death-final-pic-with-grandson-goes-viral/articleshow/136971312.cms",
-      "published": "2026-12-23T11:22:18+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136971349,imgsize-368266.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136971312.cms\" />Alison Eastwood shared a photograph with her father after his death, according to the report. The report says Clint Eastwood died aged 96 at his Carmel ranch on December 22.",
+      "title": "Anand Mahindra shares tribute for Clint Eastwood and reveals what the actor taught him",
+      "url": "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/anand-mahindra-remembers-clint-eastwood-and-his-influence-on-his-childhood-and-says-he-taught-him-to-respect-the-power-of-silence/articleshow/137005287.cms",
+      "published": "2026-12-24T11:46:30+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-137005333,imgsize-204075.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137005287.cms\" />In Mahindra\u2019s recollection, a 1964 screening of The Good, the Bad and the Ugly revealed Eastwood\u2019s impact on a generation. Many admired him as a model of masculinity and imitated his style.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.05
+      "time_sec": 15.16
     },
     {
       "category": "Entertainment",
-      "title": "Anarkali Marikar gives fitting reply to outfit trolls",
-      "url": "https://timesofindia.indiatimes.com/entertainment/malayalam/movies/news/anarkali-marikar-gives-fitting-reply-to-outfit-trolls-warns-the-outfits-i-am-planning-for-the-upcoming-shows-are-even-shorter/articleshow/136971263.cms",
-      "published": "2026-12-23T11:20:23+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-136971303,imgsize-247211.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136971263.cms\" />Following comments about her Vadakara concert outfit, Anarkali Marikar highlighted the show\u2019s enjoyable atmosphere and the audience\u2019s enthusiastic response. She said a boutique had created her costume and defended her choice, while telling critics that future performances would feature shorter outfits she would continue dancing in.",
+      "title": "'Athimanoharam' Twitter review: Mohanlal takes over SRK\u2019s 'King'",
+      "url": "https://timesofindia.indiatimes.com/entertainment/malayalam/movies/news/athimanoharam-twitter-review-mohanlal-and-tharun-moorthy-score-strong-early-buzz-against-shah-rukh-khans-king/articleshow/137004253.cms",
+      "published": "2026-12-24T11:33:08+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-137004588,imgsize-340387.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137004253.cms\" />Athimanoharam opened in cinemas today, facing Shah Rukh Khan\u2019s King in a same-day release. Viewers praised Mohanlal\u2019s performance, describing the first half as intense, emotional, and unlike Thudarum.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.04
+      "time_sec": 15.11
     }
   ]
 }
