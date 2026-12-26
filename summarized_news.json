@@ -1,87 +1,87 @@
 {
-  "generated_at": "2026-12-25T06:46:12",
+  "generated_at": "2026-12-26T06:29:15",
   "model": "facebook/bart-large-cnn (HuggingFace API)",
   "total": 28,
   "articles": [
     {
       "category": "Top Stories",
-      "title": "Birthday cake, beheading, CCTV trail: Mystery shrouds murder of Coimbatore techie",
-      "url": "https://timesofindia.indiatimes.com/city/coimbatore/birthday-cake-cctv-footage-and-headless-body-mystery-shrouds-murder-of-coimbatore-techie-swathi/articleshow/137031645.cms",
-      "published": "Fri, 25 Dec 2026 09:01:01 +0530",
-      "image_url": "https://static.toiimg.com/photo/msid-137031765,imgsize-106195.cms",
-      "summary": "Police found 24-year-old tech worker S Swathi\u2019s headless body near a Coimbatore crematorium early Thursday. CCTV showed Swathi with R Sanjay, suspected of her murder, before he later returned alone.",
+      "title": "Techie murder: Boyfriend's chilling confession to cops reveals where he dumped her head",
+      "url": "https://timesofindia.indiatimes.com/city/coimbatore/mothers-phone-call-murder-confession-and-a-lake-search-boyfriend-reveals-where-he-dumped-coimbatore-techies-head/articleshow/137054058.cms",
+      "published": "Sat, 26 Dec 2026 10:48:41 +0530",
+      "image_url": "https://static.toiimg.com/photo/msid-137054218,imgsize-112050.cms",
+      "summary": "Sanjay told police he had disposed of Swathi's head in Valankulam lake after allegedly murdering her in Coimbatore. Police in Goa and Tamil Nadu arrested Sanjay after Swathi's body was found near Singanallur on Thursday morning.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.14
+      "time_sec": 15.16
     },
     {
       "category": "Top Stories",
-      "title": "Truck driver accused in Bengal school van crash shot dead in police encounter",
-      "url": "https://timesofindia.indiatimes.com/city/kolkata/snatched-a-service-revolver-bengal-school-van-accident-accused-killed-in-police-firing-while-trying-to-flee/articleshow/137032412.cms",
-      "published": "Fri, 25 Dec 2026 10:22:39 +0530",
-      "image_url": "https://static.toiimg.com/photo/msid-137032851,imgsize-112381.cms",
-      "summary": "Truck driver Rubel Sheikh died after police said he seized an officer's revolver and fired during hospital transport. He had been arrested after a collision in Kaliganj, Nadia, that killed three people, including two children.",
-      "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.05
-    },
-    {
-      "category": "Top Stories",
-      "title": "All flights at Srinagar airport cancelled due to heavy snowfall",
-      "url": "https://timesofindia.indiatimes.com/india/all-flights-at-srinagar-airport-cancelled-due-to-heavy-snowfall/articleshow/137033300.cms",
-      "published": "Fri, 25 Dec 2026 11:00:39 +0530",
-      "image_url": "https://static.toiimg.com/photo/msid-137033380,imgsize-33116.cms",
+      "title": "'Coal mafia over workers' lives': Rahul slams BJP over Meghalaya mine blast",
+      "url": "https://timesofindia.indiatimes.com/india/coal-mafia-over-workers-lives-rahul-slams-bjp-over-meghalaya-mine-blast-demands-arrests-of-mine-owners/articleshow/137054514.cms",
+      "published": "Sat, 26 Dec 2026 11:13:46 +0530",
+      "image_url": "https://static.toiimg.com/photo/msid-137054594,imgsize-1070426.cms",
       "summary": "",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
       "time_sec": 0.0
     },
     {
       "category": "Top Stories",
-      "title": "CBI brings back key Mahadev app betting accused Anil Agrawal from Dubai",
-      "url": "https://timesofindia.indiatimes.com/india/cbi-brings-back-key-mahadev-app-betting-accused-anil-agrawal-from-dubai/articleshow/137034102.cms",
-      "published": "Fri, 25 Dec 2026 11:48:48 +0530",
-      "image_url": "https://static.toiimg.com/photo/msid-137034146,imgsize-128904.cms",
+      "title": "From the UP playbook? West Bengal sees 8th police 'encounter' since July",
+      "url": "https://timesofindia.indiatimes.com/india/from-the-up-playbook-west-bengal-sees-8th-police-encounter-since-july/articleshow/137055047.cms",
+      "published": "Sat, 26 Dec 2026 11:45:11 +0530",
+      "image_url": "https://static.toiimg.com/photo/msid-137055179,imgsize-84138.cms",
       "summary": "",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
       "time_sec": 0.0
     },
     {
-      "category": "India",
-      "title": "Yuan Slides: Trump signals tighter AI chip curbs; Beijing warns of countermeasures",
-      "url": "https://timesofindia.indiatimes.com/world/china/chinas-yuan-slides-amid-growing-concerns-over-us-chip-restrictions/articleshow/137033917.cms",
-      "published": "2026-12-25T11:51:08+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-137034155,imgsize-73379.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137033917.cms\" />China\u2019s yuan weakened against the US dollar Friday as chip restrictions revived trade concerns. Wider US-China yield differences and slower export growth expectations added pressure.",
+      "category": "Top Stories",
+      "title": "Thrown out at 1am in Canada, Gujarat woman accuses husband, in-laws of dowry harassment",
+      "url": "https://timesofindia.indiatimes.com/city/ahmedabad/thrown-out-of-canada-home-at-1am-ahmedabad-woman-accuses-husband-in-laws-of-dowry-harassment/articleshow/137048214.cms",
+      "published": "Sat, 26 Dec 2026 03:36:00 +0530",
+      "image_url": "https://static.toiimg.com/photo/msid-137052930,imgsize-88632.cms",
+      "summary": "An Ahmedabad woman accused her husband and in-laws of dowry harassment and domestic violence. She alleged he demanded airport money, made her repay Rs 10 lakh in loans and took her earnings.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.08
+      "time_sec": 15.12
     },
     {
       "category": "India",
-      "title": "2,000-year-old demon head valued at \u00a3100,000 found in Heathrow passenger's case.",
-      "url": "https://timesofindia.indiatimes.com/world/middle-east/passenger-travelling-to-dubai-found-carrying-2000-year-old-demon-head-linked-to-the-exorcist-in-heathrow-suitcase-british-museum-experts-reveal-its-100000-estimated-value/articleshow/137006108.cms",
-      "published": "2026-12-25T10:59:13+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-137006180,imgsize-582314.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137006108.cms\" />",
+      "title": "Bangladesh adopts three-pronged security approach ahead of Hasina\u2019s planned return: Report",
+      "url": "https://timesofindia.indiatimes.com/world/south-asia/bangladesh-adopts-three-pronged-security-approach-ahead-of-sheikh-hasinas-planned-return-report/articleshow/137053223.cms",
+      "published": "2026-12-26T10:01:51+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-137053516,imgsize-2197692.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137053223.cms\" />Bangladesh has tightened security across the country and along its borders after ousted Prime Minister Sheikh Hasina's Awami League announced she would return from India on December 28. Police are monitoring districts, flights and routes into Dhaka, while officers are deployed throughout the capital.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 0.0
+      "time_sec": 15.12
     },
     {
       "category": "India",
-      "title": "Pet Safety Guidance: MassWildlife urges leashes and supervision; secure food and haze coyotes safely",
-      "url": "https://timesofindia.indiatimes.com/world/us/coyote-mating-season-starts-in-late-january-and-wildlife-officials-in-massachusetts-warn-that-dog-owners-should-keep-pets-leashed-and-close-because-coyotes-see-medium-and-large-dogs-as-rivals/articleshow/137002068.cms",
-      "published": "2026-12-25T10:57:53+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-137002088,imgsize-1109694.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137002068.cms\" />With coyote mating season nearing in Massachusetts, officials urge residents to leash dogs and supervise pets outdoors. From late January to early March, coyotes grow more active and protective of territory; larger dogs may be seen as rivals.",
-      "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.05
-    },
-    {
-      "category": "India",
-      "title": "Border Tensions Ahead: Soni warns Hasina\u2019s return could draw crowds; raising India-Bangladesh border risks",
-      "url": "https://timesofindia.indiatimes.com/world/rest-of-world/very-difficult-48-to-72-hours-ex-diplomat-flags-border-tensions-as-sheikh-hasina-plans-dhaka-return/articleshow/137032414.cms",
-      "published": "2026-12-25T10:21:44+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-137032790,imgsize-120686.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137032414.cms\" />Former diplomat Vidya Bhushan Soni warned Sheikh Hasina\u2019s planned return to Bangladesh could heighten tensions along the India-Bangladesh border. He said a road journey might mobilise supporters and challenge the administration.",
+      "title": "California homebuyers sue city after sewer connection cost more than doubled to $53,343",
+      "url": "https://timesofindia.indiatimes.com/world/us/four-california-homebuyers-say-they-were-quoted-24845-68-for-a-sewer-connection-before-buying-a-house-then-discovered-the-cost-was-53343-13-appeal-judges-have-allowed-their-lawsuit-against-the-city-to-continue/articleshow/137018009.cms",
+      "published": "2026-12-26T10:05:00+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-137018104,imgsize-132772.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137018009.cms\" />A California appeals court has allowed homebuyers\u2019 lawsuit against Corona to proceed, rejecting the city\u2019s anti-SLAPP motion. The buyers say they relied on a $24,845.68 city estimate when purchasing property and planning a sewer hookup, but later faced a $53,343.13 fair-share charge.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
       "time_sec": 15.09
+    },
+    {
+      "category": "India",
+      "title": "Canadian man turns down $230,000 settlement over two road accidents, wins only $71,121 in court",
+      "url": "https://timesofindia.indiatimes.com/world/canada/a-canadian-man-sought-nearly-c2-million-over-two-road-accidents-and-turned-down-a-c230000-settlement-offer-he-won-just-c71121-in-damages-and-a-judge-has-now-awarded-legal-costs-against-him/articleshow/137013847.cms",
+      "published": "2026-12-26T09:05:00+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-137014696,imgsize-193520.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137013847.cms\" />A Canadian man who sought nearly C$2 million after two road accidents received C$71,121 in damages. The British Columbia Supreme Court ruled that he should have accepted a C$230,000 settlement offer and ordered him to pay legal costs to the defendants and their insurer.",
+      "model": "facebook/bart-large-cnn (HuggingFace API)",
+      "time_sec": 15.11
+    },
+    {
+      "category": "India",
+      "title": "Bangladesh on boil: 1 killed in violence as Hasina says she will return on Dec 28",
+      "url": "https://timesofindia.indiatimes.com/world/south-asia/bnp-activist-killed-in-fresh-bangladesh-violence-after-awami-league-announces-sheikh-hasinas-december-28-return/articleshow/137052120.cms",
+      "published": "2026-12-26T08:32:12+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-137052411,imgsize-208412.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137052120.cms\" />Fresh clashes in Bangladesh left a BNP activist dead as Sheikh Hasina\u2019s announced return from India heightened political tensions. Awami League members reportedly marched with weapons and crude bombs, prompting a BNP counter-rally.",
+      "model": "facebook/bart-large-cnn (HuggingFace API)",
+      "time_sec": 15.14
     },
     {
       "category": "Technology",
@@ -121,45 +121,45 @@
       "image_url": "https://static.toiimg.com/photo/msid-108562767,imgsize-729272.cms",
       "summary": "The TOI Tech Desk is a dedicated team of journalists committed to delivering the latest and most relevant news from the world of technology to readers of The Times of India. TOI Tech Desk\u00e2\u0080\u0099s news coverage spans a wide spectrum across gadget launches, gadget reviews, trends, in-depth analysis, exclusive reports and breaking stories that impact technology and the digital universe.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.04
-    },
-    {
-      "category": "Business",
-      "title": "Woman\u2019s Rs 2.25 crore property sale draws Rs 1.57 crore tax hit; ITAT grants relief",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/woman-sells-property-for-rs-2-25-crore-but-says-sons-death-changed-plans-to-sell-it-furnished-inadvertently-claims-improvement-costs-keeps-capital-gains-in-bank-account-and-later-buys-rs-1-6-crore-house-but-taxman-denies-section-54f-relief-and-adds-rs-1-57-crore-before-itat-delhi-gives-relief/articleshow/137031609.cms",
-      "published": "2026-12-25T10:00:07+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-137031762,imgsize-718735.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137031609.cms\" />A woman sold a property for Rs 2.25 crore in January 2022. She kept the capital gains in a bank account.",
-      "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.05
-    },
-    {
-      "category": "Business",
-      "title": "Lok Sabha clears GST bills, officials to lose powers to arrest",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/lok-sabha-clears-gst-bills-officials-to-lose-powers-to-arrest/articleshow/137031558.cms",
-      "published": "2026-12-25T08:40:05+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-137031577,imgsize-150620.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137031558.cms\" />The Lok Sabha passed three GST bills to lower compliance costs and ease business burdens. They remove officers\u2019 arrest powers, raise prosecution threshold to Rs 5 crore and waive notices below Rs 10,000.",
-      "model": "facebook/bart-large-cnn (HuggingFace API)",
       "time_sec": 15.1
     },
     {
       "category": "Business",
-      "title": "October forex spends at $2.5bn, down 20% from September",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/october-forex-spends-at-2-5bn-down-20-from-september/articleshow/137031437.cms",
-      "published": "2026-12-25T08:39:54+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-137031584,imgsize-168414.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137031437.cms\" />",
+      "title": "India becomes world's third-largest renewable energy producer as capacity crosses 309 GW",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/india-becomes-worlds-third-largest-renewable-energy-producer-as-capacity-crosses-309-gw/articleshow/137053416.cms",
+      "published": "2026-12-26T09:53:13+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-137053424,imgsize-497296.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137053416.cms\" />India added 51.69 GW of renewable capacity through November, bringing total installations to 309.70 GW. Additions were up 22% year-on-year and exceeded the same period in 2025.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 0.0
+      "time_sec": 15.14
     },
     {
       "category": "Business",
-      "title": "Sensex falls 786 pts on US inflation data",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/sensex-falls-786-pts-on-us-inflation-data/articleshow/137031300.cms",
-      "published": "2026-12-25T08:25:16+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-137031401,imgsize-131574.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137031300.cms\" />",
+      "title": "AI decisions vs human authority: Economic Survey 2026-27 to focus on safety and oversight, says CEA",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/ai-decisions-vs-human-authority-economic-survey-2026-27-to-focus-on-safety-and-oversight-says-cea/articleshow/137053156.cms",
+      "published": "2026-12-26T09:37:46+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-137053227,imgsize-64948.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137053156.cms\" />The Economic Survey 2026-27 will explore AI safety, regulation and human oversight nationwide. Chief Economic Adviser V Anantha Nageswaran said rules should balance AI autonomy with human judgement, favouring comprehensive safeguards over sector-specific laws.",
+      "model": "facebook/bart-large-cnn (HuggingFace API)",
+      "time_sec": 15.13
+    },
+    {
+      "category": "Business",
+      "title": "CD sales jump 16% in US: How Taylor Swift, BTS and others are reviving the charm of compact discs",
+      "url": "https://timesofindia.indiatimes.com/business/international-business/cd-sales-jump-16-in-us-how-taylor-swift-bts-and-others-are-reviving-the-charm-of-compact-discs/articleshow/137052440.cms",
+      "published": "2026-12-26T08:52:21+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-137052496,imgsize-134754.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137052440.cms\" />CDs regained momentum in the United States in 2026, drawing younger listeners who wanted music they could own. Affordable prices, compact formats and collectible sleeves helped the format compete with vinyl and streaming.",
+      "model": "facebook/bart-large-cnn (HuggingFace API)",
+      "time_sec": 15.08
+    },
+    {
+      "category": "Business",
+      "title": "Ahead of budget, finance minister calls for self reliance",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/ahead-of-budget-finance-minister-calls-for-self-reliance/articleshow/137052316.cms",
+      "published": "2026-12-26T08:28:12+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-137052341,imgsize-117794.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137052316.cms\" />",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
       "time_sec": 0.0
     },
@@ -171,7 +171,7 @@
       "image_url": "https://static.toiimg.com/photo/msid-55231018,imgsize-115793.cms",
       "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/55230517.cms\" />\"Tickets worth Rupees 52,36,000 were unsold. Why all the tickets were not sold-out? DDCA started online ticket sale quite late that too without proper advertisement,\" Khanna claimed in a media release..",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.02
+      "time_sec": 15.13
     },
     {
       "category": "Sports",
@@ -181,7 +181,7 @@
       "image_url": "https://static.toiimg.com/photo/msid-55141314,imgsize-418241.cms",
       "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/55141314.cms\" />Axar Patel has become the highest placed India bowler in the latest ICC ODI rankings after breaking into the top-10 bowler's list while legspinner Amit Mishra has vaulted 25 places to enter the top-20..",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.06
+      "time_sec": 15.12
     },
     {
       "category": "Sports",
@@ -191,7 +191,7 @@
       "image_url": "https://static.toiimg.com/photo/msid-55137561,imgsize-493316.cms",
       "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/55137550.cms\" />TOI Sports runs the rule over the performers for India during their 3-2 ODI series win over New Zealand. A report card on the players who featured in India's first ODI series win at home in two years, over NZ across five matches..",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.06
+      "time_sec": 15.1
     },
     {
       "category": "Sports",
@@ -201,87 +201,87 @@
       "image_url": "https://static.toiimg.com/photo/msid-55137685,imgsize-46999.cms",
       "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/55137710.cms\" />Mishra didn't mince words when asked about the frustration of having to sit out, but added that coach Anil Kumble's tips had helped him tide over the low phase..",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.07
+      "time_sec": 15.11
     },
     {
       "category": "Education",
-      "title": "Planning to study in Canada in 2027? Falling visa approvals and stricter checks raise concerns for Indian students",
-      "url": "https://timesofindia.indiatimes.com/education/news/planning-to-study-in-canada-in-2027-falling-visa-approvals-and-stricter-checks-raise-concerns-for-indian-students/articleshow/137032409.cms",
-      "published": "2026-12-25T09:52:31+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-137032389,imgsize-251006.cms",
-      "summary": "<a href=\"https://timesofindia.indiatimes.com/education/news/planning-to-study-in-canada-in-2027-falling-visa-approvals-and-stricter-checks-raise-concerns-for-indian-students/articleshow/137032409.cms\"><img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137032409.cms\" /></a>Canada approved approximately 73,800 new international students in 2025, just 25% of its target, raising concerns for Indian students planning to study abroad. Indian applicant approval rates reportedly declined by more than 40%, reflecting tighter immigration policies and increased scrutiny of study permit applications.",
+      "title": "JEE Main 2027 admit card date announced: NTA to release Session 1 hall tickets at jeemain.nta.nic.in on January 13",
+      "url": "https://timesofindia.indiatimes.com/education/news/jee-main-2027-admit-card-date-announced-nta-to-release-session-1-hall-tickets-at-jeemain-nta-nic-in-on-january-13/articleshow/137043468.cms",
+      "published": "2026-12-25T22:16:02+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-137045999,imgsize-74956.cms",
+      "summary": "<a href=\"https://timesofindia.indiatimes.com/education/news/jee-main-2027-admit-card-date-announced-nta-to-release-session-1-hall-tickets-at-jeemain-nta-nic-in-on-january-13/articleshow/137043468.cms\"><img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137043468.cms\" /></a>NTA will release the JEE Main 2027 Session 1 admit card on January 13 officially. The January session examination will run from January 20 through 24, and again on January 28.",
+      "model": "facebook/bart-large-cnn (HuggingFace API)",
+      "time_sec": 15.11
+    },
+    {
+      "category": "Education",
+      "title": "NEET-PG 2026: Government considers lowering qualifying percentile amid 20,000 vacant seats",
+      "url": "https://timesofindia.indiatimes.com/education/news/neet-pg-2026-government-considers-lowering-qualifying-percentile-amid-20000-vacant-seats/articleshow/137044104.cms",
+      "published": "2026-12-25T20:55:26+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-137044302,imgsize-2116347.cms",
+      "summary": "<a href=\"https://timesofindia.indiatimes.com/education/news/neet-pg-2026-government-considers-lowering-qualifying-percentile-amid-20000-vacant-seats/articleshow/137044104.cms\"><img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137044104.cms\" /></a>Government officials are considering lowering the NEET-PG qualifying percentile to fill nearly 20,000 vacant postgraduate medical seats. The National Medical Commission and Union Health Ministry drafted the proposal, while counselling's third round remains on hold.",
+      "model": "facebook/bart-large-cnn (HuggingFace API)",
+      "time_sec": 15.08
+    },
+    {
+      "category": "Education",
+      "title": "CMAT 2027: NTA opens late registration window; candidates can apply till December 28",
+      "url": "https://timesofindia.indiatimes.com/education/news/cmat-2027-nta-opens-late-registration-window-candidates-can-apply-till-december-28/articleshow/137040394.cms",
+      "published": "2026-12-25T19:40:55+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-137042735,imgsize-285297.cms",
+      "summary": "<a href=\"https://timesofindia.indiatimes.com/education/news/cmat-2027-nta-opens-late-registration-window-candidates-can-apply-till-december-28/articleshow/137040394.cms\"><img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137040394.cms\" /></a>The NTA has opened CMAT 2027 late registration, allowing candidates to apply from December 25 through December 28. Applicants must pay an additional \u20b9500 late fee alongside the applicable examination fee when submitting their forms.",
+      "model": "facebook/bart-large-cnn (HuggingFace API)",
+      "time_sec": 15.14
+    },
+    {
+      "category": "Education",
+      "title": "CBSE to begin submission of registration data for Class 9 and 11 students from December 28",
+      "url": "https://timesofindia.indiatimes.com/education/news/cbse-to-begin-submission-of-registration-data-for-class-9-and-11-students-from-december-28/articleshow/137038085.cms",
+      "published": "2026-12-25T17:34:59+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-137040344,imgsize-147912.cms",
+      "summary": "<a href=\"https://timesofindia.indiatimes.com/education/news/cbse-to-begin-submission-of-registration-data-for-class-9-and-11-students-from-december-28/articleshow/137038085.cms\"><img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137038085.cms\" /></a>Schools will begin registering Class 9 and 11 students for 2027 board examinations on December 28, 2026. Schools must submit student details by February 1, 2027, and later provide verification slips to students.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
       "time_sec": 15.1
     },
     {
-      "category": "Education",
-      "title": "US Congress passes 20% cap on international student-athletes: What Indian sports scholarship hopefuls need to know",
-      "url": "https://timesofindia.indiatimes.com/education/news/us-congress-passes-20-cap-on-international-student-athletes-what-indian-sports-scholarship-hopefuls-need-to-know/articleshow/137032291.cms",
-      "published": "2026-12-25T09:44:08+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-137032274,imgsize-174664.cms",
-      "summary": "<a href=\"https://timesofindia.indiatimes.com/education/news/us-congress-passes-20-cap-on-international-student-athletes-what-indian-sports-scholarship-hopefuls-need-to-know/articleshow/137032291.cms\"><img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137032291.cms\" /></a>The US Congress has passed the Protect College Sports Act of 2026, introducing a 20% cap on international student-athletes per varsity team from July 1, 2029, subject to presidential approval. The provision could make college sports recruitment more competitive for Indian students seeking athletic scholarships in the US, particularly in smaller teams.",
-      "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.05
-    },
-    {
-      "category": "Education",
-      "title": "USCIS has 36,891 pending initial OPT applications: Why Indian graduates could lose months of their 12-month work authorisation while waiting for approval",
-      "url": "https://timesofindia.indiatimes.com/education/news/uscis-has-36891-pending-initial-opt-applications-why-indian-graduates-could-lose-months-of-their-12-month-work-authorisation-while-waiting-for-approval/articleshow/137032157.cms",
-      "published": "2026-12-25T09:33:22+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-137032154,imgsize-197362.cms",
-      "summary": "<a href=\"https://timesofindia.indiatimes.com/education/news/uscis-has-36891-pending-initial-opt-applications-why-indian-graduates-could-lose-months-of-their-12-month-work-authorisation-while-waiting-for-approval/articleshow/137032157.cms\"><img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137032157.cms\" /></a>A total of 36,891 initial post-completion OPT applications were awaiting USCIS approval as of September 30, 2026, raising concerns for international graduates, particularly Indians entering the US workforce. Delayed approvals can reduce the 12-month employment period available under OPT, as initial applicants cannot work before receiving their EAD.",
-      "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.1
-    },
-    {
-      "category": "Education",
-      "title": "J&amp;K Bank PO admit card 2026 released at jkb.bank.in: Check direct link to download hall ticket here",
-      "url": "https://timesofindia.indiatimes.com/education/news/jk-bank-po-admit-card-2026-released-at-jkb-bank-in-check-direct-link-to-download-hall-ticket-here/articleshow/137020010.cms",
-      "published": "2026-12-24T20:40:22+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-137020139,imgsize-283595.cms",
-      "summary": "<a href=\"https://timesofindia.indiatimes.com/education/news/jk-bank-po-admit-card-2026-released-at-jkb-bank-in-check-direct-link-to-download-hall-ticket-here/articleshow/137020010.cms\"><img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137020010.cms\" /></a>J&amp;K Bank released its 2026 Probationary Officer admit card online for candidates registered for the recruitment examination. Candidates need registration details and a password or date of birth to access and download their call letters.",
-      "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.05
-    },
-    {
       "category": "Entertainment",
-      "title": "'An attack on culture': SRK's Durga Puja fight scene in 'King' leaves social media divided",
-      "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/an-attack-on-culture-shah-rukh-khans-durga-puja-fight-scene-in-king-leaves-social-media-sharply-divided/articleshow/137033652.cms",
-      "published": "2026-12-25T11:46:49+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-137034075,imgsize-943295.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137033652.cms\" />King released December 24, and its Durga Puja action sequence drew debate online. Shah Rukh Khan fights as women in sarees carry swords and tridents during celebrations.",
-      "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.04
-    },
-    {
-      "category": "Entertainment",
-      "title": "'Asareeri' trailer: Fahadh Faasil faces strange orders",
-      "url": "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/asareeri-trailer-fahadh-faasil-faces-strange-orders-and-dangerous-situations-in-c-prem-kumars-thriller/articleshow/137033947.cms",
-      "published": "2026-12-25T11:38:10+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-137033962,imgsize-102606.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137033947.cms\" />The Asareeri trailer places Fahadh Faasil\u2019s Raja Manickam under pressure from a mysterious caller, who orders him to stay on the line and avoid speaking to anyone else. As countdowns tick and threats intensify, the instructions hint at a deeper link between the two.",
+      "title": "'King' box office collections day 2",
+      "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/king-box-office-collections-day-2-shah-rukh-khan-and-suhana-khan-thriller-sees-8-1-dip-worldwide-gross-reaches-rs-188-30-cr/articleshow/137051161.cms",
+      "published": "2026-12-26T06:04:37+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-137051170,imgsize-197224.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137051161.cms\" />King crossed Rs 50 crore in domestic net collections on its second day, earning Rs 45.25 crore on Friday. The film\u2019s India net total reached Rs 94.50 crore, while its worldwide gross climbed to Rs 188.30 crore.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
       "time_sec": 15.12
     },
     {
       "category": "Entertainment",
-      "title": "King BO Collection: SRK's film grosses Rs 99.05 cr worldwide",
-      "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/king-box-office-collection-day-1-shah-rukh-khan-and-suhana-khans-action-thriller-earns-nearly-rs-100-crore-worldwide-becomes-the-actors-third-biggest-opening-film/articleshow/137030476.cms",
-      "published": "2026-12-25T06:42:11+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-137030486,imgsize-232701.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137030476.cms\" />Shah Rukh Khan\u2019s action thriller \u2018King\u2019, directed by Siddharth Anand, opened strongly on December 24, 2026, earning Rs 49.25 crore net in India and Rs 99.05 crore gross worldwide, Sacnilk estimates. It beat \u2018Happy New Year\u2019 but trailed \u2018Jawan\u2019 and \u2018Pathaan\u2019.",
+      "title": "Mamitha Baiju eyes NEGATIVE roles",
+      "url": "https://timesofindia.indiatimes.com/entertainment/malayalam/movies/news/mamitha-baiju-eyes-antagonist-roles-irandu-vaanam-actress-says-pay-takes-a-back-seat-for-good-scripts-i-focused-more-on-enjoying-the-journey/articleshow/137054169.cms",
+      "published": "2026-12-26T10:46:56+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-137054198,imgsize-163859.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137054169.cms\" />Mamitha Baiju said she hopes to explore antagonist roles and would prioritize scripts that resonate over payment. She has not played an antagonist, though Kho Kho featured her as a schoolgirl who fought with classmates.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.1
+      "time_sec": 15.14
     },
     {
       "category": "Entertainment",
-      "title": "Chevy Chase is suffering from minor heart issue, according to his wife, Jayni Chase",
-      "url": "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/chevy-chase-is-recovering-from-heart-issue-the-wife-shares-an-update-about-the-actors-health-after-his-treatment/articleshow/137033900.cms",
-      "published": "2026-12-25T11:37:24+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-137033960,imgsize-180854.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137033900.cms\" />Jayni Chase says Chevy Chase is recovering from a heart issue and has lost weight as his appetite declined. He is spending time with family and friends and using doctor-prescribed marijuana to stimulate eating.",
+      "title": "Rashmika Mandanna says she wants to surprise audiences with \u2018Mysaa\u2019",
+      "url": "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/mysaa-will-surprise-audiences-rashmika-mandanna-says-she-wants-to-take-on-characters-she-never-thought-she-could-play/articleshow/137054155.cms",
+      "published": "2026-12-26T10:47:35+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-137054206,imgsize-77980.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137054155.cms\" />Rashmika Mandanna says her film experiences have built confidence to choose challenging roles and surprise audiences. She hopes Mysaa will reveal a different side beyond commercial films.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.07
+      "time_sec": 15.13
+    },
+    {
+      "category": "Entertainment",
+      "title": "'King' faces legal notice over THIS scene",
+      "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/king-faces-legal-notice-over-this-scene-supreme-court-advocate-amita-sachdeva-demands-removal-shah-rukh-khan-and-siddharth-anand-given-seven-days/articleshow/137053993.cms",
+      "published": "2026-12-26T10:46:58+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-137054202,imgsize-943295.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137053993.cms\" />",
+      "model": "facebook/bart-large-cnn (HuggingFace API)",
+      "time_sec": 0.0
     }
   ]
 }
