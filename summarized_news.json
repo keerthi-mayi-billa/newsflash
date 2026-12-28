@@ -1,87 +1,87 @@
 {
-  "generated_at": "2026-12-27T06:20:48",
+  "generated_at": "2026-12-28T07:14:22",
   "model": "facebook/bart-large-cnn (HuggingFace API)",
   "total": 28,
   "articles": [
     {
       "category": "Top Stories",
-      "title": "Break-up, birthday cake and a severed head: How Coimbatore techie's murder unfolded",
-      "url": "https://timesofindia.indiatimes.com/city/coimbatore/comedy-piece-last-meeting-severed-head-in-lake-how-coimbatore-techies-murder-unfolded/articleshow/137074875.cms",
-      "published": "Sun, 27 Dec 2026 10:07:59 +0530",
-      "image_url": "https://static.toiimg.com/photo/msid-137075902,imgsize-78966.cms",
-      "summary": "R Sanjay allegedly murdered and beheaded S Swathi in Coimbatore after she sought to end their relationship. Police said the pair met after Sanjay promised Swathi a gift for her birthday during their meeting on Wednesday.",
+      "title": "'They're killing people': Hasina slams Rahman govt in fiery speech near B'desh border",
+      "url": "https://timesofindia.indiatimes.com/world/south-asia/theyre-killing-people-ousted-bangladesh-pm-sheikh-hasina-slams-rahman-govt-in-first-public-appearance-in-28-months/articleshow/137099366.cms",
+      "published": "Mon, 28 Dec 2026 11:50:49 +0530",
+      "image_url": "https://static.toiimg.com/photo/msid-137099517,imgsize-156928.cms",
+      "summary": "",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.06
+      "time_sec": 0.0
     },
     {
       "category": "Top Stories",
-      "title": "Bangladesh on edge over Sheikh Hasina's return bid; claims of Pakistani snipers at border",
-      "url": "https://timesofindia.indiatimes.com/world/south-asia/bangladesh-on-edge-over-sheikh-hasinas-return-bid-claims-of-pakistani-snipers-at-border/articleshow/137074305.cms",
-      "published": "Sun, 27 Dec 2026 09:45:22 +0530",
-      "image_url": "https://static.toiimg.com/photo/msid-137074718,imgsize-227344.cms",
-      "summary": "Sheikh Hasina's Awami League party has questioned full-strength security deployment ahead of the former prime minister\u2019s proposed December 28 return to Bangladesh. It warned against treating political mobilisation as a threat and sought accountability for security forces.",
+      "title": "B'desh permits forces to use maximum force; Benapol border deserted: Report",
+      "url": "https://timesofindia.indiatimes.com/world/south-asia/bangladesh-permits-maximum-force-to-stop-awami-league-benapol-border-deserted-report/articleshow/137097028.cms",
+      "published": "Mon, 28 Dec 2026 10:07:54 +0530",
+      "image_url": "https://static.toiimg.com/photo/msid-137097096,imgsize-232376.cms",
+      "summary": "",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.08
+      "time_sec": 0.0
     },
     {
       "category": "Top Stories",
-      "title": "'SUV rammed 8 times': Man killed after asking drunk group to make way in south Delhi",
-      "url": "https://timesofindia.indiatimes.com/city/delhi/road-rage-ends-in-mans-death-2-held/articleshow/137068996.cms",
-      "published": "Sun, 27 Dec 2026 01:41:00 +0530",
-      "image_url": "https://static.toiimg.com/photo/msid-137075079,imgsize-1253301.cms",
-      "summary": "A Christmas road-rage crash killed Rahul Tanwar in Fatehpur Beri, and police arrested two men. The incident began after Rahul and Atul Sharma asked roadside drinkers to move their vehicles.",
+      "title": "'Scoreboard records victory, character defines team': Gambhir after India's series win",
+      "url": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/scoreboard-records-victory-character-defines-team-gautam-gambhirs-message-after-indias-sri-lanka-whitewash/articleshow/137097452.cms",
+      "published": "Mon, 28 Dec 2026 10:32:57 +0530",
+      "image_url": "https://static.toiimg.com/photo/msid-137097497,imgsize-27331.cms",
+      "summary": "India coach Gautam Gambhir praised the team's resilience after India swept Sri Lanka 3-0 in their T20I series. India posted 259 for six, powered by half-centuries from Vaibhav Sooryavanshi, Shreyas Iyer and Tilak Varma.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.07
+      "time_sec": 15.09
     },
     {
       "category": "Top Stories",
-      "title": "Parallax: Isro needs autonomy, not another layer of bureaucracy",
-      "url": "https://timesofindia.indiatimes.com/science/isro-needs-autonomy-not-another-layer-of-bureaucracy/articleshow/137075204.cms",
-      "published": "Sun, 27 Dec 2026 10:33:48 +0530",
-      "image_url": "https://static.toiimg.com/photo/msid-137075269,imgsize-309972.cms",
+      "title": "Shooting at US gurdwara: At least 7 people injured; suspect arrested",
+      "url": "https://timesofindia.indiatimes.com/world/us/shooting-at-california-gurdwara-7-injured-one-suspect-held/articleshow/137096085.cms",
+      "published": "Mon, 28 Dec 2026 09:19:42 +0530",
+      "image_url": "https://static.toiimg.com/photo/msid-137097130,imgsize-39368.cms",
       "summary": "",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
       "time_sec": 0.0
     },
     {
       "category": "India",
-      "title": "Hasina Extradition: Bangladesh seeks return through formal process; security tightened nationwide",
-      "url": "https://timesofindia.indiatimes.com/world/rest-of-world/bangladesh-tells-india-it-will-accept-sheikh-hasina-only-through-legal-extradition-report/articleshow/137074650.cms",
-      "published": "2026-12-27T09:50:00+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-137074841,imgsize-98266.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137074650.cms\" />Bangladesh told India it would seek Sheikh Hasina\u2019s return through formal extradition as officials reviewed security. After Rahman and Salahuddin met, agencies were directed to prevent Hasina and Awami League leaders from entering illegally.",
+      "title": "Sheikh Hasina Return Live: Hasina nears Petrapole as Bangladesh deploys army, firing kills 1; PM Rahman calls meet",
+      "url": "https://timesofindia.indiatimes.com/world/south-asia/sheikh-hasina-bangladesh-return-live-updates-awami-league-petrapole-benapole-border-security-today/liveblog/137090967.cms",
+      "published": "2026-12-28T01:28:07+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-137090967,imgsize-152912.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137090967.cms\" />",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.08
+      "time_sec": 0.0
     },
     {
       "category": "India",
-      "title": "Norfolk metal detectorist finds gold coin with unusual imagery; experts debate its authenticity",
-      "url": "https://timesofindia.indiatimes.com/world/uk/a-gold-coin-found-by-a-metal-detectorist-on-a-farm-near-norwich-was-so-unusual-that-experts-thought-it-might-be-fake-but-a-coroner-has-now-ruled-it-a-genuine-1400-year-old-anglo-saxon-shilling-and-declared-it-treasure/articleshow/137059994.cms",
-      "published": "2026-12-27T10:01:00+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-137060945,imgsize-805910.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137059994.cms\" />A metal detectorist\u2019s discovery of a gold coin in Norfolk has sparked debate over whether it dates to Anglo-Saxon times. After a Norwich hearing on December 24, 2026, coroner Johanna Thompson declared the object treasure.",
-      "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.06
-    },
-    {
-      "category": "India",
-      "title": "Cuba president says 'open to US dialogue' but draws red line on sovereignty",
-      "url": "https://timesofindia.indiatimes.com/world/rest-of-world/cuba-president-says-open-to-us-dialogue-but-draws-red-line-on-sovereignty/articleshow/137073863.cms",
-      "published": "2026-12-27T08:22:43+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-137074041,imgsize-49116.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137073863.cms\" />Cuban President Miguel D\u00edaz-Canel said Havana would pursue dialogue while defending sovereignty, socialism and Revolution. US pressure and warnings from Donald Trump have intensified tensions, though Havana acknowledged talks this year.",
-      "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.08
-    },
-    {
-      "category": "India",
-      "title": "Christmas Celebration: Nave rallied 55 businesses; 602 gifts reached children",
-      "url": "https://timesofindia.indiatimes.com/world/us/a-man-left-an-ohio-prison-with-no-home-car-or-job-after-nearly-a-decade-behind-bars-just-over-a-year-later-he-rallied-55-businesses-to-provide-602-christmas-gifts-for-families-near-his-illinois-home/articleshow/137054698.cms",
-      "published": "2026-12-27T09:01:00+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-137054732,imgsize-151120.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137054698.cms\" />After leaving prison, Chris Nave returned to Illinois without a home, car or job and set out to rebuild. He organized a free Christmas celebration at Grant Park Community Center, bringing local businesses together to provide food, activities and gifts.",
+      "title": "Ohio family loses $306,000 Tennessee home to road project; judge dismisses lawsuit after demolition",
+      "url": "https://timesofindia.indiatimes.com/world/us/an-ohio-family-bought-a-tennessee-house-for-306000-and-renovated-it-unaware-a-road-route-through-it-had-been-approved-nine-months-earlier-the-city-demolished-it-and-a-judge-has-now-dismissed-their-lawsuit/articleshow/137080525.cms",
+      "published": "2026-12-28T12:05:00+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-137080626,imgsize-200487.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137080525.cms\" />The Races bought a Pigeon Forge home in 2022, unaware officials had approved a road route. In 2024, the city condemned the property for the Westside Connector, took possession and demolished it.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
       "time_sec": 15.07
+    },
+    {
+      "category": "India",
+      "title": "Sock Drive Ends After 10 Years: Aiden Silverton ends campaign after 20,836 items; hopes to keep helping others",
+      "url": "https://timesofindia.indiatimes.com/world/us/at-7-a-kentucky-boy-spent-40-of-his-paper-route-money-on-socks-after-seeing-a-homeless-man-with-holes-in-his-and-10-winters-later-the-17-year-old-has-collected-more-than-20000-items-for-people-in-need/articleshow/137075595.cms",
+      "published": "2026-12-28T12:03:29+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-137075619,imgsize-1355527.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137075595.cms\" />After seeing a homeless man's torn sock in Kentucky, Aiden Silverton began gathering supplies. His family matched his first $40 contribution, and neighbors soon joined.",
+      "model": "facebook/bart-large-cnn (HuggingFace API)",
+      "time_sec": 15.09
+    },
+    {
+      "category": "India",
+      "title": "20-year-old deed found in mother's safe fails to secure Minnesota family home",
+      "url": "https://timesofindia.indiatimes.com/world/us/a-minnesota-man-discovered-a-20-year-old-property-deed-in-his-late-mothers-safe-after-her-death-it-named-four-family-members-as-equal-owners-of-a-house-but-judges-ruled-it-had-never-legally-transferred-ownership/articleshow/137098688.cms",
+      "published": "2026-12-28T11:38:39+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-137098825,imgsize-1308881.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137098688.cms\" />",
+      "model": "facebook/bart-large-cnn (HuggingFace API)",
+      "time_sec": 0.0
     },
     {
       "category": "Technology",
@@ -121,47 +121,47 @@
       "image_url": "https://static.toiimg.com/photo/msid-108562767,imgsize-729272.cms",
       "summary": "The TOI Tech Desk is a dedicated team of journalists committed to delivering the latest and most relevant news from the world of technology to readers of The Times of India. TOI Tech Desk\u00e2\u0080\u0099s news coverage spans a wide spectrum across gadget launches, gadget reviews, trends, in-depth analysis, exclusive reports and breaking stories that impact technology and the digital universe.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
+      "time_sec": 15.07
+    },
+    {
+      "category": "Business",
+      "title": "India's IPO market hits record high in 2026; Rs 3.5 lakh crore pipeline for 2027",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/indias-ipo-market-hits-record-high-in-2026-rs-3-5-lakh-crore-pipeline-for-2027/articleshow/137099369.cms",
+      "published": "2026-12-28T11:50:50+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-137099465,imgsize-138328.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137099369.cms\" />India\u2019s IPO market raised a record Rs 1.97 lakh crore through 138 mainboard issues in 2026, with domestic participation providing support. Jio and NSE raised Rs 52,782 crore, while fresh issues and shareholder sales contributed almost equally.",
+      "model": "facebook/bart-large-cnn (HuggingFace API)",
+      "time_sec": 15.06
+    },
+    {
+      "category": "Business",
+      "title": "Gold price prediction: Where is gold headed in December 28, 2026 week?",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/gold-price-prediction-today-what-is-the-gold-rate-outlook-for-december-28-2026-week-should-you-buy-or-sell-mcx-gold-us-iran-war-middle-east-us-fed-rate-hike/articleshow/137099260.cms",
+      "published": "2026-12-28T11:43:06+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-137099315,imgsize-736216.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137099260.cms\" />Gold price prediction today: The recent price action suggests consolidation after a sharp correction, rather than a confirmed reversal. Immediate support is around Rs 1,23,000-Rs 1,22,000, followed by Rs 1,20,000.",
+      "model": "facebook/bart-large-cnn (HuggingFace API)",
       "time_sec": 15.09
     },
     {
       "category": "Business",
-      "title": "Crypto firm Coinbase hacked, attackers steal 'corporate cash' by exploiting system bug",
-      "url": "https://timesofindia.indiatimes.com/business/international-business/crypto-exchange-coinbase-hacked-attackers-steal-corporate-cash-by-exploiting-system-bug/articleshow/137074577.cms",
-      "published": "2026-12-27T09:24:54+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-137074617,imgsize-55060.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137074577.cms\" />Coinbase said attackers exploited a deposit bug to steal corporate funds, without affecting customers or operations. Jeff Lunglhofer said the vulnerability was fixed, and Coinbase pursued the attackers while seeking recovery.",
+      "title": "Rupee slips to 93.10 against US dollar as strong greenback, weak equities weigh",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/rupee-slips-to-93-10-against-us-dollar-as-strong-greenback-weak-equities-weigh/articleshow/137097824.cms",
+      "published": "2026-12-28T10:47:50+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-137097981,imgsize-58470.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137097824.cms\" />The rupee fell nine paise to 93.10 against the dollar as global and domestic pressures weighed. Dollar strength, higher US Treasury yields, tight liquidity, Middle East tensions and holiday trading added strain.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.07
+      "time_sec": 15.12
     },
     {
       "category": "Business",
-      "title": "Petrol pump owner reports Rs 39.64L income, taxman raises it to Rs 60.73L; what ITAT said",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/a-petrol-pump-owner-who-declared-rs-39-64-lakh-income-saw-his-assessed-income-rise-to-rs-60-73-lakh-after-the-taxman-disallowed-rs-21-08-lakh-in-staff-food-and-labour-costs-itat-bangalore-grants-relief-after-considering-his-ledger-extracts-sample-vouchers-and-audited-books/articleshow/137042685.cms",
-      "published": "2026-12-27T11:01:00+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-137043946,imgsize-630141.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137042685.cms\" />A man had a petrol pump in Bangalore and in July 2023 he filed his income tax return (ITR), reporting a total income of Rs 39.64 lakh from the sale of petrol and diesel. Among the expenses claimed in the return were Rs 5.08 lakh that he claimed were spent on providing food, tea, coffee and snacks to employees..",
+      "title": "Stealing blankets, linen or damaging train seats? Get ready to pay steep fines",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/railways-amendment-bill-proposes-rs-2000-fine-for-taking-blankets-and-linen-rs-3000-for-damaging-seats-and-stone-pelting-offenders-who-fail-to-pay-could-face-jail-bill-also-proposes-enabling-a-separate-regulatory-framework-for-bullet-trains-high-speed-corridors/articleshow/137095936.cms",
+      "published": "2026-12-28T09:55:22+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-137096249,imgsize-562181.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137095936.cms\" />Railway passengers or others found stealing railway linen or intentionally damaging seats, berths and electrical fittings could be fined Rs 2,000 to Rs 3,000 on the spot. Railway Minister Ashwini Vaishnaw said the changes are intended, among other objectives, to strengthen passenger and railway safety and ensure that offenders are punished swiftly.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.07
-    },
-    {
-      "category": "Business",
-      "title": "Loan repaid, recovery calls continue: 5 bank service failures behind most complaints",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/customers-repay-loans-but-face-recovery-calls-wait-for-refunds-and-struggle-to-get-loan-closure-papers-rbi-study-finds-five-recurring-bank-service-failures-accounted-for-30-7-of-complaints-as-banks-fail-to-close-the-loop/articleshow/137053002.cms",
-      "published": "2026-12-27T09:01:00+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-137053266,imgsize-660203.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137053002.cms\" />The study examined 1,08,178 complaints that were resolved in favour of customers during 2025-26. It found that five recurring service-related issues together accounted for 30.7 per cent of the complaints analysed, indicating shortcomings in processes that should be completed after customers have fulfilled their financial obligations or transactions have been carried out..",
-      "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.07
-    },
-    {
-      "category": "Business",
-      "title": "West Asia crisis, fuel diversification shape India's petroleum sector in 2026",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/west-asia-crisis-fuel-diversification-shape-indias-petroleum-sector-in-2026/articleshow/137066809.cms",
-      "published": "2026-12-26T22:15:01+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-137067005,imgsize-126412.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137066809.cms\" />India's petroleum sector diversified fuel imports and expanded domestic production after West Asia disruptions affected supplies in 2026. The government delivered over 56 crore LPG cylinders, while increasing sourcing countries and arranging more United States supplies.",
-      "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.07
+      "time_sec": 15.09
     },
     {
       "category": "Sports",
@@ -171,7 +171,7 @@
       "image_url": "https://static.toiimg.com/photo/msid-55231018,imgsize-115793.cms",
       "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/55230517.cms\" />\"Tickets worth Rupees 52,36,000 were unsold. Why all the tickets were not sold-out? DDCA started online ticket sale quite late that too without proper advertisement,\" Khanna claimed in a media release..",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.06
+      "time_sec": 15.12
     },
     {
       "category": "Sports",
@@ -181,7 +181,7 @@
       "image_url": "https://static.toiimg.com/photo/msid-55141314,imgsize-418241.cms",
       "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/55141314.cms\" />Axar Patel has become the highest placed India bowler in the latest ICC ODI rankings after breaking into the top-10 bowler's list while legspinner Amit Mishra has vaulted 25 places to enter the top-20..",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.08
+      "time_sec": 15.04
     },
     {
       "category": "Sports",
@@ -191,7 +191,7 @@
       "image_url": "https://static.toiimg.com/photo/msid-55137561,imgsize-493316.cms",
       "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/55137550.cms\" />TOI Sports runs the rule over the performers for India during their 3-2 ODI series win over New Zealand. A report card on the players who featured in India's first ODI series win at home in two years, over NZ across five matches..",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.06
+      "time_sec": 15.12
     },
     {
       "category": "Sports",
@@ -201,87 +201,87 @@
       "image_url": "https://static.toiimg.com/photo/msid-55137685,imgsize-46999.cms",
       "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/55137710.cms\" />Mishra didn't mince words when asked about the frustration of having to sit out, but added that coach Anil Kumble's tips had helped him tide over the low phase..",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
+      "time_sec": 15.1
+    },
+    {
+      "category": "Education",
+      "title": "Delhi Nursery admissions 2027-28: Registration to close today for Nursery, LKG, UKG, Class 1; check age criteria, documents required and other details",
+      "url": "https://timesofindia.indiatimes.com/education/news/delhi-nursery-admissions-2027-28-registration-to-close-today-for-nursery-lkg-ukg-class-1-check-age-criteria-documents-required-and-other-details/articleshow/137100167.cms",
+      "published": "2026-12-28T12:22:30+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-137100351,imgsize-83008.cms",
+      "summary": "<a href=\"https://timesofindia.indiatimes.com/education/news/delhi-nursery-admissions-2027-28-registration-to-close-today-for-nursery-lkg-ukg-class-1-check-age-criteria-documents-required-and-other-details/articleshow/137100167.cms\"><img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137100167.cms\" /></a>Delhi\u2019s 2027-28 nursery admission registration will close today, December 28, for parents applying to schools. Schools will publish applicants\u2019 points January 4, with objections accepted January 5 through January 11.",
+      "model": "facebook/bart-large-cnn (HuggingFace API)",
+      "time_sec": 15.11
+    },
+    {
+      "category": "Education",
+      "title": "Meet Archisman Nandy: IIT Kharagpur student who scored 100 percentile in JEE Main 2025 and won first prize at International Youth Math Challenge 2026",
+      "url": "https://timesofindia.indiatimes.com/education/news/meet-archisman-nandy-iit-kharagpur-student-who-scored-100-percentile-in-jee-main-2025-and-won-first-prize-at-international-youth-math-challenge-2026/articleshow/137098708.cms",
+      "published": "2026-12-28T12:17:30+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-137099280,imgsize-215160.cms",
+      "summary": "<a href=\"https://timesofindia.indiatimes.com/education/news/meet-archisman-nandy-iit-kharagpur-student-who-scored-100-percentile-in-jee-main-2025-and-won-first-prize-at-international-youth-math-challenge-2026/articleshow/137098708.cms\"><img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137098708.cms\" /></a>IIT Kharagpur student Archisman Nandy has won the First Prize in the Senior Category at the International Youth Math Challenge (IYMC) 2026, emerging as India's highest-ranked participant. He also received the Gold Honour and First National Award for India, placing among the top 1% of over 11,200 participants globally.",
+      "model": "facebook/bart-large-cnn (HuggingFace API)",
+      "time_sec": 15.06
+    },
+    {
+      "category": "Education",
+      "title": "RRB Group D Recruitment 2026: Indicative notice out for 35,600 vacancies, applications from January 5",
+      "url": "https://timesofindia.indiatimes.com/education/news/rrb-group-d-recruitment-2026-indicative-notice-out-for-35600-vacancies-applications-from-january-5/articleshow/137098317.cms",
+      "published": "2026-12-28T11:07:41+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-137098363,imgsize-210876.cms",
+      "summary": "<a href=\"https://timesofindia.indiatimes.com/education/news/rrb-group-d-recruitment-2026-indicative-notice-out-for-35600-vacancies-applications-from-january-5/articleshow/137098317.cms\"><img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137098317.cms\" /></a>RRB Group D Recruitment 2026: The Railway Recruitment Boards have issued an indicative notice for 35,600 Level-1 vacancies under RRB Group D Recruitment 2026. Applications are tentatively scheduled from January 5 to February 3, 2027.",
+      "model": "facebook/bart-large-cnn (HuggingFace API)",
       "time_sec": 15.08
     },
     {
       "category": "Education",
-      "title": "Meet the  billionaire behind BlackRock's $12.5 billion deal who is still searching for the Harvard assistant he credits with shaping his career after accepting his late application",
-      "url": "https://timesofindia.indiatimes.com/education/news/meet-the-billionaire-behind-blackrocks-12-5-billion-deal-who-is-still-searching-for-the-harvard-assistant-he-credits-with-shaping-his-career-after-accepting-his-late-application/articleshow/137065913.cms",
-      "published": "2026-12-26T21:51:21+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-137066831,imgsize-448901.cms",
-      "summary": "<a href=\"https://timesofindia.indiatimes.com/education/news/meet-the-billionaire-behind-blackrocks-12-5-billion-deal-who-is-still-searching-for-the-harvard-assistant-he-credits-with-shaping-his-career-after-accepting-his-late-application/articleshow/137065913.cms\"><img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137065913.cms\" /></a>Adebayo Ogunlesi personally recalled an assistant accepting his late Harvard Business School application decades ago. He earned degrees from both Harvard schools after studying politics, philosophy and economics at Oxford.",
+      "title": "UP schools need not transfer senior teachers to appoint acting headmasters, says Allahabad High Court",
+      "url": "https://timesofindia.indiatimes.com/education/news/up-schools-need-not-transfer-senior-teachers-to-appoint-acting-headmasters-says-allahabad-high-court/articleshow/137097583.cms",
+      "published": "2026-12-28T11:00:30+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-137097681,imgsize-150874.cms",
+      "summary": "<a href=\"https://timesofindia.indiatimes.com/education/news/up-schools-need-not-transfer-senior-teachers-to-appoint-acting-headmasters-says-allahabad-high-court/articleshow/137097583.cms\"><img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137097583.cms\" /></a>The Allahabad High Court has ruled that transferring teachers between schools solely to appoint a district-level senior-most teacher as acting headmaster is not compulsory. Authorities must first consider eligible teachers within the concerned school.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.07
-    },
-    {
-      "category": "Education",
-      "title": "KSET 2026 eligibility certificate issued: Check direct link and steps to download",
-      "url": "https://timesofindia.indiatimes.com/education/news/kset-2026-eligibility-certificate-issued-check-direct-link-and-steps-to-download/articleshow/137064247.cms",
-      "published": "2026-12-26T19:37:48+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-137064382,imgsize-382574.cms",
-      "summary": "<a href=\"https://timesofindia.indiatimes.com/education/news/kset-2026-eligibility-certificate-issued-check-direct-link-and-steps-to-download/articleshow/137064247.cms\"><img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137064247.cms\" /></a>KEA has enabled qualified KSET 2026 candidates to download certificates through its official online portal. Candidates enter application details, complete OTP verification, and provide postgraduate qualification information before downloading certificates.",
-      "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.07
-    },
-    {
-      "category": "Education",
-      "title": "BSEB extends Bihar DElEd 2027 registration deadline to December 31; check steps to apply",
-      "url": "https://timesofindia.indiatimes.com/education/news/bseb-extends-bihar-deled-2027-registration-deadline-to-december-31-check-steps-to-apply/articleshow/137062503.cms",
-      "published": "2026-12-26T19:25:21+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-137064150,imgsize-536022.cms",
-      "summary": "<a href=\"https://timesofindia.indiatimes.com/education/news/bseb-extends-bihar-deled-2027-registration-deadline-to-december-31-check-steps-to-apply/articleshow/137062503.cms\"><img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137062503.cms\" /></a>BSEB has extended Bihar DElEd 2027 registration and fee payment until December 31, 2026, from December 23. The extension gives applicants eight days to submit forms and pay the examination fee through the internet.",
-      "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.08
-    },
-    {
-      "category": "Education",
-      "title": "University of Kashmir postpones December 28 exams amid severe weather; fresh dates to be announced soon",
-      "url": "https://timesofindia.indiatimes.com/education/news/university-of-kashmir-postpones-december-28-exams-amid-severe-weather-fresh-dates-to-be-announced-soon/articleshow/137061722.cms",
-      "published": "2026-12-26T17:51:29+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-137061980,imgsize-508724.cms",
-      "summary": "<a href=\"https://timesofindia.indiatimes.com/education/news/university-of-kashmir-postpones-december-28-exams-amid-severe-weather-fresh-dates-to-be-announced-soon/articleshow/137061722.cms\"><img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137061722.cms\" /></a>The University of Kashmir postponed December 28, 2026, examinations amid severe weather across Jammu and Kashmir. Fresh dates will be announced online, while the December 26 examinations were also postponed earlier.",
-      "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.08
+      "time_sec": 15.06
     },
     {
       "category": "Entertainment",
-      "title": "Sunny Deol's 'Suryaa: Ant Se Aarambh Tak' faces certification delay",
-      "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/sunny-deols-suryaa-ant-se-aarambh-tak-faces-certification-delay-indian-medical-association-raises-strong-objections-reports/articleshow/137075849.cms",
-      "published": "2026-12-27T11:17:37+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-137075867,imgsize-92776.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137075849.cms\" />Sunny Deol\u2019s Suryaa: Ant Se Aarambh Tak remains uncertified after objections from the Indian Medical Association. The association says promotional material generalises healthcare corruption and depicts violence against physicians, prompting legal challenges across several courts.",
+      "title": "Anirudh's energetic voice adds power to Ajith's 'Gladiators' single",
+      "url": "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/gladiators-first-single-theeradhey-is-out-anirudhs-energetic-voice-adds-power-to-ajith-kumars-racing-documentary/articleshow/137100312.cms",
+      "published": "2026-12-28T12:21:50+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-137100330,imgsize-141285.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137100312.cms\" />'Gladiators' has unveiled 'Theeradhey,' a track featuring Anirudh Ravichander\u2019s vocals, Madhan Karky\u2019s lyrics and GV Prakash\u2019s score. Its lyrics capture Ajith Kumar\u2019s resolve, while the video offers glimpses of his racing.",
+      "model": "facebook/bart-large-cnn (HuggingFace API)",
+      "time_sec": 15.06
+    },
+    {
+      "category": "Entertainment",
+      "title": "Imran Khan on fatherhood; daughter calls him uncool",
+      "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/imran-khan-reveals-daughter-imara-no-longer-wants-him-around-her-friends-this-is-particularly-the-year-when-i-became-very-uncool-for-her/articleshow/137100135.cms",
+      "published": "2026-12-28T12:15:20+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-137100168,imgsize-28328.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137100135.cms\" />Actor Imran Khan says his 12-year-old daughter Imara now finds him \u201cvery uncool\u201d and doesn\u2019t want him around her friends. He revealed this on Son Of Abish, also explaining that a creative urge ended his acting break.",
+      "model": "facebook/bart-large-cnn (HuggingFace API)",
+      "time_sec": 15.11
+    },
+    {
+      "category": "Entertainment",
+      "title": "King: Siddharth Anand calls Shah Rukh Khan \u201cunshakable\u201d",
+      "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/unshakable-siddharth-anand-lauds-shah-rukh-khan-as-king-storms-past-rs-165-crore-amid-paid-negativity-claims/articleshow/137099832.cms",
+      "published": "2026-12-28T12:06:06+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-137099855,imgsize-59992.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137099832.cms\" />Despite mixed-to-negative reviews, director Siddharth Anand called Shah Rukh Khan \u201cunshakable\u201d and thanked audiences as King filled theatres. He also reshared a post alleging paid negativity.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
       "time_sec": 15.07
     },
     {
       "category": "Entertainment",
-      "title": "'Person who supported me the most was Rimi Chechi': Muktha",
-      "url": "https://timesofindia.indiatimes.com/entertainment/malayalam/movies/news/person-who-supported-me-the-most-was-rimi-chechi-muktha-opens-up-about-post-marriage-struggles-and-depression/articleshow/137075759.cms",
-      "published": "2026-12-27T11:09:39+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-137075776,imgsize-242076.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137075759.cms\" />Muktha moved from television into Malayalam cinema with Lal Jose's Achanurangatha Veedu, then worked in Malayalam and Tamil films and stage shows with singer Rimi Tomy. Through those performances, she met Rimi's brother, Rinku Tomy, and married him with both families' consent.",
+      "title": "Ariana Grande shares Christmas photos with boyfriend Ricky Alvarez",
+      "url": "https://timesofindia.indiatimes.com/entertainment/english/music/news/ariana-grande-gives-fans-a-rare-look-at-her-festive-romance-with-ricky-alvarez-through-sweet-christmas-photos/articleshow/137053827.cms",
+      "published": "2026-12-28T12:00:15+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-137099723,imgsize-91667.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137053827.cms\" />Ariana Grande marked Christmas with a collection of photos and videos featuring boyfriend Ricky Alvarez, family, friends, and seasonal celebrations. The posts showed Alvarez behind the camera, the couple kissing and posing together, and Grande enjoying time with relatives.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.09
-    },
-    {
-      "category": "Entertainment",
-      "title": "Matthew McConaughey\u2019s daughter says she will never watch \u2018How to Lose a Guy in 10 Days'",
-      "url": "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/matthew-mcconaugheys-daughter-vida-alves-mcconaughey-refuses-to-watch-how-to-lose-a-guy-in-10-days-low-key-pretty-uncomfortable/articleshow/137075695.cms",
-      "published": "2026-12-27T11:06:19+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-137075748,imgsize-486668.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137075695.cms\" />Vida, Matthew McConaughey\u2019s daughter, said she would skip How to Lose a Guy in 10 Days after social media edits of her father and Kate Hudson put her off. She watched Interstellar on a flight assignment and cried at its father-daughter story.",
-      "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.05
-    },
-    {
-      "category": "Entertainment",
-      "title": "Nick Cannon called out for 'Raising the Cannons\u2019 by \u2018Supernanny\u2019 star Jo Frost",
-      "url": "https://timesofindia.indiatimes.com/web-series/news/english/supernanny-star-jo-frost-calls-out-nick-cannon-for-comments-on-raising-12-kids-says-a-narcissistic-man-becomes-the-center-of-the-story/articleshow/137075597.cms",
-      "published": "2026-12-27T11:01:20+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-137075683,imgsize-235743.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137075597.cms\" />Netflix\u2019s Raising the Cannons drew criticism from family-focused host Jo Frost, who said the series should foreground children\u2019s needs and parents\u2019 accountability. Nick Cannon had not commented.",
-      "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.07
+      "time_sec": 15.1
     }
   ]
 }
