@@ -1,87 +1,87 @@
 {
-  "generated_at": "2026-12-28T07:14:22",
+  "generated_at": "2026-12-29T07:36:32",
   "model": "facebook/bart-large-cnn (HuggingFace API)",
   "total": 28,
   "articles": [
     {
       "category": "Top Stories",
-      "title": "'They're killing people': Hasina slams Rahman govt in fiery speech near B'desh border",
-      "url": "https://timesofindia.indiatimes.com/world/south-asia/theyre-killing-people-ousted-bangladesh-pm-sheikh-hasina-slams-rahman-govt-in-first-public-appearance-in-28-months/articleshow/137099366.cms",
-      "published": "Mon, 28 Dec 2026 11:50:49 +0530",
-      "image_url": "https://static.toiimg.com/photo/msid-137099517,imgsize-156928.cms",
+      "title": "'Wear large tilak': Azam Khan to Akhilesh; recalls 'don't turn Muslim' advice to Mulayam",
+      "url": "https://timesofindia.indiatimes.com/india/wear-large-tilak-to-get-votes-sp-leader-azam-khan-advises-akhilesh-recalls-dont-become-muslim-advice-to-mulayam/articleshow/137127110.cms",
+      "published": "Tue, 29 Dec 2026 09:41:39 +0530",
+      "image_url": "https://static.toiimg.com/photo/msid-137127291,imgsize-106450.cms",
       "summary": "",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
       "time_sec": 0.0
     },
     {
       "category": "Top Stories",
-      "title": "B'desh permits forces to use maximum force; Benapol border deserted: Report",
-      "url": "https://timesofindia.indiatimes.com/world/south-asia/bangladesh-permits-maximum-force-to-stop-awami-league-benapol-border-deserted-report/articleshow/137097028.cms",
-      "published": "Mon, 28 Dec 2026 10:07:54 +0530",
-      "image_url": "https://static.toiimg.com/photo/msid-137097096,imgsize-232376.cms",
+      "title": "'Bring a broom': Bihar headmaster suspended after video of chanting, exorcism goes viral",
+      "url": "https://timesofindia.indiatimes.com/city/patna/bring-a-broom-shes-possessed-bihar-headmaster-suspended-after-video-of-chanting-exorcism-goes-viral/articleshow/137130082.cms",
+      "published": "Tue, 29 Dec 2026 12:05:34 +0530",
+      "image_url": "https://static.toiimg.com/photo/msid-137130343,imgsize-6379048.cms",
+      "summary": "A girl fainted at a school in Vaishali, Bihar, as the headmaster reportedly chanted mantras. He reportedly blamed a spirit and asked students to bring a broom during the incident.",
+      "model": "facebook/bart-large-cnn (HuggingFace API)",
+      "time_sec": 15.16
+    },
+    {
+      "category": "Top Stories",
+      "title": "'Kabristans will go to Pakistan,' says UP CM Yogi Adityanath; SP slams 'foolish' remark",
+      "url": "https://timesofindia.indiatimes.com/india/kabristans-will-go-to-pakistan-says-up-cm-yogi-adityanath-sp-slams-foolish-remark/articleshow/137129842.cms",
+      "published": "Tue, 29 Dec 2026 11:49:35 +0530",
+      "image_url": "https://static.toiimg.com/photo/msid-137130021,imgsize-98692.cms",
       "summary": "",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
       "time_sec": 0.0
     },
     {
       "category": "Top Stories",
-      "title": "'Scoreboard records victory, character defines team': Gambhir after India's series win",
-      "url": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/scoreboard-records-victory-character-defines-team-gautam-gambhirs-message-after-indias-sri-lanka-whitewash/articleshow/137097452.cms",
-      "published": "Mon, 28 Dec 2026 10:32:57 +0530",
-      "image_url": "https://static.toiimg.com/photo/msid-137097497,imgsize-27331.cms",
-      "summary": "India coach Gautam Gambhir praised the team's resilience after India swept Sri Lanka 3-0 in their T20I series. India posted 259 for six, powered by half-centuries from Vaibhav Sooryavanshi, Shreyas Iyer and Tilak Varma.",
+      "title": "'India's role of grave concern': Bangladesh summons envoy over Hasina return bid",
+      "url": "https://timesofindia.indiatimes.com/india/bangladesh-summons-indian-high-commissioner-day-after-former-pm-sheikh-hasinas-failed-return-bid/articleshow/137128939.cms",
+      "published": "Tue, 29 Dec 2026 11:13:10 +0530",
+      "image_url": "https://static.toiimg.com/photo/msid-137129002,imgsize-110014.cms",
+      "summary": "Bangladesh summoned India\u2019s High Commissioner, Dinesh Trivedi, on Tuesday after former prime minister Sheikh Hasina\u2019s unsuccessful attempt to return. Hasina had been in India for more than two years.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.09
+      "time_sec": 15.16
     },
     {
-      "category": "Top Stories",
-      "title": "Shooting at US gurdwara: At least 7 people injured; suspect arrested",
-      "url": "https://timesofindia.indiatimes.com/world/us/shooting-at-california-gurdwara-7-injured-one-suspect-held/articleshow/137096085.cms",
-      "published": "Mon, 28 Dec 2026 09:19:42 +0530",
-      "image_url": "https://static.toiimg.com/photo/msid-137097130,imgsize-39368.cms",
-      "summary": "",
+      "category": "India",
+      "title": "Lost in England's River Tyne, radio resurfaces in Norway four months later",
+      "url": "https://timesofindia.indiatimes.com/world/uk/an-english-sailing-club-dropped-a-handheld-radio-in-the-river-tyne-in-august-and-gave-up-on-it-four-months-later-a-man-found-it-under-seaweed-in-norway-and-it-still-worked/articleshow/137131449.cms",
+      "published": "2026-12-29T12:48:39+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-137131627,imgsize-848508.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137131449.cms\" />",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
       "time_sec": 0.0
     },
     {
       "category": "India",
-      "title": "Sheikh Hasina Return Live: Hasina nears Petrapole as Bangladesh deploys army, firing kills 1; PM Rahman calls meet",
-      "url": "https://timesofindia.indiatimes.com/world/south-asia/sheikh-hasina-bangladesh-return-live-updates-awami-league-petrapole-benapole-border-security-today/liveblog/137090967.cms",
-      "published": "2026-12-28T01:28:07+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-137090967,imgsize-152912.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137090967.cms\" />",
+      "title": "Meet the 25-year-old leading AI development at Nasdaq",
+      "url": "https://timesofindia.indiatimes.com/world/australia/meet-sarah-bradley-who-became-a-nasdaq-director-of-data-science-and-ai-at-just-25-her-machine-learning-work-helps-detect-insider-trading-and-market-manipulation-earning-her-a-place-on-forbes-australias-30-under-30-list/articleshow/137130998.cms",
+      "published": "2026-12-29T12:46:08+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-137131270,imgsize-847352.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137130998.cms\" />",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
       "time_sec": 0.0
     },
     {
       "category": "India",
-      "title": "Ohio family loses $306,000 Tennessee home to road project; judge dismisses lawsuit after demolition",
-      "url": "https://timesofindia.indiatimes.com/world/us/an-ohio-family-bought-a-tennessee-house-for-306000-and-renovated-it-unaware-a-road-route-through-it-had-been-approved-nine-months-earlier-the-city-demolished-it-and-a-judge-has-now-dismissed-their-lawsuit/articleshow/137080525.cms",
-      "published": "2026-12-28T12:05:00+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-137080626,imgsize-200487.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137080525.cms\" />The Races bought a Pigeon Forge home in 2022, unaware officials had approved a road route. In 2024, the city condemned the property for the Westside Connector, took possession and demolished it.",
-      "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.07
-    },
-    {
-      "category": "India",
-      "title": "Sock Drive Ends After 10 Years: Aiden Silverton ends campaign after 20,836 items; hopes to keep helping others",
-      "url": "https://timesofindia.indiatimes.com/world/us/at-7-a-kentucky-boy-spent-40-of-his-paper-route-money-on-socks-after-seeing-a-homeless-man-with-holes-in-his-and-10-winters-later-the-17-year-old-has-collected-more-than-20000-items-for-people-in-need/articleshow/137075595.cms",
-      "published": "2026-12-28T12:03:29+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-137075619,imgsize-1355527.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137075595.cms\" />After seeing a homeless man's torn sock in Kentucky, Aiden Silverton began gathering supplies. His family matched his first $40 contribution, and neighbors soon joined.",
-      "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.09
-    },
-    {
-      "category": "India",
-      "title": "20-year-old deed found in mother's safe fails to secure Minnesota family home",
-      "url": "https://timesofindia.indiatimes.com/world/us/a-minnesota-man-discovered-a-20-year-old-property-deed-in-his-late-mothers-safe-after-her-death-it-named-four-family-members-as-equal-owners-of-a-house-but-judges-ruled-it-had-never-legally-transferred-ownership/articleshow/137098688.cms",
-      "published": "2026-12-28T11:38:39+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-137098825,imgsize-1308881.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137098688.cms\" />",
+      "title": "California grandmother turned 17,000 pencils into a bottle village using waste",
+      "url": "https://timesofindia.indiatimes.com/world/us/a-california-grandmother-wanted-a-small-house-for-her-17000-pencils-but-building-blocks-cost-too-much-she-collected-bottles-from-the-local-dump-instead-and-her-village-is-now-a-state-historical-landmark/articleshow/137130192.cms",
+      "published": "2026-12-29T12:12:07+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-137130491,imgsize-1834789.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137130192.cms\" />",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
       "time_sec": 0.0
+    },
+    {
+      "category": "India",
+      "title": "Cotswolds home football pitch wins appeal after council rejected planning permission",
+      "url": "https://timesofindia.indiatimes.com/world/uk/an-english-homes-football-pitch-beside-a-cotswolds-village-was-refused-permission-by-the-council-an-inspector-visited-found-the-valley-and-planting-largely-hid-it-from-public-view-and-ruled-that-the-pitch-can-stay/articleshow/137105577.cms",
+      "published": "2026-12-29T12:00:00+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-137106502,imgsize-241784.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137105577.cms\" />An inspector allowed an appeal for a football pitch and garden extension at Glebe House in Naunton, Gloucestershire. Cotswold District Council had refused permission over concerns about development in the Cotswolds National Landscape.",
+      "model": "facebook/bart-large-cnn (HuggingFace API)",
+      "time_sec": 15.14
     },
     {
       "category": "Technology",
@@ -121,47 +121,47 @@
       "image_url": "https://static.toiimg.com/photo/msid-108562767,imgsize-729272.cms",
       "summary": "The TOI Tech Desk is a dedicated team of journalists committed to delivering the latest and most relevant news from the world of technology to readers of The Times of India. TOI Tech Desk\u00e2\u0080\u0099s news coverage spans a wide spectrum across gadget launches, gadget reviews, trends, in-depth analysis, exclusive reports and breaking stories that impact technology and the digital universe.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.07
+      "time_sec": 15.13
     },
     {
       "category": "Business",
-      "title": "India's IPO market hits record high in 2026; Rs 3.5 lakh crore pipeline for 2027",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/indias-ipo-market-hits-record-high-in-2026-rs-3-5-lakh-crore-pipeline-for-2027/articleshow/137099369.cms",
-      "published": "2026-12-28T11:50:50+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-137099465,imgsize-138328.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137099369.cms\" />India\u2019s IPO market raised a record Rs 1.97 lakh crore through 138 mainboard issues in 2026, with domestic participation providing support. Jio and NSE raised Rs 52,782 crore, while fresh issues and shareholder sales contributed almost equally.",
+      "title": "What's the gold price outlook for December 29, 2026?",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/gold-price-prediction-today-where-are-gold-rates-headed-on-december-29-2026-and-in-the-near-term-mcx-gold-silver-prices/articleshow/137129125.cms",
+      "published": "2026-12-29T11:24:25+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-137129243,imgsize-598649.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137129125.cms\" />Gold price prediction today: Liquidity remains thin as the year draws to a close, potentially exaggerating short-term price movements.Against this backdrop, gold may trade in a range-bound fashion in the very short term, although the broader near-term outlook remains bearish. Gold, heading for its worst annual performance since 2013, was trading 1.1% lower at $3,594 at the time of writing..",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.06
+      "time_sec": 15.1
     },
     {
       "category": "Business",
-      "title": "Gold price prediction: Where is gold headed in December 28, 2026 week?",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/gold-price-prediction-today-what-is-the-gold-rate-outlook-for-december-28-2026-week-should-you-buy-or-sell-mcx-gold-us-iran-war-middle-east-us-fed-rate-hike/articleshow/137099260.cms",
-      "published": "2026-12-28T11:43:06+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-137099315,imgsize-736216.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137099260.cms\" />Gold price prediction today: The recent price action suggests consolidation after a sharp correction, rather than a confirmed reversal. Immediate support is around Rs 1,23,000-Rs 1,22,000, followed by Rs 1,20,000.",
+      "title": "Delhi-Haridwar travel time cut to just 2.5 hours with new 50.7-km highway stretch",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/in-2026-delhi-dehradun-expressway-was-inaugurated-and-now-a-50-7-km-haridwar-spur-has-been-opened-cutting-delhi-to-haridwar-travel-time-to-fall-to-2-5-hours-as-nhai-begins-trials-on-rs-1500-crore-highway-ahead-of-kumbh-mela/articleshow/137101710.cms",
+      "published": "2026-12-29T11:00:00+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-137103503,imgsize-752988.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137101710.cms\" />The National Highways Authority of India (NHAI) on Friday opened the 50.7-km-long, six-lane Haridwar Spur. Developed under the Bharatmala Pariyojana at an estimated cost of Rs 1,500 crore, the highway brings down the journey time between Delhi and Haridwar to approximately two-and-a-half hours.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.09
+      "time_sec": 15.15
     },
     {
       "category": "Business",
-      "title": "Rupee slips to 93.10 against US dollar as strong greenback, weak equities weigh",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/rupee-slips-to-93-10-against-us-dollar-as-strong-greenback-weak-equities-weigh/articleshow/137097824.cms",
-      "published": "2026-12-28T10:47:50+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-137097981,imgsize-58470.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137097824.cms\" />The rupee fell nine paise to 93.10 against the dollar as global and domestic pressures weighed. Dollar strength, higher US Treasury yields, tight liquidity, Middle East tensions and holiday trading added strain.",
+      "title": "India's industrial growth may have peaked: Why next few months could be challenging",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/indias-industrial-growth-may-have-peaked-why-next-few-months-could-be-challenging/articleshow/137127195.cms",
+      "published": "2026-12-29T10:25:52+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-137127937,imgsize-203706.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137127195.cms\" />India's industrial momentum could cool as tax-cut benefits fade, credit conditions tighten and export growth nears its peak. November output rose 2.8 per cent, down from 14.2 per cent in October, though festival-related workday losses distorted the comparison.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.12
+      "time_sec": 15.15
     },
     {
       "category": "Business",
-      "title": "Stealing blankets, linen or damaging train seats? Get ready to pay steep fines",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/railways-amendment-bill-proposes-rs-2000-fine-for-taking-blankets-and-linen-rs-3000-for-damaging-seats-and-stone-pelting-offenders-who-fail-to-pay-could-face-jail-bill-also-proposes-enabling-a-separate-regulatory-framework-for-bullet-trains-high-speed-corridors/articleshow/137095936.cms",
-      "published": "2026-12-28T09:55:22+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-137096249,imgsize-562181.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137095936.cms\" />Railway passengers or others found stealing railway linen or intentionally damaging seats, berths and electrical fittings could be fined Rs 2,000 to Rs 3,000 on the spot. Railway Minister Ashwini Vaishnaw said the changes are intended, among other objectives, to strengthen passenger and railway safety and ensure that offenders are punished swiftly.",
+      "title": "Cyberattacks keep banks on edge; Bandhan Bank reports fresh incident",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/bandhan-bank-reports-cybersecurity-incident-says-operations-and-banking-services-remain-unaffected/articleshow/137127319.cms",
+      "published": "2026-12-29T09:53:14+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-137127466,imgsize-63282.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137127319.cms\" />Bandhan Bank's December 28 disclosure of a cybersecurity incident came with reassurance that checks found no operational disruption. Its banking and payment services continued as it reviewed the incident and considered responses.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.09
+      "time_sec": 15.14
     },
     {
       "category": "Sports",
@@ -171,7 +171,7 @@
       "image_url": "https://static.toiimg.com/photo/msid-55231018,imgsize-115793.cms",
       "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/55230517.cms\" />\"Tickets worth Rupees 52,36,000 were unsold. Why all the tickets were not sold-out? DDCA started online ticket sale quite late that too without proper advertisement,\" Khanna claimed in a media release..",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.12
+      "time_sec": 15.14
     },
     {
       "category": "Sports",
@@ -181,7 +181,7 @@
       "image_url": "https://static.toiimg.com/photo/msid-55141314,imgsize-418241.cms",
       "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/55141314.cms\" />Axar Patel has become the highest placed India bowler in the latest ICC ODI rankings after breaking into the top-10 bowler's list while legspinner Amit Mishra has vaulted 25 places to enter the top-20..",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.04
+      "time_sec": 15.16
     },
     {
       "category": "Sports",
@@ -191,7 +191,7 @@
       "image_url": "https://static.toiimg.com/photo/msid-55137561,imgsize-493316.cms",
       "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/55137550.cms\" />TOI Sports runs the rule over the performers for India during their 3-2 ODI series win over New Zealand. A report card on the players who featured in India's first ODI series win at home in two years, over NZ across five matches..",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.12
+      "time_sec": 15.13
     },
     {
       "category": "Sports",
@@ -201,87 +201,87 @@
       "image_url": "https://static.toiimg.com/photo/msid-55137685,imgsize-46999.cms",
       "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/55137710.cms\" />Mishra didn't mince words when asked about the frustration of having to sit out, but added that coach Anil Kumble's tips had helped him tide over the low phase..",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.1
+      "time_sec": 15.15
     },
     {
       "category": "Education",
-      "title": "Delhi Nursery admissions 2027-28: Registration to close today for Nursery, LKG, UKG, Class 1; check age criteria, documents required and other details",
-      "url": "https://timesofindia.indiatimes.com/education/news/delhi-nursery-admissions-2027-28-registration-to-close-today-for-nursery-lkg-ukg-class-1-check-age-criteria-documents-required-and-other-details/articleshow/137100167.cms",
-      "published": "2026-12-28T12:22:30+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-137100351,imgsize-83008.cms",
-      "summary": "<a href=\"https://timesofindia.indiatimes.com/education/news/delhi-nursery-admissions-2027-28-registration-to-close-today-for-nursery-lkg-ukg-class-1-check-age-criteria-documents-required-and-other-details/articleshow/137100167.cms\"><img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137100167.cms\" /></a>Delhi\u2019s 2027-28 nursery admission registration will close today, December 28, for parents applying to schools. Schools will publish applicants\u2019 points January 4, with objections accepted January 5 through January 11.",
-      "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.11
-    },
-    {
-      "category": "Education",
-      "title": "Meet Archisman Nandy: IIT Kharagpur student who scored 100 percentile in JEE Main 2025 and won first prize at International Youth Math Challenge 2026",
-      "url": "https://timesofindia.indiatimes.com/education/news/meet-archisman-nandy-iit-kharagpur-student-who-scored-100-percentile-in-jee-main-2025-and-won-first-prize-at-international-youth-math-challenge-2026/articleshow/137098708.cms",
-      "published": "2026-12-28T12:17:30+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-137099280,imgsize-215160.cms",
-      "summary": "<a href=\"https://timesofindia.indiatimes.com/education/news/meet-archisman-nandy-iit-kharagpur-student-who-scored-100-percentile-in-jee-main-2025-and-won-first-prize-at-international-youth-math-challenge-2026/articleshow/137098708.cms\"><img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137098708.cms\" /></a>IIT Kharagpur student Archisman Nandy has won the First Prize in the Senior Category at the International Youth Math Challenge (IYMC) 2026, emerging as India's highest-ranked participant. He also received the Gold Honour and First National Award for India, placing among the top 1% of over 11,200 participants globally.",
-      "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.06
-    },
-    {
-      "category": "Education",
-      "title": "RRB Group D Recruitment 2026: Indicative notice out for 35,600 vacancies, applications from January 5",
-      "url": "https://timesofindia.indiatimes.com/education/news/rrb-group-d-recruitment-2026-indicative-notice-out-for-35600-vacancies-applications-from-january-5/articleshow/137098317.cms",
-      "published": "2026-12-28T11:07:41+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-137098363,imgsize-210876.cms",
-      "summary": "<a href=\"https://timesofindia.indiatimes.com/education/news/rrb-group-d-recruitment-2026-indicative-notice-out-for-35600-vacancies-applications-from-january-5/articleshow/137098317.cms\"><img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137098317.cms\" /></a>RRB Group D Recruitment 2026: The Railway Recruitment Boards have issued an indicative notice for 35,600 Level-1 vacancies under RRB Group D Recruitment 2026. Applications are tentatively scheduled from January 5 to February 3, 2027.",
-      "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.08
-    },
-    {
-      "category": "Education",
-      "title": "UP schools need not transfer senior teachers to appoint acting headmasters, says Allahabad High Court",
-      "url": "https://timesofindia.indiatimes.com/education/news/up-schools-need-not-transfer-senior-teachers-to-appoint-acting-headmasters-says-allahabad-high-court/articleshow/137097583.cms",
-      "published": "2026-12-28T11:00:30+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-137097681,imgsize-150874.cms",
-      "summary": "<a href=\"https://timesofindia.indiatimes.com/education/news/up-schools-need-not-transfer-senior-teachers-to-appoint-acting-headmasters-says-allahabad-high-court/articleshow/137097583.cms\"><img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137097583.cms\" /></a>The Allahabad High Court has ruled that transferring teachers between schools solely to appoint a district-level senior-most teacher as acting headmaster is not compulsory. Authorities must first consider eligible teachers within the concerned school.",
-      "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.06
-    },
-    {
-      "category": "Entertainment",
-      "title": "Anirudh's energetic voice adds power to Ajith's 'Gladiators' single",
-      "url": "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/gladiators-first-single-theeradhey-is-out-anirudhs-energetic-voice-adds-power-to-ajith-kumars-racing-documentary/articleshow/137100312.cms",
-      "published": "2026-12-28T12:21:50+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-137100330,imgsize-141285.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137100312.cms\" />'Gladiators' has unveiled 'Theeradhey,' a track featuring Anirudh Ravichander\u2019s vocals, Madhan Karky\u2019s lyrics and GV Prakash\u2019s score. Its lyrics capture Ajith Kumar\u2019s resolve, while the video offers glimpses of his racing.",
-      "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.06
-    },
-    {
-      "category": "Entertainment",
-      "title": "Imran Khan on fatherhood; daughter calls him uncool",
-      "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/imran-khan-reveals-daughter-imara-no-longer-wants-him-around-her-friends-this-is-particularly-the-year-when-i-became-very-uncool-for-her/articleshow/137100135.cms",
-      "published": "2026-12-28T12:15:20+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-137100168,imgsize-28328.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137100135.cms\" />Actor Imran Khan says his 12-year-old daughter Imara now finds him \u201cvery uncool\u201d and doesn\u2019t want him around her friends. He revealed this on Son Of Abish, also explaining that a creative urge ended his acting break.",
-      "model": "facebook/bart-large-cnn (HuggingFace API)",
-      "time_sec": 15.11
-    },
-    {
-      "category": "Entertainment",
-      "title": "King: Siddharth Anand calls Shah Rukh Khan \u201cunshakable\u201d",
-      "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/unshakable-siddharth-anand-lauds-shah-rukh-khan-as-king-storms-past-rs-165-crore-amid-paid-negativity-claims/articleshow/137099832.cms",
-      "published": "2026-12-28T12:06:06+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-137099855,imgsize-59992.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137099832.cms\" />Despite mixed-to-negative reviews, director Siddharth Anand called Shah Rukh Khan \u201cunshakable\u201d and thanked audiences as King filled theatres. He also reshared a post alleging paid negativity.",
+      "title": "PPC 2027: Registration opens for PM Modi's 10th Pariksha Pe Charcha edition; check eligibility, participation benefits, selection process and deadline",
+      "url": "https://timesofindia.indiatimes.com/education/news/ppc-2027-registration-opens-for-pm-modis-10th-pariksha-pe-charcha-edition-check-eligibility-participation-benefits-selection-process-and-deadline/articleshow/137130748.cms",
+      "published": "2026-12-29T12:30:13+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-137130914,imgsize-171969.cms",
+      "summary": "<a href=\"https://timesofindia.indiatimes.com/education/news/ppc-2027-registration-opens-for-pm-modis-10th-pariksha-pe-charcha-edition-check-eligibility-participation-benefits-selection-process-and-deadline/articleshow/137130748.cms\"><img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137130748.cms\" /></a>PPC 2027: The Ministry of Education has opened registrations for the 10th edition of Pariksha Pe Charcha 2027, led by Prime Minister Narendra Modi. Students from Classes 6 to 12, teachers, principals and parents can apply free of cost through the MyGov Innovate India portal.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
       "time_sec": 15.07
     },
     {
-      "category": "Entertainment",
-      "title": "Ariana Grande shares Christmas photos with boyfriend Ricky Alvarez",
-      "url": "https://timesofindia.indiatimes.com/entertainment/english/music/news/ariana-grande-gives-fans-a-rare-look-at-her-festive-romance-with-ricky-alvarez-through-sweet-christmas-photos/articleshow/137053827.cms",
-      "published": "2026-12-28T12:00:15+05:30",
-      "image_url": "https://static.toiimg.com/photo/msid-137099723,imgsize-91667.cms",
-      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137053827.cms\" />Ariana Grande marked Christmas with a collection of photos and videos featuring boyfriend Ricky Alvarez, family, friends, and seasonal celebrations. The posts showed Alvarez behind the camera, the couple kissing and posing together, and Grande enjoying time with relatives.",
+      "category": "Education",
+      "title": "Delhi to hold winter-break remedial classes for NIOS Class 10 students under Project Setu",
+      "url": "https://timesofindia.indiatimes.com/education/news/delhi-to-hold-winter-break-remedial-classes-for-nios-class-10-students-under-project-setu/articleshow/137130217.cms",
+      "published": "2026-12-29T12:03:29+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-137130350,imgsize-112764.cms",
+      "summary": "<a href=\"https://timesofindia.indiatimes.com/education/news/delhi-to-hold-winter-break-remedial-classes-for-nios-class-10-students-under-project-setu/articleshow/137130217.cms\"><img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137130217.cms\" /></a>Delhi will hold Project Setu remedial classes for Class 10 students at 75 study centres. They will run from January 1 to 8 during winter break, ahead of the annual examinations.",
       "model": "facebook/bart-large-cnn (HuggingFace API)",
       "time_sec": 15.1
+    },
+    {
+      "category": "Education",
+      "title": "15-year-old Oregon student builds an AI agent that downloads homework, solves assignments and reproduces his handwriting using a 3D printer, sparking a debate over whether he is a genius or simply cheating",
+      "url": "https://timesofindia.indiatimes.com/education/news/15-year-old-oregon-student-builds-an-ai-agent-that-downloads-homework-solves-assignments-and-reproduces-his-handwriting-using-a-3d-printer-sparking-a-debate-over-whether-he-is-a-genius-or-simply-cheating/articleshow/137127919.cms",
+      "published": "2026-12-29T10:30:03+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-137128054,imgsize-213688.cms",
+      "summary": "<a href=\"https://timesofindia.indiatimes.com/education/news/15-year-old-oregon-student-builds-an-ai-agent-that-downloads-homework-solves-assignments-and-reproduces-his-handwriting-using-a-3d-printer-sparking-a-debate-over-whether-he-is-a-genius-or-simply-cheating/articleshow/137127919.cms\"><img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137127919.cms\" /></a>A 15-year-old student in Oregon has sparked an online debate after building an AI-powered system to complete his homework using his handwriting. The system reportedly downloads assignments, solves questions using AI and employs a 3D printer to reproduce the answers on paper.",
+      "model": "facebook/bart-large-cnn (HuggingFace API)",
+      "time_sec": 15.13
+    },
+    {
+      "category": "Education",
+      "title": "KREIS Admission 2027: Class 6 application deadline extended, submit declaration form by January 6",
+      "url": "https://timesofindia.indiatimes.com/education/news/kreis-admission-2027-class-6-application-deadline-extended-submit-declaration-form-by-january-6/articleshow/137127457.cms",
+      "published": "2026-12-29T09:55:14+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-137127489,imgsize-193220.cms",
+      "summary": "<a href=\"https://timesofindia.indiatimes.com/education/news/kreis-admission-2027-class-6-application-deadline-extended-submit-declaration-form-by-january-6/articleshow/137127457.cms\"><img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137127457.cms\" /></a>KREIS Admission 2027: The Karnataka Residential Educational Institutions Society has extended the KREIS-2027 application deadline for Class 6 admissions until January 6, 2027. Students currently studying in Class 5 can apply for admission to residential schools, including Morarji Desai and Kittur Rani Chennamma institutions.",
+      "model": "facebook/bart-large-cnn (HuggingFace API)",
+      "time_sec": 15.16
+    },
+    {
+      "category": "Entertainment",
+      "title": "'King' box office collection day 5: SRK's film records 61.6% drop on first Monday",
+      "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/box-office/king-box-office-collection-day-5-shah-rukh-khans-film-records-61-6-drop-on-first-monday-earns-rs-14-60-crore-as-india-net-nears-rs-200-crore-mark/articleshow/137124712.cms",
+      "published": "2026-12-29T05:55:48+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-137124721,imgsize-197224.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137124712.cms\" />Shah Rukh Khan's King earned Rs 14.60 crore net in India on Monday, December 28. Collections fell 61.6% from Sunday, while Hindi contributed Rs 14.25 crore across 13,589 screenings that day.",
+      "model": "facebook/bart-large-cnn (HuggingFace API)",
+      "time_sec": 15.14
+    },
+    {
+      "category": "Entertainment",
+      "title": "Fans slam disruption of \u2018King\u2019 screening; chant \u2018SRK Zindabad\u2019 \u2013 WATCH",
+      "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/shah-rukh-khan-fans-slam-bajrang-dal-workers-over-disruption-of-king-screening-in-west-bengal-chant-srk-zindabad-watch/articleshow/137131253.cms",
+      "published": "2026-12-29T12:41:15+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-137131452,imgsize-466336.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137131253.cms\" />Shah Rukh Khan's film King faced protests in West Bengal as groups disrupted several screenings. Moviegoers confronted theatre management after shows halted, demanding explanations or refunds for tickets they bought.",
+      "model": "facebook/bart-large-cnn (HuggingFace API)",
+      "time_sec": 15.15
+    },
+    {
+      "category": "Entertainment",
+      "title": "Vishnu Vishal and Mamitha Baiju's 'Irandu Vaanam' OTT release details",
+      "url": "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/irandu-vaanam-ott-release-vishnu-vishal-and-mamitha-baijus-film-gets-massive-digital-deal/articleshow/137130843.cms",
+      "published": "2026-12-29T12:20:44+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-137130864,imgsize-234633.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137130843.cms\" />Netflix reportedly bought Irandu Vaanam's digital rights for Rs 26 crore, but the makers have yet to confirm the deal. Sony Vizha is said to hold satellite rights, with television screening planned after the theatrical run.",
+      "model": "facebook/bart-large-cnn (HuggingFace API)",
+      "time_sec": 15.15
+    },
+    {
+      "category": "Entertainment",
+      "title": "Ex Kelly Yazdi reacts to Zac Brown and Kendra Scott\u2019s split within 7 months of their marriage",
+      "url": "https://timesofindia.indiatimes.com/entertainment/english/music/news/zac-brown-and-kendra-scott-split-after-only-7-months-knee-deep-singers-ex-wife-kelly-yazdi-reacts-to-the-news-karma-comes-back-around/articleshow/137130333.cms",
+      "published": "2026-12-29T12:08:37+05:30",
+      "image_url": "https://static.toiimg.com/photo/msid-137130450,imgsize-357713.cms",
+      "summary": "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137130333.cms\" />Zac Brown and Kendra Scott reportedly split seven months after marrying, citing distance and demanding schedules. Their representative emphasized their love and respect and requested privacy.",
+      "model": "facebook/bart-large-cnn (HuggingFace API)",
+      "time_sec": 15.14
     }
   ]
 }
